@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interaktívna mapa</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    body, html { margin: 0; padding: 0; height: 100%; }
+    #map { width: 100%; height: 100%; }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    // 1. Súradnice rohov tvojho Artboardu [Zemepisná šírka, Zemepisná dĺžka]
+    const juhozapad = [49.126, 16.49]; // ľavý dolný roh
+    const severovychod = [49.248, 16.693]; // pravý horný roh
+    const hraniceSvg = [juhozapad, severovychod];
+
+    // 2. Podkladové mapy (obe sú priamo v EPSG:3857)
+    const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxNativeZoom: 19,
+      maxZoom: 21,
+      attribution: '&copy; OpenStreetMap contributors'
+    });
+
+    const ortofoto = L.tileLayer('https://ags.cuzk.cz/arcgis1/rest/services/ORTOFOTO_WM/MapServer/tile/{z}/{y}/{x}', {
+      maxNativeZoom: 19,
+      maxZoom: 21,
+      attribution: '&copy; ČÚZK'
+    });
+
+    // 3. Inicializácia mapy
+    const map = L.map('map', {
+      layers: [osm] // predvolená vrstva
+    });
+
+    // 4. Pridanie tvojej SVG vrstvy a vycentrovanie mapy
+    const mojeSvg = L.imageOverlay('export.svg', hraniceSvg, {
+      opacity: 1
+    }).addTo(map);
+
+    map.fitBounds(hraniceSvg);
+
+    // 5. Prepínač vrstiev v pravom hornom rohu
+    const podklady = {
+      "OpenStreetMap": osm,
+      "Ortofoto ČR (ČÚZK)": ortofoto
+    };
+    const prekrytie = {
+      "Moja grafika": mojeSvg
+    };
+    L.control.layers(podklady, prekrytie, { collapsed: false }).addTo(map);
+  </script>
+</body>
+</html>
