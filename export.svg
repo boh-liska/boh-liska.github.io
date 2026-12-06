@@ -22,6 +22,10 @@
         fill: #007aff;
       }
 
+      .cls-19 {
+        fill: gray;
+      }
+
       .cls-3 {
         stroke: #ffff28;
       }
@@ -34,19 +38,19 @@
         stroke-linecap: round;
       }
 
-      .cls-19 {
+      .cls-20 {
         fill: #403205;
       }
 
-      .cls-20 {
+      .cls-21 {
         fill: #ff520e;
       }
 
-      .cls-21 {
+      .cls-22 {
         fill: #ffc612;
       }
 
-      .cls-22 {
+      .cls-23 {
         fill: #fff;
       }
 
@@ -54,11 +58,11 @@
         stroke: #652ac4;
       }
 
-      .cls-23 {
+      .cls-24 {
         fill: #ffe080;
       }
 
-      .cls-24 {
+      .cls-25 {
         fill: #003d80;
       }
 
@@ -66,11 +70,11 @@
         stroke: #002715;
       }
 
-      .cls-25 {
+      .cls-26 {
         fill: #4d1905;
       }
 
-      .cls-26 {
+      .cls-27 {
         fill: #403820;
       }
 
@@ -99,12 +103,16 @@
         stroke: #ccc;
       }
 
-      .cls-27 {
+      .cls-28 {
         fill: #008024;
       }
 
       .cls-13 {
         stroke: #ffc400;
+      }
+
+      .cls-29 {
+        fill: #ff9113;
       }
 
       .cls-14 {
@@ -119,11 +127,11 @@
         stroke: #b529d1;
       }
 
-      .cls-28 {
+      .cls-30 {
         fill: #4d1903;
       }
 
-      .cls-29 {
+      .cls-31 {
         clip-path: url(#clippath);
       }
 
@@ -131,55 +139,55 @@
         stroke: #19e0e7;
       }
 
-      .cls-30 {
+      .cls-32 {
         fill: #e60000;
       }
     </style>
     <symbol id="New_Symbol" data-name="New Symbol" viewBox="0 0 15.142 15.142">
       <g id="sekcak">
         <polygon class="cls-11" points="14.642 7.571 7.571 14.642 .5 7.571 7.571 .5 14.642 7.571"/>
-        <polygon class="cls-22" points="14.642 7.571 7.571 14.642 .5 7.571 7.571 .5 14.642 7.571"/>
+        <polygon class="cls-23" points="14.642 7.571 7.571 14.642 .5 7.571 7.571 .5 14.642 7.571"/>
         <polygon points="13.228 7.571 7.571 13.228 1.914 7.571 7.571 1.914 13.228 7.571"/>
-        <polygon class="cls-27" points="11.814 7.571 7.571 11.814 3.328 7.571 7.571 3.328 11.814 7.571"/>
-        <path class="cls-22" d="M5.321,7.571c0,.359-.291.65-.65.65s-.65-.291-.65-.65.291-.65.65-.65.65.291.65.65Z"/>
-        <path class="cls-22" d="M6.821,7.571c0,.359-.291.65-.65.65s-.65-.291-.65-.65.291-.65.65-.65.65.291.65.65Z"/>
-        <path class="cls-22" d="M11.121,7.571c0,.359-.291.65-.65.65s-.65-.291-.65-.65.291-.65.65-.65.65.291.65.65Z"/>
-        <path class="cls-22" d="M9.621,7.571c0,.359-.291.65-.65.65s-.65-.291-.65-.65.291-.65.65-.65.65.291.65.65Z"/>
+        <polygon class="cls-28" points="11.814 7.571 7.571 11.814 3.328 7.571 7.571 3.328 11.814 7.571"/>
+        <path class="cls-23" d="M5.321,7.571c0,.359-.291.65-.65.65s-.65-.291-.65-.65.291-.65.65-.65.65.291.65.65Z"/>
+        <path class="cls-23" d="M6.821,7.571c0,.359-.291.65-.65.65s-.65-.291-.65-.65.291-.65.65-.65.65.291.65.65Z"/>
+        <path class="cls-23" d="M11.121,7.571c0,.359-.291.65-.65.65s-.65-.291-.65-.65.291-.65.65-.65.65.291.65.65Z"/>
+        <path class="cls-23" d="M9.621,7.571c0,.359-.291.65-.65.65s-.65-.291-.65-.65.291-.65.65-.65.65.291.65.65Z"/>
       </g>
     </symbol>
     <symbol id="New_Symbol_1" data-name="New Symbol 1" viewBox="0 0 15.142 15.142">
       <g>
         <polygon class="cls-11" points="14.642 7.571 7.571 14.642 .5 7.571 7.571 .5 14.642 7.571"/>
-        <polygon class="cls-22" points="14.642 7.571 7.571 14.642 .5 7.571 7.571 .5 14.642 7.571"/>
+        <polygon class="cls-23" points="14.642 7.571 7.571 14.642 .5 7.571 7.571 .5 14.642 7.571"/>
         <polygon points="13.228 7.571 7.571 13.228 1.914 7.571 7.571 1.914 13.228 7.571"/>
-        <polygon class="cls-27" points="11.814 7.571 7.571 11.814 3.328 7.571 7.571 3.328 11.814 7.571"/>
-        <path class="cls-22" d="M10.237,8.221h-5.331c-.359,0-.65-.291-.65-.65s.291-.65.65-.65h5.331c.359,0,.65.291.65.65s-.291.65-.65.65Z"/>
+        <polygon class="cls-28" points="11.814 7.571 7.571 11.814 3.328 7.571 7.571 3.328 11.814 7.571"/>
+        <path class="cls-23" d="M10.237,8.221h-5.331c-.359,0-.65-.291-.65-.65s.291-.65.65-.65h5.331c.359,0,.65.291.65.65s-.291.65-.65.65Z"/>
       </g>
     </symbol>
     <symbol id="New_Symbol_12" data-name="New Symbol 12" viewBox="0 0 12.25 8.5">
       <g>
         <rect class="cls-11" x=".5" y=".5" width="11.25" height="7.5"/>
         <rect x=".5" y=".5" width="11.25" height="7.5"/>
-        <circle class="cls-26" cx="6.125" cy="2.45" r="1.167"/>
-        <circle class="cls-23" cx="9.325" cy="2.45" r="1.167"/>
-        <circle class="cls-23" cx="2.925" cy="2.45" r="1.167"/>
-        <circle class="cls-23" cx="6.125" cy="6.05" r="1.167"/>
+        <circle class="cls-27" cx="6.125" cy="2.45" r="1.167"/>
+        <circle class="cls-24" cx="9.325" cy="2.45" r="1.167"/>
+        <circle class="cls-24" cx="2.925" cy="2.45" r="1.167"/>
+        <circle class="cls-24" cx="6.125" cy="6.05" r="1.167"/>
       </g>
     </symbol>
     <symbol id="New_Symbol_13" data-name="New Symbol 13" viewBox="0 0 12.25 8.5">
       <g>
         <rect class="cls-11" x=".5" y=".5" width="11.25" height="7.5"/>
         <rect x=".5" y=".5" width="11.25" height="7.5"/>
-        <circle class="cls-23" cx="6.125" cy="2.45" r="1.167"/>
-        <circle class="cls-26" cx="9.325" cy="2.45" r="1.167"/>
-        <circle class="cls-26" cx="2.925" cy="2.45" r="1.167"/>
-        <circle class="cls-23" cx="6.125" cy="6.05" r="1.167"/>
+        <circle class="cls-24" cx="6.125" cy="2.45" r="1.167"/>
+        <circle class="cls-27" cx="9.325" cy="2.45" r="1.167"/>
+        <circle class="cls-27" cx="2.925" cy="2.45" r="1.167"/>
+        <circle class="cls-24" cx="6.125" cy="6.05" r="1.167"/>
       </g>
     </symbol>
     <symbol id="New_Symbol_15" data-name="New Symbol 15" viewBox="0 0 7.667 11.001">
       <g>
         <rect class="cls-11" x=".5" y=".5" width="6.667" height="10.001"/>
-        <rect class="cls-22" x=".5" y=".5" width="6.667" height="10.001"/>
+        <rect class="cls-23" x=".5" y=".5" width="6.667" height="10.001"/>
         <rect class="cls-1" x="1.5" y="1.5" width="4.667" height="8"/>
       </g>
     </symbol>
@@ -189,9 +197,9 @@
     <symbol id="New_Symbol_16" data-name="New Symbol 16" viewBox="0 0 7.667 11.001">
       <g>
         <rect class="cls-11" x=".5" y=".5" width="6.667" height="10.001"/>
-        <rect class="cls-22" x=".5" y=".5" width="6.667" height="10.001"/>
+        <rect class="cls-23" x=".5" y=".5" width="6.667" height="10.001"/>
         <rect class="cls-1" x="1.5" y="1.5" width="4.667" height="8"/>
-        <g class="cls-29">
+        <g class="cls-31">
           <polygon points="1.932 9.752 1.068 9.249 5.735 1.248 6.599 1.752 1.932 9.752"/>
         </g>
       </g>
@@ -200,10 +208,10 @@
       <g>
         <rect class="cls-11" x=".5" y=".5" width="11.25" height="7.5"/>
         <rect x=".5" y=".5" width="11.25" height="3.75"/>
-        <rect class="cls-21" x=".5" y="4.25" width="11.25" height="3.75"/>
-        <rect class="cls-22" x=".875" y=".875" width="3" height="3" rx=".3" ry=".3"/>
-        <rect class="cls-22" x="8.375" y=".875" width="3" height="3" rx=".3" ry=".3"/>
-        <rect class="cls-22" x="4.625" y=".875" width="3" height="3" rx=".3" ry=".3"/>
+        <rect class="cls-22" x=".5" y="4.25" width="11.25" height="3.75"/>
+        <rect class="cls-23" x=".875" y=".875" width="3" height="3" rx=".3" ry=".3"/>
+        <rect class="cls-23" x="8.375" y=".875" width="3" height="3" rx=".3" ry=".3"/>
+        <rect class="cls-23" x="4.625" y=".875" width="3" height="3" rx=".3" ry=".3"/>
         <polygon points="3.634 1.981 3.634 2.732 2.359 2.732 2.359 3.331 1.084 2.356 2.359 1.381 2.359 1.981 3.634 1.981"/>
         <polygon points="6.5 3.631 5.75 3.631 5.75 2.356 5.15 2.356 6.125 1.081 7.1 2.356 6.5 2.356 6.5 3.631"/>
         <polygon points="8.6 2.731 8.6 1.981 9.875 1.981 9.875 1.381 11.15 2.356 9.875 3.331 9.875 2.731 8.6 2.731"/>
@@ -212,16 +220,16 @@
     <symbol id="New_Symbol_20" data-name="New Symbol 20" viewBox="0 0 7.667 11.001">
       <g>
         <rect class="cls-11" x=".5" y=".5" width="6.667" height="10.001"/>
-        <rect class="cls-27" x=".5" y=".5" width="6.667" height="10.001"/>
-        <rect class="cls-22" x="1.5" y="1.5" width="4.667" height="8"/>
-        <polygon class="cls-27" points="5.964 10.144 .787 1.27 1.651 .766 6.827 9.64 5.964 10.144"/>
+        <rect class="cls-28" x=".5" y=".5" width="6.667" height="10.001"/>
+        <rect class="cls-23" x="1.5" y="1.5" width="4.667" height="8"/>
+        <polygon class="cls-28" points="5.964 10.144 .787 1.27 1.651 .766 6.827 9.64 5.964 10.144"/>
       </g>
     </symbol>
     <symbol id="New_Symbol_23" data-name="New Symbol 23" viewBox="0 0 7.667 11.001">
       <g>
         <rect class="cls-11" x=".5" y=".5" width="6.667" height="10.001"/>
-        <rect class="cls-22" x=".5" y=".5" width="6.667" height="10.001"/>
-        <rect class="cls-30" x="1.5" y="1.5" width="4.667" height="8"/>
+        <rect class="cls-23" x=".5" y=".5" width="6.667" height="10.001"/>
+        <rect class="cls-32" x="1.5" y="1.5" width="4.667" height="8"/>
       </g>
     </symbol>
     <symbol id="New_Symbol_24" data-name="New Symbol 24" viewBox="0 0 12.25 18.5">
@@ -229,13 +237,13 @@
         <polygon class="cls-11" points="11.75 .5 11.75 8 9.46 8 9.46 18 2.79 18 2.79 8 .5 8 .5 .5 11.75 .5"/>
         <g>
           <rect x=".502" y=".497" width="11.25" height="7.5"/>
-          <circle class="cls-23" cx="6.127" cy="2.447" r="1.167"/>
-          <circle class="cls-26" cx="9.327" cy="2.447" r="1.167"/>
-          <circle class="cls-26" cx="2.927" cy="2.447" r="1.167"/>
-          <circle class="cls-23" cx="6.127" cy="6.047" r="1.167"/>
+          <circle class="cls-24" cx="6.127" cy="2.447" r="1.167"/>
+          <circle class="cls-27" cx="9.327" cy="2.447" r="1.167"/>
+          <circle class="cls-27" cx="2.927" cy="2.447" r="1.167"/>
+          <circle class="cls-24" cx="6.127" cy="6.047" r="1.167"/>
         </g>
         <g>
-          <rect class="cls-22" x="2.793" y="7.997" width="6.667" height="10.001"/>
+          <rect class="cls-23" x="2.793" y="7.997" width="6.667" height="10.001"/>
           <rect class="cls-1" x="3.793" y="8.997" width="4.667" height="8"/>
           <path d="M6.369,13.666h-.642v1.523h-1.049v-4.27h1.691c.947,0,1.457.671,1.457,1.373s-.51,1.374-1.457,1.374ZM6.32,11.861h-.594v.863h.594c.288,0,.456-.209.456-.432s-.168-.432-.456-.432Z"/>
         </g>
@@ -245,16 +253,16 @@
       <g>
         <polygon class="cls-11" points="11.75 .5 11.75 8 9.46 8 9.46 18 2.8 18 2.8 8 .5 8 .5 .5 11.75 .5"/>
         <g>
-          <rect class="cls-22" x="2.795" y="7.997" width="6.667" height="10.001"/>
+          <rect class="cls-23" x="2.795" y="7.997" width="6.667" height="10.001"/>
           <rect class="cls-1" x="3.795" y="8.997" width="4.667" height="8"/>
           <path d="M6.371,13.666h-.642v1.523h-1.049v-4.27h1.691c.947,0,1.457.671,1.457,1.373s-.51,1.374-1.457,1.374ZM6.323,11.861h-.594v.863h.594c.288,0,.456-.209.456-.432s-.168-.432-.456-.432Z"/>
         </g>
         <g>
           <rect x=".504" y=".497" width="11.25" height="7.5"/>
-          <circle class="cls-26" cx="6.129" cy="2.447" r="1.167"/>
-          <circle class="cls-23" cx="9.329" cy="2.447" r="1.167"/>
-          <circle class="cls-23" cx="2.929" cy="2.447" r="1.167"/>
-          <circle class="cls-23" cx="6.129" cy="6.047" r="1.167"/>
+          <circle class="cls-27" cx="6.129" cy="2.447" r="1.167"/>
+          <circle class="cls-24" cx="9.329" cy="2.447" r="1.167"/>
+          <circle class="cls-24" cx="2.929" cy="2.447" r="1.167"/>
+          <circle class="cls-24" cx="6.129" cy="6.047" r="1.167"/>
         </g>
       </g>
     </symbol>
@@ -262,104 +270,104 @@
       <g>
         <rect class="cls-11" x=".5" y=".5" width="11.25" height="7.5"/>
         <rect x=".5" y=".5" width="11.25" height="7.5"/>
-        <rect class="cls-22" x=".875" y=".875" width="3" height="3" rx=".3" ry=".3"/>
-        <rect class="cls-22" x="8.375" y=".875" width="3" height="3" rx=".3" ry=".3"/>
-        <rect class="cls-22" x="4.625" y=".875" width="3" height="3" rx=".3" ry=".3"/>
+        <rect class="cls-23" x=".875" y=".875" width="3" height="3" rx=".3" ry=".3"/>
+        <rect class="cls-23" x="8.375" y=".875" width="3" height="3" rx=".3" ry=".3"/>
+        <rect class="cls-23" x="4.625" y=".875" width="3" height="3" rx=".3" ry=".3"/>
         <polygon points="6.5 3.631 5.75 3.631 5.75 2.356 5.15 2.356 6.125 1.081 7.1 2.356 6.5 2.356 6.5 3.631"/>
-        <rect class="cls-21" x="5.875" y="4.624" width=".499" height="2.996"/>
-        <polygon class="cls-21" points="4.508 7.358 4.861 7.005 2.742 4.887 2.389 5.24 4.508 7.358"/>
-        <polygon class="cls-21" points="7.742 7.358 7.389 7.005 9.508 4.887 9.861 5.24 7.742 7.358"/>
+        <rect class="cls-22" x="5.875" y="4.624" width=".499" height="2.996"/>
+        <polygon class="cls-22" points="4.508 7.358 4.861 7.005 2.742 4.887 2.389 5.24 4.508 7.358"/>
+        <polygon class="cls-22" points="7.742 7.358 7.389 7.005 9.508 4.887 9.861 5.24 7.742 7.358"/>
       </g>
     </symbol>
     <symbol id="New_Symbol_29" data-name="New Symbol 29" viewBox="0 0 12.25 16">
       <g>
         <rect class="cls-11" x=".5" y=".5" width="11.25" height="15"/>
         <rect x=".5" y=".5" width="11.25" height="11.25"/>
-        <rect class="cls-22" x=".5" y="11.75" width="11.25" height="3.75"/>
+        <rect class="cls-23" x=".5" y="11.75" width="11.25" height="3.75"/>
         <g>
-          <circle class="cls-21" cx="6.732" cy="10.377" r=".253"/>
-          <circle class="cls-21" cx="6.125" cy="10.377" r=".253"/>
-          <circle class="cls-21" cx="5.517" cy="10.377" r=".253"/>
-          <circle class="cls-21" cx="6.732" cy="9.77" r=".253"/>
-          <circle class="cls-21" cx="6.125" cy="9.77" r=".253"/>
-          <circle class="cls-21" cx="5.517" cy="9.77" r=".253"/>
-          <circle class="cls-21" cx="6.733" cy="9.162" r=".253"/>
-          <circle class="cls-21" cx="6.125" cy="9.162" r=".253"/>
-          <circle class="cls-21" cx="5.518" cy="9.162" r=".253"/>
-          <circle class="cls-21" cx="6.733" cy="8.555" r=".253"/>
-          <circle class="cls-21" cx="6.125" cy="8.555" r=".253"/>
-          <circle class="cls-21" cx="5.518" cy="8.555" r=".253"/>
-          <circle class="cls-21" cx="6.733" cy="7.947" r=".253"/>
-          <circle class="cls-21" cx="6.125" cy="7.947" r=".253"/>
-          <circle class="cls-21" cx="5.518" cy="7.947" r=".253"/>
-          <circle class="cls-21" cx="6.733" cy="7.34" r=".253"/>
-          <circle class="cls-21" cx="6.125" cy="7.34" r=".253"/>
-          <circle class="cls-21" cx="5.518" cy="7.34" r=".253"/>
-          <circle class="cls-21" cx="6.733" cy="6.732" r=".253"/>
-          <circle class="cls-21" cx="6.125" cy="6.732" r=".253"/>
-          <circle class="cls-21" cx="5.518" cy="6.732" r=".253"/>
-          <circle class="cls-21" cx="6.733" cy="6.125" r=".253"/>
-          <circle class="cls-21" cx="6.125" cy="6.125" r=".253"/>
-          <circle class="cls-21" cx="5.518" cy="6.125" r=".253"/>
-          <circle class="cls-21" cx="6.733" cy="5.517" r=".253"/>
-          <circle class="cls-21" cx="6.125" cy="5.517" r=".253"/>
-          <circle class="cls-21" cx="5.518" cy="5.517" r=".253"/>
-          <circle class="cls-21" cx="6.733" cy="4.91" r=".253"/>
-          <circle class="cls-21" cx="6.125" cy="4.91" r=".253"/>
-          <circle class="cls-21" cx="5.518" cy="4.91" r=".253"/>
-          <circle class="cls-21" cx="6.733" cy="4.302" r=".253"/>
-          <circle class="cls-21" cx="6.125" cy="4.302" r=".253"/>
-          <circle class="cls-21" cx="5.518" cy="4.302" r=".253"/>
-          <circle class="cls-21" cx="6.733" cy="3.695" r=".253"/>
-          <circle class="cls-21" cx="6.125" cy="3.695" r=".253"/>
-          <circle class="cls-21" cx="5.518" cy="3.695" r=".253"/>
-          <circle class="cls-21" cx="6.733" cy="3.087" r=".253"/>
-          <circle class="cls-21" cx="6.125" cy="3.087" r=".253"/>
-          <circle class="cls-21" cx="5.518" cy="3.087" r=".253"/>
-          <circle class="cls-21" cx="6.733" cy="2.48" r=".253"/>
-          <circle class="cls-21" cx="6.125" cy="2.48" r=".253"/>
-          <circle class="cls-21" cx="5.518" cy="2.48" r=".253"/>
-          <circle class="cls-21" cx="6.733" cy="1.872" r=".253"/>
-          <circle class="cls-21" cx="6.125" cy="1.872" r=".253"/>
-          <circle class="cls-21" cx="5.518" cy="1.872" r=".253"/>
+          <circle class="cls-22" cx="6.732" cy="10.377" r=".253"/>
+          <circle class="cls-22" cx="6.125" cy="10.377" r=".253"/>
+          <circle class="cls-22" cx="5.517" cy="10.377" r=".253"/>
+          <circle class="cls-22" cx="6.732" cy="9.77" r=".253"/>
+          <circle class="cls-22" cx="6.125" cy="9.77" r=".253"/>
+          <circle class="cls-22" cx="5.517" cy="9.77" r=".253"/>
+          <circle class="cls-22" cx="6.733" cy="9.162" r=".253"/>
+          <circle class="cls-22" cx="6.125" cy="9.162" r=".253"/>
+          <circle class="cls-22" cx="5.518" cy="9.162" r=".253"/>
+          <circle class="cls-22" cx="6.733" cy="8.555" r=".253"/>
+          <circle class="cls-22" cx="6.125" cy="8.555" r=".253"/>
+          <circle class="cls-22" cx="5.518" cy="8.555" r=".253"/>
+          <circle class="cls-22" cx="6.733" cy="7.947" r=".253"/>
+          <circle class="cls-22" cx="6.125" cy="7.947" r=".253"/>
+          <circle class="cls-22" cx="5.518" cy="7.947" r=".253"/>
+          <circle class="cls-22" cx="6.733" cy="7.34" r=".253"/>
+          <circle class="cls-22" cx="6.125" cy="7.34" r=".253"/>
+          <circle class="cls-22" cx="5.518" cy="7.34" r=".253"/>
+          <circle class="cls-22" cx="6.733" cy="6.732" r=".253"/>
+          <circle class="cls-22" cx="6.125" cy="6.732" r=".253"/>
+          <circle class="cls-22" cx="5.518" cy="6.732" r=".253"/>
+          <circle class="cls-22" cx="6.733" cy="6.125" r=".253"/>
+          <circle class="cls-22" cx="6.125" cy="6.125" r=".253"/>
+          <circle class="cls-22" cx="5.518" cy="6.125" r=".253"/>
+          <circle class="cls-22" cx="6.733" cy="5.517" r=".253"/>
+          <circle class="cls-22" cx="6.125" cy="5.517" r=".253"/>
+          <circle class="cls-22" cx="5.518" cy="5.517" r=".253"/>
+          <circle class="cls-22" cx="6.733" cy="4.91" r=".253"/>
+          <circle class="cls-22" cx="6.125" cy="4.91" r=".253"/>
+          <circle class="cls-22" cx="5.518" cy="4.91" r=".253"/>
+          <circle class="cls-22" cx="6.733" cy="4.302" r=".253"/>
+          <circle class="cls-22" cx="6.125" cy="4.302" r=".253"/>
+          <circle class="cls-22" cx="5.518" cy="4.302" r=".253"/>
+          <circle class="cls-22" cx="6.733" cy="3.695" r=".253"/>
+          <circle class="cls-22" cx="6.125" cy="3.695" r=".253"/>
+          <circle class="cls-22" cx="5.518" cy="3.695" r=".253"/>
+          <circle class="cls-22" cx="6.733" cy="3.087" r=".253"/>
+          <circle class="cls-22" cx="6.125" cy="3.087" r=".253"/>
+          <circle class="cls-22" cx="5.518" cy="3.087" r=".253"/>
+          <circle class="cls-22" cx="6.733" cy="2.48" r=".253"/>
+          <circle class="cls-22" cx="6.125" cy="2.48" r=".253"/>
+          <circle class="cls-22" cx="5.518" cy="2.48" r=".253"/>
+          <circle class="cls-22" cx="6.733" cy="1.872" r=".253"/>
+          <circle class="cls-22" cx="6.125" cy="1.872" r=".253"/>
+          <circle class="cls-22" cx="5.518" cy="1.872" r=".253"/>
         </g>
         <g>
-          <circle class="cls-19" cx="10.378" cy="6.732" r=".253"/>
-          <circle class="cls-19" cx="10.378" cy="6.125" r=".253"/>
-          <circle class="cls-19" cx="10.378" cy="5.517" r=".253"/>
-          <circle class="cls-19" cx="9.77" cy="6.732" r=".253"/>
-          <circle class="cls-19" cx="9.77" cy="6.125" r=".253"/>
-          <circle class="cls-19" cx="9.77" cy="5.517" r=".253"/>
-          <circle class="cls-19" cx="9.163" cy="6.732" r=".253"/>
-          <circle class="cls-19" cx="9.163" cy="6.125" r=".253"/>
-          <circle class="cls-19" cx="9.163" cy="5.517" r=".253"/>
-          <circle class="cls-19" cx="8.555" cy="6.732" r=".253"/>
-          <circle class="cls-19" cx="8.555" cy="6.125" r=".253"/>
-          <circle class="cls-19" cx="8.555" cy="5.517" r=".253"/>
-          <circle class="cls-19" cx="7.948" cy="6.732" r=".253"/>
-          <circle class="cls-19" cx="7.948" cy="6.125" r=".253"/>
-          <circle class="cls-19" cx="7.948" cy="5.517" r=".253"/>
-          <circle class="cls-19" cx="7.34" cy="6.732" r=".253"/>
-          <circle class="cls-19" cx="7.34" cy="6.125" r=".253"/>
-          <circle class="cls-19" cx="7.34" cy="5.517" r=".253"/>
-          <circle class="cls-19" cx="4.91" cy="6.732" r=".253"/>
-          <circle class="cls-19" cx="4.91" cy="6.125" r=".253"/>
-          <circle class="cls-19" cx="4.91" cy="5.517" r=".253"/>
-          <circle class="cls-19" cx="4.303" cy="6.732" r=".253"/>
-          <circle class="cls-19" cx="4.303" cy="6.125" r=".253"/>
-          <circle class="cls-19" cx="4.303" cy="5.517" r=".253"/>
-          <circle class="cls-19" cx="3.695" cy="6.732" r=".253"/>
-          <circle class="cls-19" cx="3.695" cy="6.125" r=".253"/>
-          <circle class="cls-19" cx="3.695" cy="5.517" r=".253"/>
-          <circle class="cls-19" cx="3.088" cy="6.732" r=".253"/>
-          <circle class="cls-19" cx="3.088" cy="6.125" r=".253"/>
-          <circle class="cls-19" cx="3.088" cy="5.517" r=".253"/>
-          <circle class="cls-19" cx="2.48" cy="6.732" r=".253"/>
-          <circle class="cls-19" cx="2.48" cy="6.125" r=".253"/>
-          <circle class="cls-19" cx="2.48" cy="5.517" r=".253"/>
-          <circle class="cls-19" cx="1.873" cy="6.732" r=".253"/>
-          <circle class="cls-19" cx="1.873" cy="6.125" r=".253"/>
-          <circle class="cls-19" cx="1.873" cy="5.517" r=".253"/>
+          <circle class="cls-20" cx="10.378" cy="6.732" r=".253"/>
+          <circle class="cls-20" cx="10.378" cy="6.125" r=".253"/>
+          <circle class="cls-20" cx="10.378" cy="5.517" r=".253"/>
+          <circle class="cls-20" cx="9.77" cy="6.732" r=".253"/>
+          <circle class="cls-20" cx="9.77" cy="6.125" r=".253"/>
+          <circle class="cls-20" cx="9.77" cy="5.517" r=".253"/>
+          <circle class="cls-20" cx="9.163" cy="6.732" r=".253"/>
+          <circle class="cls-20" cx="9.163" cy="6.125" r=".253"/>
+          <circle class="cls-20" cx="9.163" cy="5.517" r=".253"/>
+          <circle class="cls-20" cx="8.555" cy="6.732" r=".253"/>
+          <circle class="cls-20" cx="8.555" cy="6.125" r=".253"/>
+          <circle class="cls-20" cx="8.555" cy="5.517" r=".253"/>
+          <circle class="cls-20" cx="7.948" cy="6.732" r=".253"/>
+          <circle class="cls-20" cx="7.948" cy="6.125" r=".253"/>
+          <circle class="cls-20" cx="7.948" cy="5.517" r=".253"/>
+          <circle class="cls-20" cx="7.34" cy="6.732" r=".253"/>
+          <circle class="cls-20" cx="7.34" cy="6.125" r=".253"/>
+          <circle class="cls-20" cx="7.34" cy="5.517" r=".253"/>
+          <circle class="cls-20" cx="4.91" cy="6.732" r=".253"/>
+          <circle class="cls-20" cx="4.91" cy="6.125" r=".253"/>
+          <circle class="cls-20" cx="4.91" cy="5.517" r=".253"/>
+          <circle class="cls-20" cx="4.303" cy="6.732" r=".253"/>
+          <circle class="cls-20" cx="4.303" cy="6.125" r=".253"/>
+          <circle class="cls-20" cx="4.303" cy="5.517" r=".253"/>
+          <circle class="cls-20" cx="3.695" cy="6.732" r=".253"/>
+          <circle class="cls-20" cx="3.695" cy="6.125" r=".253"/>
+          <circle class="cls-20" cx="3.695" cy="5.517" r=".253"/>
+          <circle class="cls-20" cx="3.088" cy="6.732" r=".253"/>
+          <circle class="cls-20" cx="3.088" cy="6.125" r=".253"/>
+          <circle class="cls-20" cx="3.088" cy="5.517" r=".253"/>
+          <circle class="cls-20" cx="2.48" cy="6.732" r=".253"/>
+          <circle class="cls-20" cx="2.48" cy="6.125" r=".253"/>
+          <circle class="cls-20" cx="2.48" cy="5.517" r=".253"/>
+          <circle class="cls-20" cx="1.873" cy="6.732" r=".253"/>
+          <circle class="cls-20" cx="1.873" cy="6.125" r=".253"/>
+          <circle class="cls-20" cx="1.873" cy="5.517" r=".253"/>
         </g>
       </g>
     </symbol>
@@ -367,11 +375,26 @@
       <g>
         <rect class="cls-11" x=".5" y=".5" width="11.25" height="7.5"/>
         <rect x=".5" y=".5" width="11.25" height="3.75"/>
-        <rect class="cls-21" x=".5" y="4.25" width="11.25" height="3.75"/>
-        <rect class="cls-22" x=".875" y=".875" width="3" height="3" rx=".3" ry=".3"/>
-        <rect class="cls-22" x="8.375" y=".875" width="3" height="3" rx=".3" ry=".3"/>
+        <rect class="cls-22" x=".5" y="4.25" width="11.25" height="3.75"/>
+        <rect class="cls-23" x=".875" y=".875" width="3" height="3" rx=".3" ry=".3"/>
+        <rect class="cls-23" x="8.375" y=".875" width="3" height="3" rx=".3" ry=".3"/>
         <polygon points="3.634 1.981 3.634 2.732 2.359 2.732 2.359 3.331 1.084 2.356 2.359 1.381 2.359 1.981 3.634 1.981"/>
         <polygon points="8.6 2.731 8.6 1.981 9.875 1.981 9.875 1.381 11.15 2.356 9.875 3.331 9.875 2.731 8.6 2.731"/>
+      </g>
+    </symbol>
+    <symbol id="New_Symbol_30" data-name="New Symbol 30" viewBox="0 0 15.142 15.142">
+      <g>
+        <polygon class="cls-11" points="14.642 7.571 7.571 14.642 .5 7.571 7.571 .5 14.642 7.571"/>
+        <polygon class="cls-23" points="14.642 7.571 7.571 14.642 .5 7.571 7.571 .5 14.642 7.571"/>
+        <polygon class="cls-29" points="13.228 7.571 7.571 13.228 1.914 7.571 7.571 1.914 13.228 7.571"/>
+        <polygon points="6.694 3.54 6.333 8.387 8.676 6.706 7.832 10.087 6.773 9.341 7.749 11.879 9.54 9.871 8.418 10.073 9.722 5.333 7.093 6.762 7.818 3.54 7.066 4.503 6.694 3.54"/>
+      </g>
+    </symbol>
+    <symbol id="New_Symbol_31" data-name="New Symbol 31" viewBox="0 0 15.142 15.142">
+      <g>
+        <polygon class="cls-11" points="14.642 7.571 7.571 14.642 .5 7.571 7.571 .5 14.642 7.571"/>
+        <polygon class="cls-23" points="14.642 7.571 7.571 14.642 .5 7.571 7.571 .5 14.642 7.571"/>
+        <polygon class="cls-19" points="6.694 3.54 6.333 8.387 8.676 6.706 7.832 10.087 6.773 9.341 7.749 11.879 9.54 9.871 8.418 10.073 9.722 5.333 7.093 6.762 7.818 3.54 7.066 4.503 6.694 3.54"/>
       </g>
     </symbol>
     <symbol id="New_Symbol_4" data-name="New Symbol 4" viewBox="0 0 12.25 4.75">
@@ -383,21 +406,21 @@
     <symbol id="New_Symbol_5" data-name="New Symbol 5" viewBox="0 0 12.25 4.75">
       <g>
         <rect class="cls-11" x=".5" y=".5" width="11.25" height="3.75"/>
-        <rect class="cls-22" x=".5" y=".5" width="11.25" height="3.75"/>
+        <rect class="cls-23" x=".5" y=".5" width="11.25" height="3.75"/>
       </g>
     </symbol>
     <symbol id="New_Symbol_6" data-name="New Symbol 6" viewBox="0 0 6 6">
       <g>
         <rect class="cls-11" x=".5" y=".5" width="5" height="5"/>
         <rect x=".5" y=".5" width="5" height="5"/>
-        <polygon class="cls-22" points="1.821 4.65 1.35 4.179 4.179 1.35 4.65 1.821 1.821 4.65"/>
+        <polygon class="cls-23" points="1.821 4.65 1.35 4.179 4.179 1.35 4.65 1.821 1.821 4.65"/>
       </g>
     </symbol>
     <symbol id="New_Symbol_7" data-name="New Symbol 7" viewBox="0 0 12.25 16">
       <g>
         <rect class="cls-11" x=".5" y=".5" width="11.25" height="15"/>
         <rect x=".5" y=".5" width="11.25" height="11.25"/>
-        <rect class="cls-21" x=".5" y="11.75" width="11.25" height="3.75"/>
+        <rect class="cls-22" x=".5" y="11.75" width="11.25" height="3.75"/>
         <g>
           <circle class="cls-18" cx="2.784" cy="10.421" r=".281"/>
           <circle class="cls-18" cx="2.307" cy="9.943" r=".281"/>
@@ -452,48 +475,48 @@
           <circle class="cls-18" cx="9.466" cy="1.829" r=".281"/>
         </g>
         <g>
-          <circle class="cls-24" cx="9.466" cy="10.421" r=".281"/>
-          <circle class="cls-24" cx="9.943" cy="9.943" r=".281"/>
-          <circle class="cls-24" cx="10.421" cy="9.466" r=".281"/>
-          <circle class="cls-24" cx="8.989" cy="9.943" r=".281"/>
-          <circle class="cls-24" cx="9.466" cy="9.466" r=".281"/>
-          <circle class="cls-24" cx="9.943" cy="8.989" r=".281"/>
-          <circle class="cls-24" cx="8.511" cy="9.466" r=".281"/>
-          <circle class="cls-24" cx="8.989" cy="8.989" r=".281"/>
-          <circle class="cls-24" cx="9.466" cy="8.511" r=".281"/>
-          <circle class="cls-24" cx="8.034" cy="8.989" r=".281"/>
-          <circle class="cls-24" cx="8.511" cy="8.511" r=".281"/>
-          <circle class="cls-24" cx="8.989" cy="8.034" r=".281"/>
-          <circle class="cls-24" cx="7.557" cy="8.511" r=".281"/>
-          <circle class="cls-24" cx="8.034" cy="8.034" r=".281"/>
-          <circle class="cls-24" cx="8.511" cy="7.557" r=".281"/>
-          <circle class="cls-24" cx="7.08" cy="8.034" r=".281"/>
-          <circle class="cls-24" cx="7.557" cy="7.557" r=".281"/>
-          <circle class="cls-24" cx="8.034" cy="7.08" r=".281"/>
-          <circle class="cls-24" cx="6.602" cy="7.557" r=".281"/>
-          <circle class="cls-24" cx="7.08" cy="7.08" r=".281"/>
-          <circle class="cls-24" cx="7.557" cy="6.602" r=".281"/>
-          <circle class="cls-24" cx="4.693" cy="5.648" r=".281"/>
-          <circle class="cls-24" cx="5.17" cy="5.17" r=".281"/>
-          <circle class="cls-24" cx="5.648" cy="4.693" r=".281"/>
-          <circle class="cls-24" cx="4.216" cy="5.17" r=".281"/>
-          <circle class="cls-24" cx="4.693" cy="4.693" r=".281"/>
-          <circle class="cls-24" cx="5.17" cy="4.216" r=".281"/>
-          <circle class="cls-24" cx="3.739" cy="4.693" r=".281"/>
-          <circle class="cls-24" cx="4.216" cy="4.216" r=".281"/>
-          <circle class="cls-24" cx="4.693" cy="3.739" r=".281"/>
-          <circle class="cls-24" cx="3.261" cy="4.216" r=".281"/>
-          <circle class="cls-24" cx="3.739" cy="3.739" r=".281"/>
-          <circle class="cls-24" cx="4.216" cy="3.261" r=".281"/>
-          <circle class="cls-24" cx="2.784" cy="3.739" r=".281"/>
-          <circle class="cls-24" cx="3.261" cy="3.261" r=".281"/>
-          <circle class="cls-24" cx="3.739" cy="2.784" r=".281"/>
-          <circle class="cls-24" cx="2.307" cy="3.261" r=".281"/>
-          <circle class="cls-24" cx="2.784" cy="2.784" r=".281"/>
-          <circle class="cls-24" cx="3.261" cy="2.307" r=".281"/>
-          <circle class="cls-24" cx="1.829" cy="2.784" r=".281"/>
-          <circle class="cls-24" cx="2.307" cy="2.307" r=".281"/>
-          <circle class="cls-24" cx="2.784" cy="1.829" r=".281"/>
+          <circle class="cls-25" cx="9.466" cy="10.421" r=".281"/>
+          <circle class="cls-25" cx="9.943" cy="9.943" r=".281"/>
+          <circle class="cls-25" cx="10.421" cy="9.466" r=".281"/>
+          <circle class="cls-25" cx="8.989" cy="9.943" r=".281"/>
+          <circle class="cls-25" cx="9.466" cy="9.466" r=".281"/>
+          <circle class="cls-25" cx="9.943" cy="8.989" r=".281"/>
+          <circle class="cls-25" cx="8.511" cy="9.466" r=".281"/>
+          <circle class="cls-25" cx="8.989" cy="8.989" r=".281"/>
+          <circle class="cls-25" cx="9.466" cy="8.511" r=".281"/>
+          <circle class="cls-25" cx="8.034" cy="8.989" r=".281"/>
+          <circle class="cls-25" cx="8.511" cy="8.511" r=".281"/>
+          <circle class="cls-25" cx="8.989" cy="8.034" r=".281"/>
+          <circle class="cls-25" cx="7.557" cy="8.511" r=".281"/>
+          <circle class="cls-25" cx="8.034" cy="8.034" r=".281"/>
+          <circle class="cls-25" cx="8.511" cy="7.557" r=".281"/>
+          <circle class="cls-25" cx="7.08" cy="8.034" r=".281"/>
+          <circle class="cls-25" cx="7.557" cy="7.557" r=".281"/>
+          <circle class="cls-25" cx="8.034" cy="7.08" r=".281"/>
+          <circle class="cls-25" cx="6.602" cy="7.557" r=".281"/>
+          <circle class="cls-25" cx="7.08" cy="7.08" r=".281"/>
+          <circle class="cls-25" cx="7.557" cy="6.602" r=".281"/>
+          <circle class="cls-25" cx="4.693" cy="5.648" r=".281"/>
+          <circle class="cls-25" cx="5.17" cy="5.17" r=".281"/>
+          <circle class="cls-25" cx="5.648" cy="4.693" r=".281"/>
+          <circle class="cls-25" cx="4.216" cy="5.17" r=".281"/>
+          <circle class="cls-25" cx="4.693" cy="4.693" r=".281"/>
+          <circle class="cls-25" cx="5.17" cy="4.216" r=".281"/>
+          <circle class="cls-25" cx="3.739" cy="4.693" r=".281"/>
+          <circle class="cls-25" cx="4.216" cy="4.216" r=".281"/>
+          <circle class="cls-25" cx="4.693" cy="3.739" r=".281"/>
+          <circle class="cls-25" cx="3.261" cy="4.216" r=".281"/>
+          <circle class="cls-25" cx="3.739" cy="3.739" r=".281"/>
+          <circle class="cls-25" cx="4.216" cy="3.261" r=".281"/>
+          <circle class="cls-25" cx="2.784" cy="3.739" r=".281"/>
+          <circle class="cls-25" cx="3.261" cy="3.261" r=".281"/>
+          <circle class="cls-25" cx="3.739" cy="2.784" r=".281"/>
+          <circle class="cls-25" cx="2.307" cy="3.261" r=".281"/>
+          <circle class="cls-25" cx="2.784" cy="2.784" r=".281"/>
+          <circle class="cls-25" cx="3.261" cy="2.307" r=".281"/>
+          <circle class="cls-25" cx="1.829" cy="2.784" r=".281"/>
+          <circle class="cls-25" cx="2.307" cy="2.307" r=".281"/>
+          <circle class="cls-25" cx="2.784" cy="1.829" r=".281"/>
         </g>
       </g>
     </symbol>
@@ -501,103 +524,103 @@
       <g>
         <rect class="cls-11" x=".5" y=".5" width="11.25" height="15"/>
         <rect x=".5" y=".5" width="11.25" height="11.25"/>
-        <rect class="cls-21" x=".5" y="11.75" width="11.25" height="3.75"/>
+        <rect class="cls-22" x=".5" y="11.75" width="11.25" height="3.75"/>
         <g>
-          <circle class="cls-20" cx="9.466" cy="10.421" r=".281"/>
-          <circle class="cls-20" cx="9.943" cy="9.943" r=".281"/>
-          <circle class="cls-20" cx="10.421" cy="9.466" r=".281"/>
-          <circle class="cls-20" cx="8.989" cy="9.943" r=".281"/>
-          <circle class="cls-20" cx="9.466" cy="9.466" r=".281"/>
-          <circle class="cls-20" cx="9.943" cy="8.989" r=".281"/>
-          <circle class="cls-20" cx="8.511" cy="9.466" r=".281"/>
-          <circle class="cls-20" cx="8.989" cy="8.989" r=".281"/>
-          <circle class="cls-20" cx="9.466" cy="8.511" r=".281"/>
-          <circle class="cls-20" cx="8.034" cy="8.989" r=".281"/>
-          <circle class="cls-20" cx="8.511" cy="8.511" r=".281"/>
-          <circle class="cls-20" cx="8.989" cy="8.034" r=".281"/>
-          <circle class="cls-20" cx="7.557" cy="8.511" r=".281"/>
-          <circle class="cls-20" cx="8.034" cy="8.034" r=".281"/>
-          <circle class="cls-20" cx="8.511" cy="7.557" r=".281"/>
-          <circle class="cls-20" cx="7.08" cy="8.034" r=".281"/>
-          <circle class="cls-20" cx="7.557" cy="7.557" r=".281"/>
-          <circle class="cls-20" cx="8.034" cy="7.08" r=".281"/>
-          <circle class="cls-20" cx="6.602" cy="7.557" r=".281"/>
-          <circle class="cls-20" cx="7.08" cy="7.08" r=".281"/>
-          <circle class="cls-20" cx="7.557" cy="6.602" r=".281"/>
-          <circle class="cls-20" cx="6.125" cy="7.08" r=".281"/>
-          <circle class="cls-20" cx="6.602" cy="6.602" r=".281"/>
-          <circle class="cls-20" cx="7.08" cy="6.125" r=".281"/>
-          <circle class="cls-20" cx="5.648" cy="6.602" r=".281"/>
-          <circle class="cls-20" cx="6.125" cy="6.125" r=".281"/>
-          <circle class="cls-20" cx="6.602" cy="5.648" r=".281"/>
-          <circle class="cls-20" cx="5.17" cy="6.125" r=".281"/>
-          <circle class="cls-20" cx="5.648" cy="5.648" r=".281"/>
-          <circle class="cls-20" cx="6.125" cy="5.17" r=".281"/>
-          <circle class="cls-20" cx="4.693" cy="5.648" r=".281"/>
-          <circle class="cls-20" cx="5.17" cy="5.17" r=".281"/>
-          <circle class="cls-20" cx="5.648" cy="4.693" r=".281"/>
-          <circle class="cls-20" cx="4.216" cy="5.17" r=".281"/>
-          <circle class="cls-20" cx="4.693" cy="4.693" r=".281"/>
-          <circle class="cls-20" cx="5.17" cy="4.216" r=".281"/>
-          <circle class="cls-20" cx="3.739" cy="4.693" r=".281"/>
-          <circle class="cls-20" cx="4.216" cy="4.216" r=".281"/>
-          <circle class="cls-20" cx="4.693" cy="3.739" r=".281"/>
-          <circle class="cls-20" cx="3.261" cy="4.216" r=".281"/>
-          <circle class="cls-20" cx="3.739" cy="3.739" r=".281"/>
-          <circle class="cls-20" cx="4.216" cy="3.261" r=".281"/>
-          <circle class="cls-20" cx="2.784" cy="3.739" r=".281"/>
-          <circle class="cls-20" cx="3.261" cy="3.261" r=".281"/>
-          <circle class="cls-20" cx="3.739" cy="2.784" r=".281"/>
-          <circle class="cls-20" cx="2.307" cy="3.261" r=".281"/>
-          <circle class="cls-20" cx="2.784" cy="2.784" r=".281"/>
-          <circle class="cls-20" cx="3.261" cy="2.307" r=".281"/>
-          <circle class="cls-20" cx="1.829" cy="2.784" r=".281"/>
-          <circle class="cls-20" cx="2.307" cy="2.307" r=".281"/>
-          <circle class="cls-20" cx="2.784" cy="1.829" r=".281"/>
+          <circle class="cls-21" cx="9.466" cy="10.421" r=".281"/>
+          <circle class="cls-21" cx="9.943" cy="9.943" r=".281"/>
+          <circle class="cls-21" cx="10.421" cy="9.466" r=".281"/>
+          <circle class="cls-21" cx="8.989" cy="9.943" r=".281"/>
+          <circle class="cls-21" cx="9.466" cy="9.466" r=".281"/>
+          <circle class="cls-21" cx="9.943" cy="8.989" r=".281"/>
+          <circle class="cls-21" cx="8.511" cy="9.466" r=".281"/>
+          <circle class="cls-21" cx="8.989" cy="8.989" r=".281"/>
+          <circle class="cls-21" cx="9.466" cy="8.511" r=".281"/>
+          <circle class="cls-21" cx="8.034" cy="8.989" r=".281"/>
+          <circle class="cls-21" cx="8.511" cy="8.511" r=".281"/>
+          <circle class="cls-21" cx="8.989" cy="8.034" r=".281"/>
+          <circle class="cls-21" cx="7.557" cy="8.511" r=".281"/>
+          <circle class="cls-21" cx="8.034" cy="8.034" r=".281"/>
+          <circle class="cls-21" cx="8.511" cy="7.557" r=".281"/>
+          <circle class="cls-21" cx="7.08" cy="8.034" r=".281"/>
+          <circle class="cls-21" cx="7.557" cy="7.557" r=".281"/>
+          <circle class="cls-21" cx="8.034" cy="7.08" r=".281"/>
+          <circle class="cls-21" cx="6.602" cy="7.557" r=".281"/>
+          <circle class="cls-21" cx="7.08" cy="7.08" r=".281"/>
+          <circle class="cls-21" cx="7.557" cy="6.602" r=".281"/>
+          <circle class="cls-21" cx="6.125" cy="7.08" r=".281"/>
+          <circle class="cls-21" cx="6.602" cy="6.602" r=".281"/>
+          <circle class="cls-21" cx="7.08" cy="6.125" r=".281"/>
+          <circle class="cls-21" cx="5.648" cy="6.602" r=".281"/>
+          <circle class="cls-21" cx="6.125" cy="6.125" r=".281"/>
+          <circle class="cls-21" cx="6.602" cy="5.648" r=".281"/>
+          <circle class="cls-21" cx="5.17" cy="6.125" r=".281"/>
+          <circle class="cls-21" cx="5.648" cy="5.648" r=".281"/>
+          <circle class="cls-21" cx="6.125" cy="5.17" r=".281"/>
+          <circle class="cls-21" cx="4.693" cy="5.648" r=".281"/>
+          <circle class="cls-21" cx="5.17" cy="5.17" r=".281"/>
+          <circle class="cls-21" cx="5.648" cy="4.693" r=".281"/>
+          <circle class="cls-21" cx="4.216" cy="5.17" r=".281"/>
+          <circle class="cls-21" cx="4.693" cy="4.693" r=".281"/>
+          <circle class="cls-21" cx="5.17" cy="4.216" r=".281"/>
+          <circle class="cls-21" cx="3.739" cy="4.693" r=".281"/>
+          <circle class="cls-21" cx="4.216" cy="4.216" r=".281"/>
+          <circle class="cls-21" cx="4.693" cy="3.739" r=".281"/>
+          <circle class="cls-21" cx="3.261" cy="4.216" r=".281"/>
+          <circle class="cls-21" cx="3.739" cy="3.739" r=".281"/>
+          <circle class="cls-21" cx="4.216" cy="3.261" r=".281"/>
+          <circle class="cls-21" cx="2.784" cy="3.739" r=".281"/>
+          <circle class="cls-21" cx="3.261" cy="3.261" r=".281"/>
+          <circle class="cls-21" cx="3.739" cy="2.784" r=".281"/>
+          <circle class="cls-21" cx="2.307" cy="3.261" r=".281"/>
+          <circle class="cls-21" cx="2.784" cy="2.784" r=".281"/>
+          <circle class="cls-21" cx="3.261" cy="2.307" r=".281"/>
+          <circle class="cls-21" cx="1.829" cy="2.784" r=".281"/>
+          <circle class="cls-21" cx="2.307" cy="2.307" r=".281"/>
+          <circle class="cls-21" cx="2.784" cy="1.829" r=".281"/>
         </g>
         <g>
-          <circle class="cls-25" cx="2.784" cy="10.421" r=".281"/>
-          <circle class="cls-25" cx="2.307" cy="9.943" r=".281"/>
-          <circle class="cls-25" cx="1.829" cy="9.466" r=".281"/>
-          <circle class="cls-25" cx="3.261" cy="9.943" r=".281"/>
-          <circle class="cls-25" cx="2.784" cy="9.466" r=".281"/>
-          <circle class="cls-25" cx="2.307" cy="8.989" r=".281"/>
-          <circle class="cls-25" cx="3.739" cy="9.466" r=".281"/>
-          <circle class="cls-25" cx="3.261" cy="8.989" r=".281"/>
-          <circle class="cls-25" cx="2.784" cy="8.511" r=".281"/>
-          <circle class="cls-25" cx="4.216" cy="8.989" r=".281"/>
-          <circle class="cls-25" cx="3.739" cy="8.511" r=".281"/>
-          <circle class="cls-25" cx="3.261" cy="8.034" r=".281"/>
-          <circle class="cls-25" cx="4.693" cy="8.511" r=".281"/>
-          <circle class="cls-25" cx="4.216" cy="8.034" r=".281"/>
-          <circle class="cls-25" cx="3.739" cy="7.557" r=".281"/>
-          <circle class="cls-25" cx="5.17" cy="8.034" r=".281"/>
-          <circle class="cls-25" cx="4.693" cy="7.557" r=".281"/>
-          <circle class="cls-25" cx="4.216" cy="7.08" r=".281"/>
-          <circle class="cls-25" cx="5.648" cy="7.557" r=".281"/>
-          <circle class="cls-25" cx="5.17" cy="7.08" r=".281"/>
-          <circle class="cls-25" cx="4.693" cy="6.602" r=".281"/>
-          <circle class="cls-25" cx="7.557" cy="5.648" r=".281"/>
-          <circle class="cls-25" cx="7.08" cy="5.17" r=".281"/>
-          <circle class="cls-25" cx="6.602" cy="4.693" r=".281"/>
-          <circle class="cls-25" cx="8.034" cy="5.17" r=".281"/>
-          <circle class="cls-25" cx="7.557" cy="4.693" r=".281"/>
-          <circle class="cls-25" cx="7.08" cy="4.216" r=".281"/>
-          <circle class="cls-25" cx="8.511" cy="4.693" r=".281"/>
-          <circle class="cls-25" cx="8.034" cy="4.216" r=".281"/>
-          <circle class="cls-25" cx="7.557" cy="3.739" r=".281"/>
-          <circle class="cls-25" cx="8.989" cy="4.216" r=".281"/>
-          <circle class="cls-25" cx="8.511" cy="3.739" r=".281"/>
-          <circle class="cls-25" cx="8.034" cy="3.261" r=".281"/>
-          <circle class="cls-25" cx="9.466" cy="3.739" r=".281"/>
-          <circle class="cls-25" cx="8.989" cy="3.261" r=".281"/>
-          <circle class="cls-25" cx="8.511" cy="2.784" r=".281"/>
-          <circle class="cls-25" cx="9.943" cy="3.261" r=".281"/>
-          <circle class="cls-25" cx="9.466" cy="2.784" r=".281"/>
-          <circle class="cls-25" cx="8.989" cy="2.307" r=".281"/>
-          <circle class="cls-25" cx="10.421" cy="2.784" r=".281"/>
-          <circle class="cls-25" cx="9.943" cy="2.307" r=".281"/>
-          <circle class="cls-25" cx="9.466" cy="1.829" r=".281"/>
+          <circle class="cls-26" cx="2.784" cy="10.421" r=".281"/>
+          <circle class="cls-26" cx="2.307" cy="9.943" r=".281"/>
+          <circle class="cls-26" cx="1.829" cy="9.466" r=".281"/>
+          <circle class="cls-26" cx="3.261" cy="9.943" r=".281"/>
+          <circle class="cls-26" cx="2.784" cy="9.466" r=".281"/>
+          <circle class="cls-26" cx="2.307" cy="8.989" r=".281"/>
+          <circle class="cls-26" cx="3.739" cy="9.466" r=".281"/>
+          <circle class="cls-26" cx="3.261" cy="8.989" r=".281"/>
+          <circle class="cls-26" cx="2.784" cy="8.511" r=".281"/>
+          <circle class="cls-26" cx="4.216" cy="8.989" r=".281"/>
+          <circle class="cls-26" cx="3.739" cy="8.511" r=".281"/>
+          <circle class="cls-26" cx="3.261" cy="8.034" r=".281"/>
+          <circle class="cls-26" cx="4.693" cy="8.511" r=".281"/>
+          <circle class="cls-26" cx="4.216" cy="8.034" r=".281"/>
+          <circle class="cls-26" cx="3.739" cy="7.557" r=".281"/>
+          <circle class="cls-26" cx="5.17" cy="8.034" r=".281"/>
+          <circle class="cls-26" cx="4.693" cy="7.557" r=".281"/>
+          <circle class="cls-26" cx="4.216" cy="7.08" r=".281"/>
+          <circle class="cls-26" cx="5.648" cy="7.557" r=".281"/>
+          <circle class="cls-26" cx="5.17" cy="7.08" r=".281"/>
+          <circle class="cls-26" cx="4.693" cy="6.602" r=".281"/>
+          <circle class="cls-26" cx="7.557" cy="5.648" r=".281"/>
+          <circle class="cls-26" cx="7.08" cy="5.17" r=".281"/>
+          <circle class="cls-26" cx="6.602" cy="4.693" r=".281"/>
+          <circle class="cls-26" cx="8.034" cy="5.17" r=".281"/>
+          <circle class="cls-26" cx="7.557" cy="4.693" r=".281"/>
+          <circle class="cls-26" cx="7.08" cy="4.216" r=".281"/>
+          <circle class="cls-26" cx="8.511" cy="4.693" r=".281"/>
+          <circle class="cls-26" cx="8.034" cy="4.216" r=".281"/>
+          <circle class="cls-26" cx="7.557" cy="3.739" r=".281"/>
+          <circle class="cls-26" cx="8.989" cy="4.216" r=".281"/>
+          <circle class="cls-26" cx="8.511" cy="3.739" r=".281"/>
+          <circle class="cls-26" cx="8.034" cy="3.261" r=".281"/>
+          <circle class="cls-26" cx="9.466" cy="3.739" r=".281"/>
+          <circle class="cls-26" cx="8.989" cy="3.261" r=".281"/>
+          <circle class="cls-26" cx="8.511" cy="2.784" r=".281"/>
+          <circle class="cls-26" cx="9.943" cy="3.261" r=".281"/>
+          <circle class="cls-26" cx="9.466" cy="2.784" r=".281"/>
+          <circle class="cls-26" cx="8.989" cy="2.307" r=".281"/>
+          <circle class="cls-26" cx="10.421" cy="2.784" r=".281"/>
+          <circle class="cls-26" cx="9.943" cy="2.307" r=".281"/>
+          <circle class="cls-26" cx="9.466" cy="1.829" r=".281"/>
         </g>
       </g>
     </symbol>
@@ -605,130 +628,130 @@
       <g>
         <rect class="cls-11" x=".5" y=".5" width="11.25" height="15"/>
         <rect x=".5" y=".5" width="11.25" height="11.25"/>
-        <rect class="cls-21" x=".5" y="11.75" width="11.25" height="3.75"/>
+        <rect class="cls-22" x=".5" y="11.75" width="11.25" height="3.75"/>
         <g>
-          <circle class="cls-20" cx="7.125" cy="9.215" r=".187"/>
-          <circle class="cls-20" cx="7.625" cy="9.215" r=".187"/>
-          <circle class="cls-20" cx="8.125" cy="9.215" r=".187"/>
-          <circle class="cls-20" cx="8.625" cy="9.215" r=".187"/>
-          <circle class="cls-20" cx="7.375" cy="9.66" r=".187"/>
-          <circle class="cls-20" cx="7.875" cy="9.66" r=".187"/>
-          <circle class="cls-20" cx="8.375" cy="9.66" r=".187"/>
-          <circle class="cls-20" cx="8.875" cy="9.66" r=".187"/>
-          <circle class="cls-20" cx="6.875" cy="8.774" r=".187"/>
-          <circle class="cls-20" cx="7.375" cy="8.774" r=".187"/>
-          <circle class="cls-20" cx="7.875" cy="8.774" r=".187"/>
-          <circle class="cls-20" cx="8.375" cy="8.774" r=".187"/>
-          <circle class="cls-20" cx="6.625" cy="8.332" r=".187"/>
-          <circle class="cls-20" cx="7.125" cy="8.332" r=".187"/>
-          <circle class="cls-20" cx="7.625" cy="8.332" r=".187"/>
-          <circle class="cls-20" cx="8.125" cy="8.332" r=".187"/>
-          <circle class="cls-20" cx="6.375" cy="7.89" r=".187"/>
-          <circle class="cls-20" cx="6.875" cy="7.89" r=".187"/>
-          <circle class="cls-20" cx="7.375" cy="7.89" r=".187"/>
-          <circle class="cls-20" cx="7.875" cy="7.89" r=".187"/>
-          <circle class="cls-20" cx="6.125" cy="7.449" r=".187"/>
-          <circle class="cls-20" cx="6.625" cy="7.449" r=".187"/>
-          <circle class="cls-20" cx="7.125" cy="7.449" r=".187"/>
-          <circle class="cls-20" cx="7.625" cy="7.449" r=".187"/>
-          <circle class="cls-20" cx="5.875" cy="7.007" r=".187"/>
-          <circle class="cls-20" cx="6.375" cy="7.007" r=".187"/>
-          <circle class="cls-20" cx="6.875" cy="7.007" r=".187"/>
-          <circle class="cls-20" cx="7.375" cy="7.007" r=".187"/>
-          <circle class="cls-20" cx="5.625" cy="6.565" r=".187"/>
-          <circle class="cls-20" cx="6.125" cy="6.565" r=".187"/>
-          <circle class="cls-20" cx="6.625" cy="6.565" r=".187"/>
-          <circle class="cls-20" cx="7.125" cy="6.565" r=".187"/>
-          <circle class="cls-20" cx="5.375" cy="6.124" r=".187"/>
-          <circle class="cls-20" cx="5.875" cy="6.124" r=".187"/>
-          <circle class="cls-20" cx="6.375" cy="6.124" r=".187"/>
-          <circle class="cls-20" cx="6.875" cy="6.124" r=".187"/>
-          <circle class="cls-20" cx="5.125" cy="5.682" r=".187"/>
-          <circle class="cls-20" cx="5.625" cy="5.682" r=".187"/>
-          <circle class="cls-20" cx="6.125" cy="5.682" r=".187"/>
-          <circle class="cls-20" cx="6.625" cy="5.682" r=".187"/>
-          <circle class="cls-20" cx="4.875" cy="5.24" r=".187"/>
-          <circle class="cls-20" cx="5.375" cy="5.24" r=".187"/>
-          <circle class="cls-20" cx="5.875" cy="5.24" r=".187"/>
-          <circle class="cls-20" cx="6.375" cy="5.24" r=".187"/>
-          <circle class="cls-20" cx="4.625" cy="4.799" r=".187"/>
-          <circle class="cls-20" cx="5.125" cy="4.799" r=".187"/>
-          <circle class="cls-20" cx="5.625" cy="4.799" r=".187"/>
-          <circle class="cls-20" cx="6.125" cy="4.799" r=".187"/>
-          <circle class="cls-20" cx="4.375" cy="4.357" r=".187"/>
-          <circle class="cls-20" cx="4.875" cy="4.357" r=".187"/>
-          <circle class="cls-20" cx="5.375" cy="4.357" r=".187"/>
-          <circle class="cls-20" cx="5.875" cy="4.357" r=".187"/>
-          <circle class="cls-20" cx="4.125" cy="3.915" r=".187"/>
-          <circle class="cls-20" cx="4.625" cy="3.915" r=".187"/>
-          <circle class="cls-20" cx="5.125" cy="3.915" r=".187"/>
-          <circle class="cls-20" cx="5.625" cy="3.915" r=".187"/>
-          <circle class="cls-20" cx="3.875" cy="3.474" r=".187"/>
-          <circle class="cls-20" cx="4.375" cy="3.474" r=".187"/>
-          <circle class="cls-20" cx="4.875" cy="3.474" r=".187"/>
-          <circle class="cls-20" cx="5.375" cy="3.474" r=".187"/>
-          <circle class="cls-20" cx="3.625" cy="3.032" r=".187"/>
-          <circle class="cls-20" cx="4.125" cy="3.032" r=".187"/>
-          <circle class="cls-20" cx="4.625" cy="3.032" r=".187"/>
-          <circle class="cls-20" cx="5.125" cy="3.032" r=".187"/>
-          <circle class="cls-20" cx="3.375" cy="2.59" r=".187"/>
-          <circle class="cls-20" cx="3.875" cy="2.59" r=".187"/>
-          <circle class="cls-20" cx="4.375" cy="2.59" r=".187"/>
-          <circle class="cls-20" cx="4.875" cy="2.59" r=".187"/>
+          <circle class="cls-21" cx="7.125" cy="9.215" r=".187"/>
+          <circle class="cls-21" cx="7.625" cy="9.215" r=".187"/>
+          <circle class="cls-21" cx="8.125" cy="9.215" r=".187"/>
+          <circle class="cls-21" cx="8.625" cy="9.215" r=".187"/>
+          <circle class="cls-21" cx="7.375" cy="9.66" r=".187"/>
+          <circle class="cls-21" cx="7.875" cy="9.66" r=".187"/>
+          <circle class="cls-21" cx="8.375" cy="9.66" r=".187"/>
+          <circle class="cls-21" cx="8.875" cy="9.66" r=".187"/>
+          <circle class="cls-21" cx="6.875" cy="8.774" r=".187"/>
+          <circle class="cls-21" cx="7.375" cy="8.774" r=".187"/>
+          <circle class="cls-21" cx="7.875" cy="8.774" r=".187"/>
+          <circle class="cls-21" cx="8.375" cy="8.774" r=".187"/>
+          <circle class="cls-21" cx="6.625" cy="8.332" r=".187"/>
+          <circle class="cls-21" cx="7.125" cy="8.332" r=".187"/>
+          <circle class="cls-21" cx="7.625" cy="8.332" r=".187"/>
+          <circle class="cls-21" cx="8.125" cy="8.332" r=".187"/>
+          <circle class="cls-21" cx="6.375" cy="7.89" r=".187"/>
+          <circle class="cls-21" cx="6.875" cy="7.89" r=".187"/>
+          <circle class="cls-21" cx="7.375" cy="7.89" r=".187"/>
+          <circle class="cls-21" cx="7.875" cy="7.89" r=".187"/>
+          <circle class="cls-21" cx="6.125" cy="7.449" r=".187"/>
+          <circle class="cls-21" cx="6.625" cy="7.449" r=".187"/>
+          <circle class="cls-21" cx="7.125" cy="7.449" r=".187"/>
+          <circle class="cls-21" cx="7.625" cy="7.449" r=".187"/>
+          <circle class="cls-21" cx="5.875" cy="7.007" r=".187"/>
+          <circle class="cls-21" cx="6.375" cy="7.007" r=".187"/>
+          <circle class="cls-21" cx="6.875" cy="7.007" r=".187"/>
+          <circle class="cls-21" cx="7.375" cy="7.007" r=".187"/>
+          <circle class="cls-21" cx="5.625" cy="6.565" r=".187"/>
+          <circle class="cls-21" cx="6.125" cy="6.565" r=".187"/>
+          <circle class="cls-21" cx="6.625" cy="6.565" r=".187"/>
+          <circle class="cls-21" cx="7.125" cy="6.565" r=".187"/>
+          <circle class="cls-21" cx="5.375" cy="6.124" r=".187"/>
+          <circle class="cls-21" cx="5.875" cy="6.124" r=".187"/>
+          <circle class="cls-21" cx="6.375" cy="6.124" r=".187"/>
+          <circle class="cls-21" cx="6.875" cy="6.124" r=".187"/>
+          <circle class="cls-21" cx="5.125" cy="5.682" r=".187"/>
+          <circle class="cls-21" cx="5.625" cy="5.682" r=".187"/>
+          <circle class="cls-21" cx="6.125" cy="5.682" r=".187"/>
+          <circle class="cls-21" cx="6.625" cy="5.682" r=".187"/>
+          <circle class="cls-21" cx="4.875" cy="5.24" r=".187"/>
+          <circle class="cls-21" cx="5.375" cy="5.24" r=".187"/>
+          <circle class="cls-21" cx="5.875" cy="5.24" r=".187"/>
+          <circle class="cls-21" cx="6.375" cy="5.24" r=".187"/>
+          <circle class="cls-21" cx="4.625" cy="4.799" r=".187"/>
+          <circle class="cls-21" cx="5.125" cy="4.799" r=".187"/>
+          <circle class="cls-21" cx="5.625" cy="4.799" r=".187"/>
+          <circle class="cls-21" cx="6.125" cy="4.799" r=".187"/>
+          <circle class="cls-21" cx="4.375" cy="4.357" r=".187"/>
+          <circle class="cls-21" cx="4.875" cy="4.357" r=".187"/>
+          <circle class="cls-21" cx="5.375" cy="4.357" r=".187"/>
+          <circle class="cls-21" cx="5.875" cy="4.357" r=".187"/>
+          <circle class="cls-21" cx="4.125" cy="3.915" r=".187"/>
+          <circle class="cls-21" cx="4.625" cy="3.915" r=".187"/>
+          <circle class="cls-21" cx="5.125" cy="3.915" r=".187"/>
+          <circle class="cls-21" cx="5.625" cy="3.915" r=".187"/>
+          <circle class="cls-21" cx="3.875" cy="3.474" r=".187"/>
+          <circle class="cls-21" cx="4.375" cy="3.474" r=".187"/>
+          <circle class="cls-21" cx="4.875" cy="3.474" r=".187"/>
+          <circle class="cls-21" cx="5.375" cy="3.474" r=".187"/>
+          <circle class="cls-21" cx="3.625" cy="3.032" r=".187"/>
+          <circle class="cls-21" cx="4.125" cy="3.032" r=".187"/>
+          <circle class="cls-21" cx="4.625" cy="3.032" r=".187"/>
+          <circle class="cls-21" cx="5.125" cy="3.032" r=".187"/>
+          <circle class="cls-21" cx="3.375" cy="2.59" r=".187"/>
+          <circle class="cls-21" cx="3.875" cy="2.59" r=".187"/>
+          <circle class="cls-21" cx="4.375" cy="2.59" r=".187"/>
+          <circle class="cls-21" cx="4.875" cy="2.59" r=".187"/>
         </g>
         <g>
-          <circle class="cls-28" cx="5.125" cy="9.215" r=".187"/>
-          <circle class="cls-28" cx="4.625" cy="9.215" r=".187"/>
-          <circle class="cls-28" cx="4.125" cy="9.215" r=".187"/>
-          <circle class="cls-28" cx="3.625" cy="9.215" r=".187"/>
-          <circle class="cls-28" cx="4.875" cy="9.66" r=".187"/>
-          <circle class="cls-28" cx="4.375" cy="9.66" r=".187"/>
-          <circle class="cls-28" cx="3.875" cy="9.66" r=".187"/>
-          <circle class="cls-28" cx="3.375" cy="9.66" r=".187"/>
-          <circle class="cls-28" cx="5.375" cy="8.774" r=".187"/>
-          <circle class="cls-28" cx="4.875" cy="8.774" r=".187"/>
-          <circle class="cls-28" cx="4.375" cy="8.774" r=".187"/>
-          <circle class="cls-28" cx="3.875" cy="8.774" r=".187"/>
-          <circle class="cls-28" cx="5.625" cy="8.332" r=".187"/>
-          <circle class="cls-28" cx="5.125" cy="8.332" r=".187"/>
-          <circle class="cls-28" cx="4.625" cy="8.332" r=".187"/>
-          <circle class="cls-28" cx="4.125" cy="8.332" r=".187"/>
-          <circle class="cls-28" cx="5.875" cy="7.89" r=".187"/>
-          <circle class="cls-28" cx="5.375" cy="7.89" r=".187"/>
-          <circle class="cls-28" cx="4.875" cy="7.89" r=".187"/>
-          <circle class="cls-28" cx="4.375" cy="7.89" r=".187"/>
-          <circle class="cls-28" cx="5.625" cy="7.449" r=".187"/>
-          <circle class="cls-28" cx="5.125" cy="7.449" r=".187"/>
-          <circle class="cls-28" cx="4.625" cy="7.449" r=".187"/>
-          <circle class="cls-28" cx="5.375" cy="7.007" r=".187"/>
-          <circle class="cls-28" cx="4.875" cy="7.007" r=".187"/>
-          <circle class="cls-28" cx="5.125" cy="6.565" r=".187"/>
-          <circle class="cls-28" cx="7.125" cy="5.682" r=".187"/>
-          <circle class="cls-28" cx="7.375" cy="5.24" r=".187"/>
-          <circle class="cls-28" cx="6.875" cy="5.24" r=".187"/>
-          <circle class="cls-28" cx="7.625" cy="4.799" r=".187"/>
-          <circle class="cls-28" cx="7.125" cy="4.799" r=".187"/>
-          <circle class="cls-28" cx="6.625" cy="4.799" r=".187"/>
-          <circle class="cls-28" cx="7.875" cy="4.357" r=".187"/>
-          <circle class="cls-28" cx="7.375" cy="4.357" r=".187"/>
-          <circle class="cls-28" cx="6.875" cy="4.357" r=".187"/>
-          <circle class="cls-28" cx="6.375" cy="4.357" r=".187"/>
-          <circle class="cls-28" cx="8.125" cy="3.915" r=".187"/>
-          <circle class="cls-28" cx="7.625" cy="3.915" r=".187"/>
-          <circle class="cls-28" cx="7.125" cy="3.915" r=".187"/>
-          <circle class="cls-28" cx="6.625" cy="3.915" r=".187"/>
-          <circle class="cls-28" cx="8.375" cy="3.474" r=".187"/>
-          <circle class="cls-28" cx="7.875" cy="3.474" r=".187"/>
-          <circle class="cls-28" cx="7.375" cy="3.474" r=".187"/>
-          <circle class="cls-28" cx="6.875" cy="3.474" r=".187"/>
-          <circle class="cls-28" cx="8.625" cy="3.032" r=".187"/>
-          <circle class="cls-28" cx="8.125" cy="3.032" r=".187"/>
-          <circle class="cls-28" cx="7.625" cy="3.032" r=".187"/>
-          <circle class="cls-28" cx="7.125" cy="3.032" r=".187"/>
-          <circle class="cls-28" cx="8.875" cy="2.59" r=".187"/>
-          <circle class="cls-28" cx="8.375" cy="2.59" r=".187"/>
-          <circle class="cls-28" cx="7.875" cy="2.59" r=".187"/>
-          <circle class="cls-28" cx="7.375" cy="2.59" r=".187"/>
+          <circle class="cls-30" cx="5.125" cy="9.215" r=".187"/>
+          <circle class="cls-30" cx="4.625" cy="9.215" r=".187"/>
+          <circle class="cls-30" cx="4.125" cy="9.215" r=".187"/>
+          <circle class="cls-30" cx="3.625" cy="9.215" r=".187"/>
+          <circle class="cls-30" cx="4.875" cy="9.66" r=".187"/>
+          <circle class="cls-30" cx="4.375" cy="9.66" r=".187"/>
+          <circle class="cls-30" cx="3.875" cy="9.66" r=".187"/>
+          <circle class="cls-30" cx="3.375" cy="9.66" r=".187"/>
+          <circle class="cls-30" cx="5.375" cy="8.774" r=".187"/>
+          <circle class="cls-30" cx="4.875" cy="8.774" r=".187"/>
+          <circle class="cls-30" cx="4.375" cy="8.774" r=".187"/>
+          <circle class="cls-30" cx="3.875" cy="8.774" r=".187"/>
+          <circle class="cls-30" cx="5.625" cy="8.332" r=".187"/>
+          <circle class="cls-30" cx="5.125" cy="8.332" r=".187"/>
+          <circle class="cls-30" cx="4.625" cy="8.332" r=".187"/>
+          <circle class="cls-30" cx="4.125" cy="8.332" r=".187"/>
+          <circle class="cls-30" cx="5.875" cy="7.89" r=".187"/>
+          <circle class="cls-30" cx="5.375" cy="7.89" r=".187"/>
+          <circle class="cls-30" cx="4.875" cy="7.89" r=".187"/>
+          <circle class="cls-30" cx="4.375" cy="7.89" r=".187"/>
+          <circle class="cls-30" cx="5.625" cy="7.449" r=".187"/>
+          <circle class="cls-30" cx="5.125" cy="7.449" r=".187"/>
+          <circle class="cls-30" cx="4.625" cy="7.449" r=".187"/>
+          <circle class="cls-30" cx="5.375" cy="7.007" r=".187"/>
+          <circle class="cls-30" cx="4.875" cy="7.007" r=".187"/>
+          <circle class="cls-30" cx="5.125" cy="6.565" r=".187"/>
+          <circle class="cls-30" cx="7.125" cy="5.682" r=".187"/>
+          <circle class="cls-30" cx="7.375" cy="5.24" r=".187"/>
+          <circle class="cls-30" cx="6.875" cy="5.24" r=".187"/>
+          <circle class="cls-30" cx="7.625" cy="4.799" r=".187"/>
+          <circle class="cls-30" cx="7.125" cy="4.799" r=".187"/>
+          <circle class="cls-30" cx="6.625" cy="4.799" r=".187"/>
+          <circle class="cls-30" cx="7.875" cy="4.357" r=".187"/>
+          <circle class="cls-30" cx="7.375" cy="4.357" r=".187"/>
+          <circle class="cls-30" cx="6.875" cy="4.357" r=".187"/>
+          <circle class="cls-30" cx="6.375" cy="4.357" r=".187"/>
+          <circle class="cls-30" cx="8.125" cy="3.915" r=".187"/>
+          <circle class="cls-30" cx="7.625" cy="3.915" r=".187"/>
+          <circle class="cls-30" cx="7.125" cy="3.915" r=".187"/>
+          <circle class="cls-30" cx="6.625" cy="3.915" r=".187"/>
+          <circle class="cls-30" cx="8.375" cy="3.474" r=".187"/>
+          <circle class="cls-30" cx="7.875" cy="3.474" r=".187"/>
+          <circle class="cls-30" cx="7.375" cy="3.474" r=".187"/>
+          <circle class="cls-30" cx="6.875" cy="3.474" r=".187"/>
+          <circle class="cls-30" cx="8.625" cy="3.032" r=".187"/>
+          <circle class="cls-30" cx="8.125" cy="3.032" r=".187"/>
+          <circle class="cls-30" cx="7.625" cy="3.032" r=".187"/>
+          <circle class="cls-30" cx="7.125" cy="3.032" r=".187"/>
+          <circle class="cls-30" cx="8.875" cy="2.59" r=".187"/>
+          <circle class="cls-30" cx="8.375" cy="2.59" r=".187"/>
+          <circle class="cls-30" cx="7.875" cy="2.59" r=".187"/>
+          <circle class="cls-30" cx="7.375" cy="2.59" r=".187"/>
         </g>
       </g>
     </symbol>
@@ -738,9 +761,9 @@
       <g>
         <use width="12.25" height="4.75" transform="translate(5433.609 4131.741) rotate(-50.636)" xlink:href="#New_Symbol_4"/>
         <g>
-          <path class="cls-22" d="M5439.004,4131.037l-.458-.375-.829,1.011-.3-.246-.673-2.037.388-.473,1.41,1.157.238-.291.291.238-.238.291.457.375-.286.349ZM5437.705,4131.094l.554-.674-.486-.398c-.238-.196-.459-.383-.658-.561l-.005.006c.119.263.211.492.275.686l.32.94Z"/>
-          <path class="cls-22" d="M5440.389,4129.431c-.217.264-.474.376-.772.336s-.621-.201-.968-.485c-.748-.614-.909-1.18-.485-1.697.201-.245.448-.354.74-.323.294.03.625.196.994.499.344.283.565.566.665.851.099.285.04.558-.174.82ZM5440.104,4129.192c.207-.254.033-.608-.521-1.063-.27-.222-.502-.357-.697-.407s-.344-.013-.445.111c-.102.124-.11.276-.025.457.084.182.259.381.524.599.278.229.517.368.714.417.197.05.348.012.451-.114Z"/>
-          <path class="cls-22" d="M5441.79,4127.642l-1.182-.969c-.239-.196-.432-.361-.578-.495l-.005.006c.013.117.019.258.02.424v.188s-.403-.011-.403-.011l.02-.951.277-.337,2.158,1.771-.307.375Z"/>
+          <path class="cls-23" d="M5439.004,4131.037l-.458-.375-.829,1.011-.3-.246-.673-2.037.388-.473,1.41,1.157.238-.291.291.238-.238.291.457.375-.286.349ZM5437.705,4131.094l.554-.674-.486-.398c-.238-.196-.459-.383-.658-.561l-.005.006c.119.263.211.492.275.686l.32.94Z"/>
+          <path class="cls-23" d="M5440.389,4129.431c-.217.264-.474.376-.772.336s-.621-.201-.968-.485c-.748-.614-.909-1.18-.485-1.697.201-.245.448-.354.74-.323.294.03.625.196.994.499.344.283.565.566.665.851.099.285.04.558-.174.82ZM5440.104,4129.192c.207-.254.033-.608-.521-1.063-.27-.222-.502-.357-.697-.407s-.344-.013-.445.111c-.102.124-.11.276-.025.457.084.182.259.381.524.599.278.229.517.368.714.417.197.05.348.012.451-.114Z"/>
+          <path class="cls-23" d="M5441.79,4127.642l-1.182-.969c-.239-.196-.432-.361-.578-.495l-.005.006c.013.117.019.258.02.424v.188s-.403-.011-.403-.011l.02-.951.277-.337,2.158,1.771-.307.375Z"/>
         </g>
       </g>
       <g>
@@ -916,9 +939,9 @@
       <g>
         <use width="12.25" height="4.75" transform="translate(6635.703 4613.908) rotate(76.281)" xlink:href="#New_Symbol_4"/>
         <g>
-          <path class="cls-22" d="M6632.998,4618.651l.574-.141-.311-1.271.378-.092,2.032.685.145.595-1.771.433.089.366-.365.089-.089-.365-.575.14-.106-.438ZM6633.731,4617.578l.207.848.61-.149c.301-.073.582-.137.844-.189l-.002-.008c-.282-.062-.52-.127-.715-.192l-.944-.309Z"/>
-          <path class="cls-22" d="M6633.276,4619.792l.42-.103c.501.37.884.618,1.147.748.264.129.491.17.684.123.146-.035.246-.11.295-.223.05-.112.056-.244.018-.397-.049-.202-.16-.395-.334-.577l.385-.147c.16.199.276.443.347.731.065.267.051.5-.043.701s-.262.332-.506.392c-.173.042-.36.033-.56-.028-.201-.061-.455-.188-.763-.382-.222-.141-.425-.292-.608-.452l-.008.002c.066.238.136.507.209.805l.124.51-.369.09-.438-1.792Z"/>
-          <path class="cls-22" d="M6633.959,4622.789c-.061-.248-.084-.49-.066-.725l.406-.075c-.041.263-.037.494.012.693.045.182.119.318.225.411.104.092.232.12.383.083.303-.073.391-.37.264-.889-.013-.054-.023-.096-.033-.123l.357-.087c.004.026.012.065.024.117.06.246.142.428.246.544.104.115.227.156.37.121.126-.03.213-.104.258-.221.046-.117.049-.257.01-.417-.051-.21-.148-.405-.291-.588l.373-.12c.129.188.225.412.287.672.072.295.066.542-.018.741-.085.198-.238.325-.461.38-.177.043-.335.018-.475-.077-.14-.096-.244-.241-.314-.438l-.012.003c.032.212.004.397-.087.557-.09.159-.229.261-.415.307-.238.059-.452.009-.642-.149-.19-.158-.323-.398-.401-.72Z"/>
+          <path class="cls-23" d="M6632.998,4618.651l.574-.141-.311-1.271.378-.092,2.032.685.145.595-1.771.433.089.366-.365.089-.089-.365-.575.14-.106-.438ZM6633.731,4617.578l.207.848.61-.149c.301-.073.582-.137.844-.189l-.002-.008c-.282-.062-.52-.127-.715-.192l-.944-.309Z"/>
+          <path class="cls-23" d="M6633.276,4619.792l.42-.103c.501.37.884.618,1.147.748.264.129.491.17.684.123.146-.035.246-.11.295-.223.05-.112.056-.244.018-.397-.049-.202-.16-.395-.334-.577l.385-.147c.16.199.276.443.347.731.065.267.051.5-.043.701s-.262.332-.506.392c-.173.042-.36.033-.56-.028-.201-.061-.455-.188-.763-.382-.222-.141-.425-.292-.608-.452l-.008.002c.066.238.136.507.209.805l.124.51-.369.09-.438-1.792Z"/>
+          <path class="cls-23" d="M6633.959,4622.789c-.061-.248-.084-.49-.066-.725l.406-.075c-.041.263-.037.494.012.693.045.182.119.318.225.411.104.092.232.12.383.083.303-.073.391-.37.264-.889-.013-.054-.023-.096-.033-.123l.357-.087c.004.026.012.065.024.117.06.246.142.428.246.544.104.115.227.156.37.121.126-.03.213-.104.258-.221.046-.117.049-.257.01-.417-.051-.21-.148-.405-.291-.588l.373-.12c.129.188.225.412.287.672.072.295.066.542-.018.741-.085.198-.238.325-.461.38-.177.043-.335.018-.475-.077-.14-.096-.244-.241-.314-.438l-.012.003c.032.212.004.397-.087.557-.09.159-.229.261-.415.307-.238.059-.452.009-.642-.149-.19-.158-.323-.398-.401-.72Z"/>
         </g>
       </g>
       <g>
@@ -930,9 +953,9 @@
       <g>
         <use width="12.25" height="4.75" transform="translate(6680.131 4591.379) rotate(-103.719)" xlink:href="#New_Symbol_4"/>
         <g>
-          <path class="cls-22" d="M6682.837,4586.638l-.575.141.311,1.271-.377.092-2.033-.685-.145-.595,1.772-.433-.089-.366.365-.089.089.365.575-.14.106.438ZM6682.104,4587.711l-.207-.848-.611.149c-.301.073-.582.137-.843.189l.002.008c.282.062.52.127.714.192l.945.309Z"/>
-          <path class="cls-22" d="M6682.385,4584.567c.08.331.016.604-.195.819s-.534.376-.97.481c-.94.229-1.489.02-1.647-.63-.076-.309-.014-.571.186-.787.2-.217.531-.382.995-.495.433-.105.794-.112,1.081-.021s.471.303.551.632ZM6682.023,4584.651c-.078-.319-.467-.393-1.162-.223-.34.083-.588.188-.746.313-.156.126-.217.268-.179.423s.155.254.35.295c.196.042.461.021.795-.06.35-.086.604-.192.762-.32.158-.128.218-.271.181-.429Z"/>
-          <path class="cls-22" d="M6681.876,4582.5c.061.248.083.49.065.725l-.405.075c.04-.263.036-.494-.013-.693-.044-.182-.119-.318-.224-.411-.104-.092-.233-.12-.384-.083-.303.073-.391.37-.264.889.014.054.024.096.033.123l-.357.087c-.003-.026-.012-.065-.023-.117-.061-.246-.143-.428-.246-.544-.104-.115-.227-.156-.37-.121-.126.03-.213.104-.259.221-.045.117-.049.257-.01.417.051.21.149.405.292.588l-.374.12c-.128-.188-.225-.412-.287-.672-.072-.295-.066-.542.019-.741.085-.198.238-.325.461-.38.177-.043.335-.018.474.077.141.096.245.241.315.438l.011-.003c-.031-.212-.003-.397.088-.557.09-.159.229-.261.414-.307.238-.059.453-.009.643.149s.322.398.401.72Z"/>
+          <path class="cls-23" d="M6682.837,4586.638l-.575.141.311,1.271-.377.092-2.033-.685-.145-.595,1.772-.433-.089-.366.365-.089.089.365.575-.14.106.438ZM6682.104,4587.711l-.207-.848-.611.149c-.301.073-.582.137-.843.189l.002.008c.282.062.52.127.714.192l.945.309Z"/>
+          <path class="cls-23" d="M6682.385,4584.567c.08.331.016.604-.195.819s-.534.376-.97.481c-.94.229-1.489.02-1.647-.63-.076-.309-.014-.571.186-.787.2-.217.531-.382.995-.495.433-.105.794-.112,1.081-.021s.471.303.551.632ZM6682.023,4584.651c-.078-.319-.467-.393-1.162-.223-.34.083-.588.188-.746.313-.156.126-.217.268-.179.423s.155.254.35.295c.196.042.461.021.795-.06.35-.086.604-.192.762-.32.158-.128.218-.271.181-.429Z"/>
+          <path class="cls-23" d="M6681.876,4582.5c.061.248.083.49.065.725l-.405.075c.04-.263.036-.494-.013-.693-.044-.182-.119-.318-.224-.411-.104-.092-.233-.12-.384-.083-.303.073-.391.37-.264.889.014.054.024.096.033.123l-.357.087c-.003-.026-.012-.065-.023-.117-.061-.246-.143-.428-.246-.544-.104-.115-.227-.156-.37-.121-.126.03-.213.104-.259.221-.045.117-.049.257-.01.417.051.21.149.405.292.588l-.374.12c-.128-.188-.225-.412-.287-.672-.072-.295-.066-.542.019-.741.085-.198.238-.325.461-.38.177-.043.335-.018.474.077.141.096.245.241.315.438l.011-.003c-.031-.212-.003-.397.088-.557.09-.159.229-.261.414-.307.238-.059.453-.009.643.149s.322.398.401.72Z"/>
         </g>
       </g>
       <g>
@@ -971,9 +994,9 @@
       <g>
         <use width="12.25" height="4.75" transform="translate(6703.592 4617.355) rotate(166.281)" xlink:href="#New_Symbol_4"/>
         <g>
-          <path class="cls-22" d="M6698.85,4614.648l.141.575,1.271-.31.092.377-.685,2.032-.595.145-.433-1.772-.366.089-.089-.365.365-.089-.14-.575.438-.107ZM6699.923,4615.382l-.848.207.149.611c.073.3.137.582.189.843l.008-.002c.062-.282.127-.52.192-.714l.309-.945Z"/>
-          <path class="cls-22" d="M6696.778,4615.101c.331-.081.604-.016.819.195s.376.534.481.969c.229.94.02,1.49-.63,1.648-.309.075-.571.013-.787-.186-.217-.2-.382-.532-.495-.995-.105-.433-.112-.793-.021-1.081s.303-.471.632-.551ZM6696.862,4615.462c-.319.078-.393.466-.223,1.162.083.34.188.588.313.745s.268.217.423.179c.155-.038.254-.155.295-.35.042-.196.021-.461-.06-.795-.086-.35-.192-.604-.32-.762-.128-.158-.271-.218-.429-.18Z"/>
-          <path class="cls-22" d="M6694.7,4615.612c.21-.051.416-.073.618-.064l.091.406c-.209-.037-.409-.032-.598.014-.194.047-.34.132-.437.254-.096.123-.124.267-.083.433.043.176.133.294.27.354.137.061.31.064.52.014.171-.042.344-.119.517-.229l.328,1.444-1.555.379-.088-.361,1.142-.279-.139-.67c-.096.045-.197.082-.303.107-.28.068-.526.048-.737-.061-.213-.109-.35-.292-.412-.548-.069-.282-.025-.531.133-.747.157-.215.402-.363.733-.444Z"/>
+          <path class="cls-23" d="M6698.85,4614.648l.141.575,1.271-.31.092.377-.685,2.032-.595.145-.433-1.772-.366.089-.089-.365.365-.089-.14-.575.438-.107ZM6699.923,4615.382l-.848.207.149.611c.073.3.137.582.189.843l.008-.002c.062-.282.127-.52.192-.714l.309-.945Z"/>
+          <path class="cls-23" d="M6696.778,4615.101c.331-.081.604-.016.819.195s.376.534.481.969c.229.94.02,1.49-.63,1.648-.309.075-.571.013-.787-.186-.217-.2-.382-.532-.495-.995-.105-.433-.112-.793-.021-1.081s.303-.471.632-.551ZM6696.862,4615.462c-.319.078-.393.466-.223,1.162.083.34.188.588.313.745s.268.217.423.179c.155-.038.254-.155.295-.35.042-.196.021-.461-.06-.795-.086-.35-.192-.604-.32-.762-.128-.158-.271-.218-.429-.18Z"/>
+          <path class="cls-23" d="M6694.7,4615.612c.21-.051.416-.073.618-.064l.091.406c-.209-.037-.409-.032-.598.014-.194.047-.34.132-.437.254-.096.123-.124.267-.083.433.043.176.133.294.27.354.137.061.31.064.52.014.171-.042.344-.119.517-.229l.328,1.444-1.555.379-.088-.361,1.142-.279-.139-.67c-.096.045-.197.082-.303.107-.28.068-.526.048-.737-.061-.213-.109-.35-.292-.412-.548-.069-.282-.025-.531.133-.747.157-.215.402-.363.733-.444Z"/>
         </g>
       </g>
       <g>
@@ -1100,9 +1123,9 @@
     <g>
       <use width="12.25" height="4.75" transform="translate(6782.332 4554.722) rotate(-102.163)" xlink:href="#New_Symbol_4"/>
       <g>
-        <path class="cls-22" d="M6785.273,4550.432c.046.211.062.418.048.62l-.408.08c.042-.208.043-.408.002-.598-.042-.196-.123-.343-.242-.443-.12-.1-.263-.131-.431-.095-.177.038-.297.124-.36.259-.063.136-.073.309-.028.52.037.173.109.347.215.522l-1.451.289-.337-1.564.363-.078.248,1.148.674-.12c-.043-.097-.076-.199-.099-.306-.061-.282-.033-.527.08-.735.115-.209.302-.341.561-.396.283-.062.531-.011.742.152s.353.412.424.745Z"/>
-        <path class="cls-22" d="M6784.703,4548.014l-1.493.322c-.302.064-.552.113-.747.145l.002.008c.099.063.213.146.345.249l.147.115-.261.31-.732-.607-.092-.426,2.729-.589.102.474Z"/>
-        <path class="cls-22" d="M6784.285,4545.846c.054.25.07.492.047.727l-.408.063c.047-.262.05-.493.006-.693-.039-.183-.109-.321-.213-.417-.102-.095-.229-.126-.38-.094-.305.066-.401.359-.288.881.012.055.021.096.03.124l-.36.078c-.002-.027-.01-.066-.021-.119-.053-.247-.13-.431-.23-.549-.101-.119-.223-.163-.366-.132-.128.027-.216.099-.265.214-.049.116-.056.255-.021.416.046.211.139.409.275.596l-.377.11c-.122-.192-.212-.419-.268-.679-.064-.298-.052-.544.038-.741.09-.196.247-.319.471-.367.178-.038.335-.008.472.09.137.099.238.247.303.446l.012-.002c-.026-.213.008-.397.102-.554.095-.157.236-.256.424-.296.24-.052.452.004.638.167.185.163.312.406.382.73Z"/>
+        <path class="cls-23" d="M6785.273,4550.432c.046.211.062.418.048.62l-.408.08c.042-.208.043-.408.002-.598-.042-.196-.123-.343-.242-.443-.12-.1-.263-.131-.431-.095-.177.038-.297.124-.36.259-.063.136-.073.309-.028.52.037.173.109.347.215.522l-1.451.289-.337-1.564.363-.078.248,1.148.674-.12c-.043-.097-.076-.199-.099-.306-.061-.282-.033-.527.08-.735.115-.209.302-.341.561-.396.283-.062.531-.011.742.152s.353.412.424.745Z"/>
+        <path class="cls-23" d="M6784.703,4548.014l-1.493.322c-.302.064-.552.113-.747.145l.002.008c.099.063.213.146.345.249l.147.115-.261.31-.732-.607-.092-.426,2.729-.589.102.474Z"/>
+        <path class="cls-23" d="M6784.285,4545.846c.054.25.07.492.047.727l-.408.063c.047-.262.05-.493.006-.693-.039-.183-.109-.321-.213-.417-.102-.095-.229-.126-.38-.094-.305.066-.401.359-.288.881.012.055.021.096.03.124l-.36.078c-.002-.027-.01-.066-.021-.119-.053-.247-.13-.431-.23-.549-.101-.119-.223-.163-.366-.132-.128.027-.216.099-.265.214-.049.116-.056.255-.021.416.046.211.139.409.275.596l-.377.11c-.122-.192-.212-.419-.268-.679-.064-.298-.052-.544.038-.741.09-.196.247-.319.471-.367.178-.038.335-.008.472.09.137.099.238.247.303.446l.012-.002c-.026-.213.008-.397.102-.554.095-.157.236-.256.424-.296.24-.052.452.004.638.167.185.163.312.406.382.73Z"/>
       </g>
     </g>
     <g>
@@ -1188,9 +1211,9 @@
       <g>
         <use width="12.25" height="4.75" transform="translate(6836.62 4567.508) rotate(76.281)" xlink:href="#New_Symbol_4"/>
         <g>
-          <path class="cls-22" d="M6833.76,4571.818c-.061-.249-.083-.49-.066-.726l.406-.075c-.04.264-.036.494.013.693.044.182.119.318.224.411.105.092.232.12.383.083.303-.073.392-.369.265-.888-.013-.055-.024-.096-.034-.123l.357-.088c.004.026.013.066.025.118.06.246.142.427.246.543.104.115.227.156.369.121.127-.03.213-.104.258-.221.047-.117.05-.256.011-.417-.052-.209-.149-.405-.292-.587l.374-.12c.128.188.224.411.287.671.072.295.066.542-.019.741-.084.199-.238.326-.461.381-.176.043-.334.017-.474-.078s-.245-.241-.315-.438l-.012.003c.033.212.004.396-.086.557-.09.158-.229.261-.415.307-.238.058-.452.008-.642-.15-.19-.158-.324-.398-.402-.719Z"/>
-          <path class="cls-22" d="M6834.193,4573.391l.42-.103c.502.37.884.618,1.148.748.263.129.49.17.682.123.148-.035.246-.11.297-.223.049-.112.055-.244.018-.397-.05-.202-.161-.395-.335-.577l.384-.147c.162.199.277.443.348.731.065.267.051.5-.043.701s-.262.332-.506.392c-.173.042-.359.033-.561-.028-.199-.061-.453-.188-.762-.382-.221-.141-.424-.292-.609-.452l-.008.002c.067.238.137.507.209.805l.125.51-.369.09-.438-1.792Z"/>
-          <path class="cls-22" d="M6834.817,4575.949l2.585.468-.323-1.324.381-.093.438,1.799-.389.095-2.568-.436-.124-.509Z"/>
+          <path class="cls-23" d="M6833.76,4571.818c-.061-.249-.083-.49-.066-.726l.406-.075c-.04.264-.036.494.013.693.044.182.119.318.224.411.105.092.232.12.383.083.303-.073.392-.369.265-.888-.013-.055-.024-.096-.034-.123l.357-.088c.004.026.013.066.025.118.06.246.142.427.246.543.104.115.227.156.369.121.127-.03.213-.104.258-.221.047-.117.05-.256.011-.417-.052-.209-.149-.405-.292-.587l.374-.12c.128.188.224.411.287.671.072.295.066.542-.019.741-.084.199-.238.326-.461.381-.176.043-.334.017-.474-.078s-.245-.241-.315-.438l-.012.003c.033.212.004.396-.086.557-.09.158-.229.261-.415.307-.238.058-.452.008-.642-.15-.19-.158-.324-.398-.402-.719Z"/>
+          <path class="cls-23" d="M6834.193,4573.391l.42-.103c.502.37.884.618,1.148.748.263.129.49.17.682.123.148-.035.246-.11.297-.223.049-.112.055-.244.018-.397-.05-.202-.161-.395-.335-.577l.384-.147c.162.199.277.443.348.731.065.267.051.5-.043.701s-.262.332-.506.392c-.173.042-.359.033-.561-.028-.199-.061-.453-.188-.762-.382-.221-.141-.424-.292-.609-.452l-.008.002c.067.238.137.507.209.805l.125.51-.369.09-.438-1.792Z"/>
+          <path class="cls-23" d="M6834.817,4575.949l2.585.468-.323-1.324.381-.093.438,1.799-.389.095-2.568-.436-.124-.509Z"/>
         </g>
       </g>
       <g>
@@ -1202,9 +1225,9 @@
       <g>
         <use width="12.25" height="4.75" transform="translate(6885.665 4544.292) rotate(-103.719)" xlink:href="#New_Symbol_4"/>
         <g>
-          <path class="cls-22" d="M6888.525,4539.982c.061.249.083.49.065.726l-.405.075c.04-.264.036-.494-.013-.693-.044-.182-.119-.318-.224-.411-.105-.092-.233-.12-.384-.083-.303.073-.391.369-.264.888.013.055.024.096.033.123l-.357.088c-.003-.026-.012-.066-.024-.118-.06-.246-.142-.427-.246-.543-.104-.115-.227-.156-.369-.121-.127.03-.213.104-.259.221-.046.117-.049.256-.01.417.051.209.149.405.292.587l-.374.12c-.128-.188-.225-.411-.287-.671-.072-.295-.066-.542.019-.741.084-.199.238-.326.461-.381.176-.043.334-.017.474.078s.245.241.315.438l.011-.003c-.032-.212-.003-.396.087-.557.09-.158.229-.261.415-.307.238-.058.452-.008.642.15.19.158.323.398.402.719Z"/>
-          <path class="cls-22" d="M6888.092,4538.409l-.42.103c-.502-.37-.884-.618-1.148-.748-.263-.129-.49-.17-.683-.123-.147.035-.246.11-.296.223-.049.112-.055.244-.018.397.05.202.161.395.335.577l-.385.147c-.161-.199-.276-.443-.347-.731-.065-.267-.051-.5.043-.701s.262-.332.506-.392c.173-.042.359-.033.56.028.2.061.454.188.763.382.221.141.424.292.608.452l.008-.002c-.066-.238-.136-.507-.209-.805l-.124-.51.369-.09.438,1.792Z"/>
-          <path class="cls-22" d="M6887.255,4534.981l-.575.14.311,1.271-.377.092-2.033-.686-.145-.595,1.772-.433-.09-.365.365-.09.09.366.574-.141.107.439ZM6886.521,4536.053l-.206-.847-.611.148c-.3.074-.581.137-.843.189l.002.008c.282.063.52.127.714.192l.944.309Z"/>
+          <path class="cls-23" d="M6888.525,4539.982c.061.249.083.49.065.726l-.405.075c.04-.264.036-.494-.013-.693-.044-.182-.119-.318-.224-.411-.105-.092-.233-.12-.384-.083-.303.073-.391.369-.264.888.013.055.024.096.033.123l-.357.088c-.003-.026-.012-.066-.024-.118-.06-.246-.142-.427-.246-.543-.104-.115-.227-.156-.369-.121-.127.03-.213.104-.259.221-.046.117-.049.256-.01.417.051.209.149.405.292.587l-.374.12c-.128-.188-.225-.411-.287-.671-.072-.295-.066-.542.019-.741.084-.199.238-.326.461-.381.176-.043.334-.017.474.078s.245.241.315.438l.011-.003c-.032-.212-.003-.396.087-.557.09-.158.229-.261.415-.307.238-.058.452-.008.642.15.19.158.323.398.402.719Z"/>
+          <path class="cls-23" d="M6888.092,4538.409l-.42.103c-.502-.37-.884-.618-1.148-.748-.263-.129-.49-.17-.683-.123-.147.035-.246.11-.296.223-.049.112-.055.244-.018.397.05.202.161.395.335.577l-.385.147c-.161-.199-.276-.443-.347-.731-.065-.267-.051-.5.043-.701s.262-.332.506-.392c.173-.042.359-.033.56.028.2.061.454.188.763.382.221.141.424.292.608.452l.008-.002c-.066-.238-.136-.507-.209-.805l-.124-.51.369-.09.438,1.792Z"/>
+          <path class="cls-23" d="M6887.255,4534.981l-.575.14.311,1.271-.377.092-2.033-.686-.145-.595,1.772-.433-.09-.365.365-.09.09.366.574-.141.107.439ZM6886.521,4536.053l-.206-.847-.611.148c-.3.074-.581.137-.843.189l.002.008c.282.063.52.127.714.192l.944.309Z"/>
         </g>
       </g>
       <g>
@@ -1216,10 +1239,10 @@
       <g>
         <use width="12.25" height="4.75" transform="translate(6950.884 4608.699) rotate(-14.544)" xlink:href="#New_Symbol_4"/>
         <g>
-          <path class="cls-22" d="M6954.28,4611.757l-.383-1.479c-.078-.3-.137-.546-.176-.74l-.008.002c-.06.101-.138.219-.234.354l-.109.152-.32-.248.576-.757.422-.109.701,2.702-.469.122Z"/>
-          <path class="cls-22" d="M6956.648,4611.196c-.331.085-.605.024-.823-.183-.218-.208-.383-.529-.496-.962-.242-.937-.039-1.489.608-1.657.307-.08.57-.021.789.175s.389.526.508.988c.112.431.125.791.036,1.08-.087.288-.295.475-.622.56ZM6956.559,4610.835c.317-.083.386-.471.205-1.165-.087-.338-.195-.585-.323-.74-.129-.155-.271-.213-.425-.173-.155.04-.253.158-.291.354-.039.196-.015.461.071.793.091.349.201.602.331.757.13.156.274.214.432.173Z"/>
-          <path class="cls-22" d="M6957.997,4610.792l-.108-.418c.362-.507.605-.893.731-1.159.125-.265.163-.494.113-.684-.038-.147-.114-.245-.227-.293-.113-.047-.245-.052-.398-.012-.201.052-.392.167-.571.342l-.153-.381c.197-.164.439-.283.726-.357.266-.069.5-.059.702.032.203.091.336.257.398.5.045.173.039.36-.02.562-.058.201-.182.456-.371.767-.138.223-.286.428-.443.615l.002.008c.238-.07.506-.144.803-.221l.507-.132.095.368-1.785.463Z"/>
-          <path class="cls-22" d="M6961.413,4609.906l-.148-.573-1.267.329-.098-.375.656-2.042.592-.154.458,1.766.365-.094.094.363-.364.095.148.573-.437.113ZM6960.329,4609.188l.844-.219-.157-.608c-.077-.299-.145-.58-.201-.84l-.008.002c-.06.283-.12.521-.183.716l-.295.949Z"/>
+          <path class="cls-23" d="M6954.28,4611.757l-.383-1.479c-.078-.3-.137-.546-.176-.74l-.008.002c-.06.101-.138.219-.234.354l-.109.152-.32-.248.576-.757.422-.109.701,2.702-.469.122Z"/>
+          <path class="cls-23" d="M6956.648,4611.196c-.331.085-.605.024-.823-.183-.218-.208-.383-.529-.496-.962-.242-.937-.039-1.489.608-1.657.307-.08.57-.021.789.175s.389.526.508.988c.112.431.125.791.036,1.08-.087.288-.295.475-.622.56ZM6956.559,4610.835c.317-.083.386-.471.205-1.165-.087-.338-.195-.585-.323-.74-.129-.155-.271-.213-.425-.173-.155.04-.253.158-.291.354-.039.196-.015.461.071.793.091.349.201.602.331.757.13.156.274.214.432.173Z"/>
+          <path class="cls-23" d="M6957.997,4610.792l-.108-.418c.362-.507.605-.893.731-1.159.125-.265.163-.494.113-.684-.038-.147-.114-.245-.227-.293-.113-.047-.245-.052-.398-.012-.201.052-.392.167-.571.342l-.153-.381c.197-.164.439-.283.726-.357.266-.069.5-.059.702.032.203.091.336.257.398.5.045.173.039.36-.02.562-.058.201-.182.456-.371.767-.138.223-.286.428-.443.615l.002.008c.238-.07.506-.144.803-.221l.507-.132.095.368-1.785.463Z"/>
+          <path class="cls-23" d="M6961.413,4609.906l-.148-.573-1.267.329-.098-.375.656-2.042.592-.154.458,1.766.365-.094.094.363-.364.095.148.573-.437.113ZM6960.329,4609.188l.844-.219-.157-.608c-.077-.299-.145-.58-.201-.84l-.008.002c-.06.283-.12.521-.183.716l-.295.949Z"/>
         </g>
       </g>
       <g>
@@ -1231,9 +1254,9 @@
       <g>
         <use width="12.25" height="4.75" transform="translate(6813.785 4541.918) rotate(-13.217)" xlink:href="#New_Symbol_4"/>
         <g>
-          <path class="cls-22" d="M6818.122,4544.77c-.249.059-.491.079-.727.06l-.07-.407c.263.043.493.041.692-.006.182-.042.32-.116.413-.22.094-.104.122-.231.087-.382-.071-.304-.366-.395-.886-.272-.055.013-.096.023-.124.033l-.084-.358c.026-.003.066-.012.117-.024.247-.058.43-.138.546-.241.117-.103.159-.226.125-.369-.03-.127-.103-.214-.219-.261-.117-.046-.256-.051-.417-.013-.21.049-.406.145-.59.286l-.117-.375c.189-.126.414-.22.674-.281.297-.069.543-.061.741.025s.324.241.377.464c.041.177.014.335-.082.473-.097.139-.243.243-.44.311l.002.012c.212-.03.397,0,.557.092.158.091.259.23.303.417.056.239.004.452-.155.641-.16.188-.401.32-.723.395Z"/>
-          <path class="cls-22" d="M6819.699,4544.351l-.099-.421c.374-.499.626-.879.757-1.142.132-.262.175-.489.13-.681-.034-.148-.108-.248-.22-.298-.112-.05-.244-.058-.397-.021-.203.048-.396.158-.58.33l-.145-.385c.201-.159.446-.273.733-.341.268-.062.502-.046.702.049.201.095.33.265.387.509.041.174.03.361-.032.561-.062.199-.192.452-.389.759-.143.22-.296.421-.458.604l.002.008c.239-.064.509-.131.807-.202l.511-.12.087.37-1.796.422Z"/>
-          <path class="cls-22" d="M6822.904,4543.647c-.297.07-.549.059-.759-.033-.209-.092-.341-.255-.396-.488-.075-.319.07-.608.438-.867-.216-.032-.377-.087-.483-.168s-.177-.195-.212-.343c-.049-.21-.004-.398.136-.566.141-.167.351-.283.632-.349.27-.063.501-.055.693.026.193.081.314.225.363.433.033.143.02.276-.042.4-.062.124-.172.247-.333.37.234.026.413.086.537.176.123.09.206.222.247.396.056.238.006.451-.149.635-.155.185-.379.311-.672.379ZM6822.579,4542.002c.23-.169.323-.355.275-.558-.028-.122-.091-.207-.187-.254-.097-.047-.211-.055-.344-.024-.129.03-.23.089-.305.176s-.099.186-.072.298c.027.117.094.202.198.255.104.054.249.089.434.105ZM6822.435,4543.275c.111.055.242.064.393.029.15-.036.268-.104.351-.206.083-.102.108-.218.078-.348-.029-.127-.102-.221-.216-.282-.114-.061-.276-.1-.485-.116-.281.181-.393.394-.335.638.031.135.103.23.215.285Z"/>
+          <path class="cls-23" d="M6818.122,4544.77c-.249.059-.491.079-.727.06l-.07-.407c.263.043.493.041.692-.006.182-.042.32-.116.413-.22.094-.104.122-.231.087-.382-.071-.304-.366-.395-.886-.272-.055.013-.096.023-.124.033l-.084-.358c.026-.003.066-.012.117-.024.247-.058.43-.138.546-.241.117-.103.159-.226.125-.369-.03-.127-.103-.214-.219-.261-.117-.046-.256-.051-.417-.013-.21.049-.406.145-.59.286l-.117-.375c.189-.126.414-.22.674-.281.297-.069.543-.061.741.025s.324.241.377.464c.041.177.014.335-.082.473-.097.139-.243.243-.44.311l.002.012c.212-.03.397,0,.557.092.158.091.259.23.303.417.056.239.004.452-.155.641-.16.188-.401.32-.723.395Z"/>
+          <path class="cls-23" d="M6819.699,4544.351l-.099-.421c.374-.499.626-.879.757-1.142.132-.262.175-.489.13-.681-.034-.148-.108-.248-.22-.298-.112-.05-.244-.058-.397-.021-.203.048-.396.158-.58.33l-.145-.385c.201-.159.446-.273.733-.341.268-.062.502-.046.702.049.201.095.33.265.387.509.041.174.03.361-.032.561-.062.199-.192.452-.389.759-.143.22-.296.421-.458.604l.002.008c.239-.064.509-.131.807-.202l.511-.12.087.37-1.796.422Z"/>
+          <path class="cls-23" d="M6822.904,4543.647c-.297.07-.549.059-.759-.033-.209-.092-.341-.255-.396-.488-.075-.319.07-.608.438-.867-.216-.032-.377-.087-.483-.168s-.177-.195-.212-.343c-.049-.21-.004-.398.136-.566.141-.167.351-.283.632-.349.27-.063.501-.055.693.026.193.081.314.225.363.433.033.143.02.276-.042.4-.062.124-.172.247-.333.37.234.026.413.086.537.176.123.09.206.222.247.396.056.238.006.451-.149.635-.155.185-.379.311-.672.379ZM6822.579,4542.002c.23-.169.323-.355.275-.558-.028-.122-.091-.207-.187-.254-.097-.047-.211-.055-.344-.024-.129.03-.23.089-.305.176s-.099.186-.072.298c.027.117.094.202.198.255.104.054.249.089.434.105ZM6822.435,4543.275c.111.055.242.064.393.029.15-.036.268-.104.351-.206.083-.102.108-.218.078-.348-.029-.127-.102-.221-.216-.282-.114-.061-.276-.1-.485-.116-.281.181-.393.394-.335.638.031.135.103.23.215.285Z"/>
         </g>
       </g>
       <g>
@@ -1377,9 +1400,9 @@
       <g>
         <use width="12.25" height="4.75" transform="translate(6936.223 4512.515) rotate(37.038)" xlink:href="#New_Symbol_4"/>
         <g>
-          <path class="cls-22" d="M6936.754,4517.673c-.204-.154-.375-.328-.51-.521l.268-.314c.135.229.283.405.447.529.149.112.293.171.434.177.14.004.256-.055.35-.178.188-.249.068-.534-.357-.855-.044-.033-.08-.059-.104-.074l.221-.294c.02.019.051.044.094.075.202.152.38.241.534.266.153.023.274-.021.363-.139.079-.105.099-.217.06-.336-.038-.119-.123-.229-.256-.328-.172-.131-.371-.221-.597-.271l.213-.33c.218.065.435.178.647.339.242.183.395.378.455.586.06.208.021.403-.117.586-.109.146-.248.225-.416.239-.168.016-.342-.031-.521-.14l-.006.009c.158.145.254.307.284.486.031.18-.012.348-.128.5-.147.196-.344.293-.592.291-.246-.003-.502-.104-.766-.303Z"/>
-          <path class="cls-22" d="M6938.086,4518.618l.26-.345c.622-.031,1.075-.081,1.361-.147.285-.066.488-.179.607-.337.092-.121.121-.24.088-.359-.033-.117-.111-.225-.238-.319-.166-.125-.373-.204-.623-.235l.203-.356c.252.052.496.168.732.347.219.165.355.355.41.57s.008.422-.144.623c-.108.143-.259.254-.452.332-.193.08-.471.143-.832.188-.26.03-.514.041-.758.034l-.004.006c.202.144.426.308.671.491l.418.316-.229.303-1.472-1.11Z"/>
-          <path class="cls-22" d="M6940.51,4520.507c-.205-.154-.375-.328-.511-.521l.267-.314c.136.23.285.406.449.529.148.113.293.172.433.177s.257-.054.35-.177c.188-.25.069-.535-.356-.856-.045-.033-.08-.058-.105-.073l.223-.295c.02.02.051.044.093.076.202.152.38.24.534.266.153.023.275-.022.363-.14.078-.104.099-.216.061-.335-.039-.12-.125-.229-.256-.329-.173-.13-.372-.22-.598-.271l.213-.33c.219.064.435.178.647.338.243.184.394.379.454.586.061.208.022.403-.115.586-.109.146-.248.226-.417.24-.169.016-.342-.031-.521-.14l-.008.009c.159.145.254.307.285.486s-.012.347-.127.5c-.148.195-.346.293-.592.29-.247-.003-.502-.104-.766-.302Z"/>
+          <path class="cls-23" d="M6936.754,4517.673c-.204-.154-.375-.328-.51-.521l.268-.314c.135.229.283.405.447.529.149.112.293.171.434.177.14.004.256-.055.35-.178.188-.249.068-.534-.357-.855-.044-.033-.08-.059-.104-.074l.221-.294c.02.019.051.044.094.075.202.152.38.241.534.266.153.023.274-.021.363-.139.079-.105.099-.217.06-.336-.038-.119-.123-.229-.256-.328-.172-.131-.371-.221-.597-.271l.213-.33c.218.065.435.178.647.339.242.183.395.378.455.586.06.208.021.403-.117.586-.109.146-.248.225-.416.239-.168.016-.342-.031-.521-.14l-.006.009c.158.145.254.307.284.486.031.18-.012.348-.128.5-.147.196-.344.293-.592.291-.246-.003-.502-.104-.766-.303Z"/>
+          <path class="cls-23" d="M6938.086,4518.618l.26-.345c.622-.031,1.075-.081,1.361-.147.285-.066.488-.179.607-.337.092-.121.121-.24.088-.359-.033-.117-.111-.225-.238-.319-.166-.125-.373-.204-.623-.235l.203-.356c.252.052.496.168.732.347.219.165.355.355.41.57s.008.422-.144.623c-.108.143-.259.254-.452.332-.193.08-.471.143-.832.188-.26.03-.514.041-.758.034l-.004.006c.202.144.426.308.671.491l.418.316-.229.303-1.472-1.11Z"/>
+          <path class="cls-23" d="M6940.51,4520.507c-.205-.154-.375-.328-.511-.521l.267-.314c.136.23.285.406.449.529.148.113.293.172.433.177s.257-.054.35-.177c.188-.25.069-.535-.356-.856-.045-.033-.08-.058-.105-.073l.223-.295c.02.02.051.044.093.076.202.152.38.24.534.266.153.023.275-.022.363-.14.078-.104.099-.216.061-.335-.039-.12-.125-.229-.256-.329-.173-.13-.372-.22-.598-.271l.213-.33c.219.064.435.178.647.338.243.184.394.379.454.586.061.208.022.403-.115.586-.109.146-.248.226-.417.24-.169.016-.342-.031-.521-.14l-.008.009c.159.145.254.307.285.486s-.012.347-.127.5c-.148.195-.346.293-.592.29-.247-.003-.502-.104-.766-.302Z"/>
         </g>
       </g>
       <g>
@@ -1513,9 +1536,9 @@
       <g>
         <use width="12.25" height="4.75" transform="translate(6729.175 4592.308) rotate(76.351)" xlink:href="#New_Symbol_4"/>
         <g>
-          <path class="cls-22" d="M6726.302,4596.653c-.051-.21-.072-.416-.063-.618l.406-.09c-.037.209-.032.408.014.597.047.195.131.34.253.438.123.096.267.124.433.084.176-.043.295-.133.354-.27s.065-.31.015-.52c-.042-.171-.119-.344-.229-.517l1.443-.326.377,1.555-.361.088-.277-1.143-.67.138c.045.096.08.197.106.304.067.28.048.525-.062.737s-.293.349-.549.41c-.283.069-.531.025-.747-.133-.215-.157-.362-.402-.443-.734Z"/>
-          <path class="cls-22" d="M6726.935,4599.057l1.484-.36c.301-.073.548-.128.743-.164l-.002-.008c-.101-.061-.217-.142-.352-.24l-.15-.111.253-.317.748.589.103.424-2.713.658-.114-.47Z"/>
-          <path class="cls-22" d="M6727.285,4600.502l.42-.102c.502.369.884.619,1.147.748.263.13.491.172.683.125.147-.036.246-.11.297-.223.049-.112.055-.244.018-.397-.049-.202-.16-.395-.334-.577l.385-.147c.16.2.275.444.346.731.064.267.051.501-.043.702s-.263.331-.506.391c-.174.042-.361.033-.562-.029-.2-.061-.454-.188-.761-.383-.222-.141-.425-.292-.608-.453l-.008.002c.065.239.135.508.207.806l.124.509-.369.09-.436-1.792Z"/>
+          <path class="cls-23" d="M6726.302,4596.653c-.051-.21-.072-.416-.063-.618l.406-.09c-.037.209-.032.408.014.597.047.195.131.34.253.438.123.096.267.124.433.084.176-.043.295-.133.354-.27s.065-.31.015-.52c-.042-.171-.119-.344-.229-.517l1.443-.326.377,1.555-.361.088-.277-1.143-.67.138c.045.096.08.197.106.304.067.28.048.525-.062.737s-.293.349-.549.41c-.283.069-.531.025-.747-.133-.215-.157-.362-.402-.443-.734Z"/>
+          <path class="cls-23" d="M6726.935,4599.057l1.484-.36c.301-.073.548-.128.743-.164l-.002-.008c-.101-.061-.217-.142-.352-.24l-.15-.111.253-.317.748.589.103.424-2.713.658-.114-.47Z"/>
+          <path class="cls-23" d="M6727.285,4600.502l.42-.102c.502.369.884.619,1.147.748.263.13.491.172.683.125.147-.036.246-.11.297-.223.049-.112.055-.244.018-.397-.049-.202-.16-.395-.334-.577l.385-.147c.16.2.275.444.346.731.064.267.051.501-.043.702s-.263.331-.506.391c-.174.042-.361.033-.562-.029-.2-.061-.454-.188-.761-.383-.222-.141-.425-.292-.608-.453l-.008.002c.065.239.135.508.207.806l.124.509-.369.09-.436-1.792Z"/>
         </g>
       </g>
       <g>
@@ -1717,12 +1740,12 @@
       </g>
       <use width="12.25" height="16" transform="translate(7156.02 5134.602) rotate(133.516)" xlink:href="#New_Symbol_29"/>
       <g>
-        <path d="M7144.025,5125.325c.178-.188.367-.328.565-.422l.28.332c-.219.08-.397.193-.537.34-.111.118-.176.236-.193.357-.016.12.02.223.109.307.082.079.177.116.281.113.104-.004.26-.052.467-.146.25-.112.455-.165.613-.158s.305.074.438.201c.17.162.247.355.232.58-.015.225-.12.441-.317.648-.16.168-.33.297-.51.386l-.258-.31c.189-.082.342-.186.461-.312.102-.106.16-.215.175-.325.015-.111-.015-.202-.091-.273-.069-.066-.152-.098-.25-.094-.097.003-.245.051-.447.143-.244.114-.451.167-.622.159s-.327-.079-.468-.213c-.187-.177-.273-.384-.26-.624.012-.24.123-.469.33-.688Z"/>
-        <path d="M7143.066,5126.405l2.023,1.922-.465.49-1.705-.487c-.279-.082-.532-.164-.759-.247l-.005.005c.203.172.443.389.718.649l.96.912-.305.322-2.025-1.922.428-.45,1.734.479c.275.074.542.16.799.257l.006-.005c-.148-.124-.359-.314-.631-.573l-1.082-1.027.309-.325Z"/>
-        <path d="M7140.225,5129.328c.176-.186.367-.334.574-.447l.282.301c-.243.108-.435.236-.576.386-.128.135-.204.272-.225.41s.024.26.138.367c.226.215.522.129.891-.258.037-.041.066-.072.084-.095l.268.253c-.021.018-.049.045-.086.084-.174.184-.282.351-.324.501-.041.15-.008.276.098.377.096.09.204.122.326.097.124-.025.242-.097.355-.217.148-.157.262-.345.336-.563l.305.249c-.09.209-.227.412-.41.605-.209.221-.42.349-.633.385-.213.037-.402-.023-.569-.182-.132-.125-.194-.272-.19-.44.004-.169.07-.336.197-.502l-.008-.008c-.162.142-.332.218-.516.228-.182.01-.344-.05-.482-.183-.178-.168-.252-.375-.222-.621s.16-.488.388-.728Z"/>
-        <path d="M7139.199,5130.478l.371.353-.353.371-.372-.353.354-.371Z"/>
-        <path d="M7138.266,5131.461l1.107,1.052c.225.213.404.391.54.535l.006-.006c-.003-.117,0-.258.011-.424l.014-.188.402.041-.09.947-.299.316-2.025-1.922.334-.351Z"/>
-        <path d="M7137.579,5132.184l.372.353-.353.371-.372-.353.353-.371Z"/>
+        <path d="M7143.984,5125.325c.178-.188.367-.328.566-.422l.279.333c-.218.079-.396.193-.537.34-.111.118-.176.236-.192.356s.019.223.108.308c.083.079.178.116.281.113.104-.004.261-.053.467-.146.251-.113.455-.165.613-.158.159.008.305.074.439.201.17.161.246.354.232.58-.016.225-.121.44-.318.648-.159.168-.329.297-.51.386l-.258-.31c.189-.083.344-.187.463-.312.101-.106.158-.215.174-.326.015-.111-.016-.202-.091-.273-.069-.066-.153-.098-.251-.094-.096.003-.245.051-.447.144-.244.114-.451.167-.622.159-.171-.008-.327-.079-.468-.212-.187-.176-.273-.385-.26-.625.012-.24.123-.469.33-.688Z"/>
+        <path d="M7143.025,5126.405l2.023,1.922-.465.49-1.704-.487c-.279-.082-.532-.164-.76-.247l-.005.006c.204.172.443.388.719.649l.959.912-.305.322-2.025-1.922.428-.45,1.734.479c.276.074.543.159.8.257l.005-.006c-.148-.123-.359-.313-.631-.572l-1.082-1.027.309-.325Z"/>
+        <path d="M7140.184,5129.328c.176-.186.367-.335.574-.448l.282.301c-.243.108-.435.236-.575.385-.129.135-.204.272-.225.411-.021.138.024.261.137.367.227.215.523.128.891-.259.038-.04.066-.072.085-.095l.267.253c-.021.018-.049.046-.086.085-.174.184-.282.35-.323.5-.042.15-.009.275.097.376.096.09.205.123.326.098.125-.025.242-.097.356-.217.148-.156.261-.344.337-.563l.303.25c-.089.209-.225.412-.408.605-.21.22-.421.349-.635.385-.213.037-.402-.024-.569-.182-.132-.125-.194-.271-.19-.44.004-.168.07-.336.197-.501l-.008-.008c-.161.141-.332.218-.516.228-.182.01-.343-.051-.482-.184-.178-.168-.252-.375-.221-.621.03-.245.159-.487.387-.727Z"/>
+        <path d="M7139.158,5130.477l.371.353-.352.371-.372-.353.353-.371Z"/>
+        <path d="M7138.225,5131.461l1.107,1.052c.225.213.404.392.541.536l.005-.006c-.003-.117,0-.259.012-.425l.013-.188.402.041-.089.947-.3.316-2.025-1.922.334-.351Z"/>
+        <path d="M7137.539,5132.183l.371.353-.353.371-.372-.353.354-.371Z"/>
       </g>
     </g>
     <g>
@@ -1732,12 +1755,12 @@
       </g>
       <use width="12.25" height="16" transform="translate(7156.915 5119.536) rotate(-46.484)" xlink:href="#New_Symbol_29"/>
       <g>
-        <path d="M7168.772,5128.958c-.178.188-.367.328-.565.422l-.28-.332c.219-.079.398-.192.537-.339.112-.118.176-.237.193-.357.017-.12-.02-.222-.108-.307-.083-.079-.177-.117-.282-.113-.104.004-.26.053-.467.146-.25.112-.454.165-.613.157-.158-.007-.305-.074-.438-.201-.17-.161-.248-.355-.232-.58.015-.225.119-.44.316-.647.16-.168.33-.297.511-.387l.257.31c-.188.083-.342.186-.461.312-.102.107-.16.215-.174.326-.016.111.014.202.09.273.07.066.153.098.25.094.097-.004.246-.052.447-.143.244-.114.452-.167.623-.159.17.008.326.079.467.212.187.176.273.385.26.624-.012.24-.122.469-.33.688Z"/>
-        <path d="M7169.663,5127.951l-2.024-1.922.466-.491,1.705.488c.279.082.532.164.758.247l.006-.006c-.204-.172-.443-.388-.718-.649l-.96-.912.305-.322,2.025,1.922-.428.45-1.734-.479c-.275-.073-.543-.16-.8-.256l-.005.006c.148.123.358.313.631.572l1.082,1.028-.309.325Z"/>
-        <path d="M7172.565,5124.964c-.176.186-.367.335-.574.448l-.283-.301c.244-.108.436-.237.577-.386.128-.135.203-.272.224-.411.021-.138-.024-.261-.137-.367-.227-.215-.522-.129-.891.258-.037.041-.066.072-.084.096l-.268-.253c.021-.018.049-.046.086-.084.174-.184.281-.351.323-.501.042-.149.009-.275-.098-.376-.095-.09-.203-.123-.326-.098s-.241.097-.355.217c-.148.157-.261.345-.336.563l-.304-.25c.09-.21.226-.411.409-.604.21-.221.421-.349.634-.386s.402.024.568.182c.132.125.195.272.191.44-.004.169-.07.336-.197.502l.008.008c.161-.142.332-.218.516-.228.182-.011.344.05.482.183.178.169.252.375.221.621-.029.245-.159.487-.387.727Z"/>
-        <path d="M7173.385,5124.032l-.372-.353.354-.371.371.353-.353.371Z"/>
-        <path d="M7174.007,5123.376l-.312-.298c.038-.622.041-1.078.006-1.369-.033-.292-.121-.505-.265-.641-.11-.104-.227-.148-.348-.128s-.235.085-.345.2c-.143.151-.244.349-.304.593l-.331-.243c.08-.244.223-.473.426-.687.189-.2.394-.314.613-.344.221-.03.422.041.604.213.129.123.223.285.279.487.057.201.088.484.092.848,0,.262-.016.514-.052.756l.006.006c.165-.186.354-.389.564-.612l.36-.38.275.262-1.27,1.337Z"/>
-        <path d="M7175.495,5121.81l-.372-.353.353-.371.371.353-.352.371Z"/>
+        <path d="M7168.813,5128.964c-.178.188-.366.328-.564.422l-.281-.333c.219-.079.398-.192.537-.339.112-.118.177-.236.193-.357.017-.12-.02-.223-.108-.307-.083-.079-.177-.116-.281-.113-.104.004-.261.052-.468.146-.25.112-.454.165-.613.158-.158-.007-.305-.074-.438-.201-.17-.161-.248-.354-.232-.579.014-.225.119-.441.316-.648.16-.168.33-.297.511-.387l.257.31c-.188.083-.342.187-.461.312-.102.107-.16.215-.174.326-.016.111.015.202.09.273.07.066.152.098.25.094s.246-.051.447-.143c.244-.114.452-.167.623-.159.17.008.326.079.468.212.187.176.272.385.26.625-.013.24-.123.469-.331.688Z"/>
+        <path d="M7169.704,5127.956l-2.023-1.922.465-.49,1.705.487c.279.082.532.164.759.247l.005-.006c-.203-.172-.443-.388-.718-.649l-.96-.912.305-.322,2.025,1.922-.428.45-1.734-.479c-.275-.074-.542-.159-.799-.257l-.006.006c.148.123.359.313.631.572l1.082,1.027-.309.325Z"/>
+        <path d="M7172.606,5124.97c-.176.186-.367.334-.574.447l-.282-.301c.243-.108.435-.236.576-.386.128-.135.204-.272.224-.41.021-.138-.023-.261-.137-.368-.226-.215-.522-.128-.891.259-.037.041-.066.072-.084.095l-.268-.253c.021-.018.049-.046.086-.084.174-.184.282-.351.324-.501.041-.149.008-.275-.098-.376-.096-.09-.204-.122-.326-.097-.124.025-.242.097-.355.217-.148.157-.262.345-.337.563l-.304-.25c.09-.209.226-.411.409-.604.21-.221.421-.349.634-.385.213-.037.402.023.569.182.132.125.194.272.19.44-.004.169-.07.336-.197.502l.008.008c.162-.142.332-.218.516-.228.182-.01.344.05.482.183.178.168.252.375.222.621-.031.245-.16.488-.388.728Z"/>
+        <path d="M7173.426,5124.037l-.372-.353.354-.371.371.353-.353.371Z"/>
+        <path d="M7174.048,5123.381l-.312-.297c.038-.622.041-1.078.006-1.37-.033-.292-.121-.505-.265-.641-.11-.104-.227-.147-.347-.128-.122.02-.236.086-.346.2-.143.151-.244.349-.303.593l-.332-.243c.08-.244.223-.473.426-.688.189-.2.394-.314.613-.344.221-.031.422.04.604.213.129.123.223.285.279.487.058.201.088.484.092.848,0,.262-.016.515-.051.757l.005.005c.165-.185.354-.389.564-.612l.36-.38.275.262-1.27,1.337Z"/>
+        <path d="M7175.536,5121.815l-.372-.353.353-.371.371.353-.352.371Z"/>
       </g>
     </g>
     <g>
@@ -1748,10 +1771,10 @@
       <g>
         <use width="12.25" height="4.75" transform="translate(7168.864 5130.896) rotate(-46.713)" xlink:href="#New_Symbol_4"/>
         <g>
-          <path class="cls-22" d="M7173.367,5131.676l-1.112-1.047c-.226-.212-.406-.39-.542-.534l-.006.006c.004.117,0,.258-.01.425l-.012.188-.402-.04.084-.947.299-.317,2.033,1.914-.332.353Z"/>
-          <path class="cls-22" d="M7175.072,5129.941c-.234.249-.498.342-.793.283-.295-.06-.606-.244-.933-.551-.704-.664-.827-1.239-.368-1.727.217-.231.471-.322.762-.271.29.05.608.238.956.565.324.306.526.604.604.895.08.291.004.56-.229.806ZM7174.805,5129.684c.225-.239.076-.604-.446-1.096-.254-.239-.478-.391-.669-.454-.191-.063-.342-.037-.451.08s-.129.268-.058.454c.071.187.233.398.483.634.262.247.49.402.683.465.194.063.347.036.458-.083Z"/>
-          <path class="cls-22" d="M7176.592,5128.252l-1.111-1.047c-.226-.212-.406-.39-.543-.533l-.006.006c.005.117,0,.258-.009.425l-.011.188-.404-.04.086-.947.299-.317,2.031,1.914-.332.353Z"/>
-          <path class="cls-22" d="M7178.205,5126.539l-1.112-1.047c-.226-.212-.405-.39-.542-.533l-.006.006c.004.117,0,.258-.01.425l-.012.187-.402-.039.084-.947.3-.317,2.032,1.914-.332.352Z"/>
+          <path class="cls-23" d="M7173.388,5131.681l-1.112-1.048c-.225-.212-.406-.39-.543-.533l-.005.006c.004.117,0,.258-.01.425l-.011.187-.404-.039.086-.948.299-.317,2.031,1.915-.331.352Z"/>
+          <path class="cls-23" d="M7175.094,5129.945c-.234.249-.499.343-.795.283-.295-.06-.605-.243-.932-.551-.705-.664-.827-1.239-.368-1.726.218-.231.472-.322.761-.272.291.05.609.238.957.565.324.306.526.604.605.895.079.291.003.56-.229.806ZM7174.825,5129.687c.226-.239.076-.604-.446-1.096-.254-.239-.477-.391-.668-.454-.191-.063-.342-.037-.451.08-.11.117-.13.268-.059.455.072.187.233.398.483.634.263.247.489.402.683.464.193.063.347.036.458-.083Z"/>
+          <path class="cls-23" d="M7176.613,5128.256l-1.112-1.048c-.226-.212-.406-.39-.542-.533l-.006.006c.004.117,0,.258-.01.425l-.012.187-.402-.039.084-.948.299-.317,2.033,1.915-.332.352Z"/>
+          <path class="cls-23" d="M7178.226,5126.544l-1.112-1.048c-.225-.212-.406-.39-.542-.533l-.006.006c.004.117,0,.258-.01.425l-.011.187-.403-.039.085-.948.299-.317,2.032,1.915-.332.353Z"/>
         </g>
       </g>
     </g>
@@ -1759,9 +1782,9 @@
       <g>
         <use width="12.25" height="4.75" transform="translate(7153.776 5169.863) rotate(-118.293)" xlink:href="#New_Symbol_4"/>
         <g>
-          <path class="cls-22" d="M7155.381,5164.802l-1.345.725c-.272.146-.498.262-.677.346l.004.008c.111.033.245.081.399.144l.174.069-.164.371-.872-.381-.207-.384,2.459-1.323.229.426Z"/>
-          <path class="cls-22" d="M7154.676,5163.493l-.38.204c-.579-.23-1.012-.375-1.299-.434-.288-.059-.519-.041-.692.052-.134.072-.211.169-.23.29s.008.251.083.39c.099.183.255.341.469.474l-.335.24c-.205-.152-.379-.359-.52-.62-.13-.242-.175-.472-.135-.69.039-.218.17-.387.391-.506.157-.084.34-.123.55-.113.209.008.487.067.834.178.249.08.483.176.702.284l.008-.003c-.125-.216-.26-.458-.405-.728l-.249-.462.335-.18.874,1.624Z"/>
-          <path class="cls-22" d="M7153.164,5160.581c.144.268.198.515.164.74-.034.227-.157.396-.368.51-.289.155-.606.09-.95-.197.024.217.013.387-.037.511s-.143.222-.276.294c-.189.102-.384.107-.582.016-.197-.092-.364-.266-.501-.519-.132-.244-.184-.47-.155-.677.027-.208.136-.361.323-.463.129-.069.262-.091.396-.063.136.026.284.102.443.225-.034-.232-.023-.421.031-.563.055-.144.16-.258.317-.342.216-.116.434-.123.652-.021.218.102.399.285.542.551ZM7151.66,5161.324c-.225-.18-.428-.221-.611-.122-.11.06-.176.142-.196.247s0,.217.065.337c.063.117.147.2.25.249.104.05.206.046.307-.008.106-.058.172-.144.195-.258.025-.115.021-.264-.01-.445ZM7152.927,5161.132c.022-.123-.002-.251-.075-.387-.073-.137-.17-.232-.289-.285-.12-.055-.238-.049-.356.014-.114.062-.187.156-.216.282-.028.126-.023.293.015.499.247.225.481.277.702.158.123-.066.195-.16.22-.281Z"/>
+          <path class="cls-23" d="M7155.389,5164.858l-1.346.724c-.272.146-.498.262-.677.347l.004.007c.112.033.245.082.4.145l.174.068-.164.371-.873-.38-.206-.384,2.458-1.324.229.427Z"/>
+          <path class="cls-23" d="M7154.684,5163.547l-.381.205c-.578-.23-1.012-.376-1.299-.435s-.519-.041-.691.053c-.134.071-.211.168-.23.289s.008.251.082.39c.099.184.255.342.469.475l-.334.239c-.206-.152-.38-.359-.52-.619-.131-.242-.176-.473-.136-.69.04-.219.17-.388.391-.506.158-.085.341-.123.55-.114.209.008.487.067.834.178.249.081.484.176.703.285l.007-.004c-.125-.215-.26-.457-.405-.728l-.248-.461.335-.181.874,1.624Z"/>
+          <path class="cls-23" d="M7153.171,5160.636c.145.268.199.515.165.74-.035.227-.157.396-.369.51-.288.155-.605.09-.95-.196.025.216.013.386-.037.51s-.142.222-.275.294c-.19.103-.384.107-.582.016s-.365-.265-.502-.518c-.131-.245-.183-.471-.155-.678s.136-.361.324-.462c.129-.069.261-.091.396-.064.136.027.283.103.443.225-.034-.232-.024-.42.03-.563.055-.143.161-.257.318-.342.216-.116.434-.123.652-.021.218.103.398.285.541.551ZM7151.667,5161.378c-.224-.18-.428-.221-.61-.122-.11.06-.176.143-.197.247-.02.105.002.218.066.338.062.117.146.199.25.249.104.049.205.046.307-.009.105-.057.171-.143.195-.258.024-.114.021-.263-.011-.445ZM7152.934,5161.187c.023-.122,0-.25-.074-.387s-.17-.231-.29-.285c-.119-.054-.238-.049-.355.015-.115.062-.187.155-.216.282-.029.125-.024.292.014.498.248.225.482.277.703.158.122-.066.195-.159.219-.281Z"/>
         </g>
       </g>
       <g>
@@ -1777,9 +1800,9 @@
       <g>
         <use width="12.25" height="16" transform="translate(7198.777 5140.422) rotate(-120.26)" xlink:href="#New_Symbol_9"/>
         <g>
-          <path d="M7209.902,5129.624l-1.319.77c-.268.156-.489.279-.665.37l.004.007c.113.029.248.073.405.129l.176.064-.151.376-.885-.35-.22-.377,2.411-1.407.244.418Z"/>
-          <path d="M7208.831,5127.693c.129.222.22.447.27.677l-.368.188c-.035-.264-.105-.483-.209-.661-.094-.161-.204-.271-.331-.33s-.257-.049-.392.029c-.27.157-.27.465,0,.927.028.048.051.085.068.108l-.318.186c-.012-.025-.031-.061-.058-.105-.128-.219-.257-.369-.39-.451s-.263-.086-.39-.012c-.112.065-.174.161-.185.286-.011.126.025.259.109.402.108.187.258.346.446.479l-.324.223c-.176-.145-.331-.332-.466-.562-.153-.262-.218-.501-.193-.716s.136-.38.334-.496c.156-.091.315-.11.476-.06.161.051.304.16.427.33l.011-.007c-.092-.193-.117-.38-.076-.558.041-.179.145-.315.311-.412.212-.124.431-.137.658-.039.227.098.423.289.59.574Z"/>
-          <path d="M7207.967,5126.308l-.373.218c-.585-.211-1.023-.341-1.312-.39s-.52-.023-.689.076c-.131.076-.205.176-.221.297-.015.122.017.25.096.387.105.18.267.333.485.458l-.326.25c-.211-.145-.392-.345-.54-.601-.139-.238-.192-.466-.159-.686.032-.22.156-.393.373-.52.154-.09.336-.134.546-.133.209.002.488.052.839.149.252.072.489.159.712.261l.007-.004c-.132-.211-.274-.448-.43-.713l-.264-.453.328-.191.929,1.594Z"/>
+          <path d="M7209.919,5129.583l-1.319.77c-.268.156-.489.279-.665.369l.004.008c.113.029.248.072.405.129l.176.063-.151.376-.885-.35-.22-.377,2.412-1.406.243.418Z"/>
+          <path d="M7208.848,5127.652c.129.221.219.446.27.677l-.368.187c-.036-.264-.105-.483-.209-.661-.094-.161-.204-.271-.332-.33-.126-.058-.257-.049-.39.029-.27.157-.271.466-.002.927.028.048.051.085.068.108l-.318.186c-.011-.024-.029-.06-.057-.105-.128-.219-.258-.369-.391-.45-.132-.082-.262-.086-.389-.012-.112.065-.174.16-.185.285-.011.126.025.26.108.402.109.187.259.347.447.48l-.324.222c-.176-.144-.332-.331-.467-.562-.152-.263-.217-.502-.193-.716.025-.216.136-.381.334-.497.156-.091.315-.11.477-.06.161.052.303.161.427.33l.01-.007c-.091-.193-.116-.379-.075-.558.041-.178.145-.315.311-.412.212-.124.432-.137.658-.039.227.099.423.29.59.575Z"/>
+          <path d="M7207.984,5126.266l-.374.218c-.586-.211-1.023-.34-1.312-.39-.289-.048-.52-.023-.69.076-.131.076-.204.176-.22.298-.016.121.017.25.096.387.104.18.267.332.484.457l-.325.251c-.211-.146-.392-.346-.541-.602-.139-.237-.191-.466-.158-.686.031-.22.156-.392.373-.519.154-.09.336-.135.545-.133.209,0,.489.051.84.148.252.072.489.16.712.261l.007-.004c-.132-.21-.274-.447-.43-.713l-.264-.452.328-.191.93,1.593Z"/>
         </g>
       </g>
     </g>
@@ -1791,9 +1814,9 @@
       <g>
         <use width="12.25" height="4.75" transform="translate(7190.464 5131.104) rotate(59.765)" xlink:href="#New_Symbol_4"/>
         <g>
-          <path class="cls-22" d="M7189.031,5136.218l1.32-.77c.268-.156.489-.278.665-.369l-.004-.007c-.113-.029-.248-.073-.405-.13l-.176-.064.152-.375.884.351.22.376-2.412,1.406-.244-.418Z"/>
-          <path class="cls-22" d="M7190.103,5138.15c-.129-.221-.219-.446-.271-.676l.369-.188c.035.264.105.483.209.661.094.161.204.271.331.33s.257.049.391-.028c.27-.158.271-.467,0-.928-.027-.048-.05-.085-.067-.108l.318-.186c.011.024.03.06.057.106.128.219.258.369.39.45.133.081.262.086.389.012.113-.065.176-.161.186-.286.011-.125-.025-.259-.109-.401-.108-.187-.258-.347-.445-.48l.323-.222c.177.145.332.332.467.562.153.262.218.501.192.715-.024.216-.135.381-.334.496-.156.092-.314.111-.477.061-.16-.052-.303-.162-.426-.33l-.01.006c.091.193.116.38.074.559-.04.178-.145.314-.311.412-.211.123-.431.137-.658.038-.227-.098-.422-.29-.589-.575Z"/>
-          <path class="cls-22" d="M7191.4,5140.283l1.32-.77c.268-.156.489-.279.665-.369l-.005-.007c-.113-.029-.248-.073-.404-.13l-.177-.064.152-.375.885.35.22.377-2.412,1.406-.244-.418Z"/>
+          <path class="cls-23" d="M7189.043,5136.16l1.32-.77c.268-.155.489-.278.665-.368l-.005-.007c-.113-.03-.248-.074-.404-.131l-.177-.063.152-.376.884.351.221.377-2.412,1.405-.244-.418Z"/>
+          <path class="cls-23" d="M7190.113,5138.091c-.129-.221-.219-.446-.27-.676l.368-.188c.036.264.105.483.209.661.094.161.204.271.331.331.127.058.258.049.391-.029.27-.157.271-.466.002-.927-.028-.049-.051-.085-.068-.109l.318-.185c.011.024.03.06.058.105.128.219.257.369.39.451s.262.085.389.012c.113-.066.175-.161.185-.286.011-.125-.025-.259-.108-.402-.109-.187-.258-.347-.447-.479l.325-.223c.177.145.332.332.466.562.153.263.218.501.193.716s-.136.38-.334.496c-.156.091-.316.11-.477.06-.161-.051-.303-.16-.427-.33l-.01.006c.091.194.116.38.075.559-.041.178-.145.315-.311.412-.212.123-.432.137-.658.039-.227-.099-.424-.29-.59-.576Z"/>
+          <path class="cls-23" d="M7191.412,5140.224l1.319-.77c.268-.155.489-.278.665-.369l-.004-.006c-.113-.03-.248-.074-.404-.131l-.177-.063.151-.376.885.351.22.377-2.412,1.405-.243-.418Z"/>
         </g>
       </g>
     </g>
@@ -1801,9 +1824,9 @@
       <g>
         <use width="12.25" height="4.75" transform="translate(7159.484 5166.819) rotate(-118.293)" xlink:href="#New_Symbol_4"/>
         <g>
-          <path class="cls-22" d="M7161.089,5161.757l-1.345.725c-.272.146-.498.262-.678.346l.004.008c.113.033.246.081.4.144l.174.069-.164.371-.873-.381-.206-.384,2.458-1.323.229.426Z"/>
-          <path class="cls-22" d="M7160.085,5159.79c.121.226.204.454.246.686l-.374.174c-.027-.264-.089-.486-.187-.667-.088-.165-.195-.278-.319-.342-.125-.062-.256-.058-.393.016-.273.147-.285.457-.031.927.025.049.047.086.063.11l-.324.175c-.011-.025-.028-.061-.054-.107-.12-.223-.244-.378-.374-.464-.13-.087-.26-.095-.389-.025-.115.062-.18.155-.194.28-.016.125.017.26.095.405.103.189.246.354.431.495l-.332.211c-.172-.15-.32-.344-.447-.578-.144-.268-.2-.508-.168-.723.031-.213.148-.375.351-.483.159-.086.319-.101.478-.044.159.057.298.171.416.345l.01-.006c-.084-.197-.104-.384-.056-.561.046-.177.154-.31.324-.401.216-.116.435-.122.658-.017s.414.304.57.595Z"/>
-          <path class="cls-22" d="M7158.867,5157.521c.162.3.168.581.018.842s-.422.498-.816.711c-.853.458-1.438.393-1.755-.196-.15-.28-.156-.55-.018-.809.14-.259.419-.503.839-.729.393-.211.739-.309,1.04-.292.302.017.532.175.692.473ZM7158.539,5157.693c-.156-.289-.55-.263-1.182.077-.308.166-.521.329-.642.491s-.143.312-.067.453c.076.142.214.207.413.198.2-.009.451-.095.754-.258.317-.171.536-.338.657-.501.121-.164.143-.317.066-.461Z"/>
+          <path class="cls-23" d="M7161.097,5161.813l-1.346.724c-.272.146-.498.262-.677.347l.004.007c.112.033.245.082.4.145l.174.068-.164.371-.873-.38-.207-.384,2.459-1.324.229.427Z"/>
+          <path class="cls-23" d="M7160.093,5159.845c.121.227.203.455.246.686l-.374.175c-.027-.265-.089-.487-.187-.668-.089-.164-.195-.278-.32-.341-.124-.062-.255-.059-.392.016-.274.147-.285.456-.032.926.026.05.047.087.063.111l-.324.174c-.01-.024-.027-.061-.053-.107-.12-.223-.245-.377-.375-.463-.129-.087-.259-.096-.389-.025-.114.062-.18.155-.193.279-.016.125.016.26.095.405.103.19.245.355.43.495l-.331.211c-.172-.15-.321-.343-.447-.578-.145-.268-.2-.508-.168-.722.031-.214.147-.375.35-.484.16-.085.319-.101.479-.044s.298.172.415.345l.011-.006c-.085-.196-.104-.384-.057-.56.047-.178.155-.311.324-.402.216-.116.436-.121.659-.016s.413.303.57.594Z"/>
+          <path class="cls-23" d="M7158.875,5157.576c.162.301.167.581.018.842-.15.262-.423.498-.817.711-.853.459-1.437.393-1.754-.196-.15-.279-.156-.549-.018-.808.139-.26.419-.504.839-.729.393-.211.738-.309,1.04-.291.301.017.532.174.692.472ZM7158.546,5157.748c-.155-.289-.55-.263-1.181.077-.308.165-.521.328-.643.49-.12.162-.143.313-.066.454s.213.207.412.198c.2-.009.451-.096.754-.259.318-.171.537-.337.657-.501.121-.163.144-.316.066-.46Z"/>
         </g>
       </g>
       <g>
@@ -1812,17 +1835,17 @@
       </g>
     </g>
     <g>
-      <path d="M7148.783,5170.224l-.943.507c-.166.089-.301.167-.402.234l-.157-.29c.075-.049.146-.094.216-.131l-.002-.006c-.227-.017-.393-.12-.495-.312-.179-.331-.067-.604.335-.82l.782-.42.161.301-.66.355c-.062.032-.111.061-.15.084-.037.025-.076.055-.117.09-.039.035-.067.069-.082.103-.016.033-.023.071-.021.115,0,.044.016.092.043.142.033.062.08.111.143.147.062.035.131.054.204.056.098,0,.216-.039.357-.115l.629-.338.161.299Z"/>
-      <path d="M7146.15,5169.011l-.594.018-.173-.322.662.111.104.193ZM7147.725,5168.207c.074.139.098.271.07.396-.029.124-.107.221-.234.288-.141.076-.281.073-.424-.007-.143-.082-.275-.235-.396-.461-.035-.066-.067-.132-.094-.194-.219.118-.269.287-.15.507.077.143.19.255.342.337l-.242.147c-.141-.09-.261-.227-.359-.41-.203-.377-.123-.662.24-.857.041-.021.104-.055.188-.099s.144-.074.176-.091l.144-.077c.128-.069.236-.136.325-.198l.144.266c-.026.019-.062.04-.105.064-.026.014-.067.033-.121.059l.002.005c.219.01.385.118.496.326ZM7147.457,5168.248c-.061-.112-.145-.181-.25-.206-.107-.024-.23.003-.373.08.019.043.039.086.062.129.166.31.329.422.488.337.063-.034.101-.081.112-.141.013-.062,0-.127-.04-.199Z"/>
-      <path d="M7146.935,5166.79l-1.087,1.221-.178-.327.65-.681c.07-.072.162-.163.277-.271l-.004-.005c-.113.027-.24.053-.38.078l-.926.168-.165-.307,1.619-.234.192.357Z"/>
-      <path d="M7144.588,5166.096l-.316.532-.123-.229.219-.36-.426-.023-.119-.222.627.044.139.259ZM7146.047,5165.066c.121.224.152.434.095.631s-.198.355-.422.477c-.21.112-.411.143-.605.09-.194-.052-.345-.177-.45-.374-.102-.19-.123-.367-.061-.531.062-.163.209-.308.441-.433.027-.016.059-.03.092-.043l.506.938c.117-.068.189-.162.215-.28s.004-.243-.066-.374c-.076-.141-.184-.255-.318-.338l.255-.152c.122.092.229.223.319.391ZM7145.426,5165.936l-.354-.657c-.117.062-.189.137-.219.226-.029.088-.018.181.035.277.049.092.122.152.219.183.095.029.201.021.318-.028Z"/>
-      <path d="M7145.435,5163.927c.075.141.122.284.142.429l-.261.117c0-.147-.036-.281-.101-.403-.037-.068-.082-.117-.135-.146-.054-.029-.107-.03-.16-.002-.049.027-.079.067-.09.121-.012.053-.01.146.004.277.016.15.009.266-.021.346-.028.081-.09.146-.181.195-.125.067-.249.074-.37.021-.123-.054-.225-.156-.306-.308-.069-.13-.111-.254-.126-.372l.253-.102c.006.126.038.241.093.345.035.063.076.107.125.133s.098.024.146-.002c.047-.025.076-.063.084-.112.01-.05.006-.132-.01-.249-.02-.154-.014-.277.016-.367.031-.09.095-.162.195-.217.134-.071.264-.079.388-.024.124.057.229.163.314.321Z"/>
-      <path d="M7144.685,5162.573c.085.158.104.292.057.402s-.157.211-.328.304l-.631.339.153.285-.23.124-.154-.287-.301.162-.254-.239.398-.214-.186-.344.23-.124.186.344.562-.304c.114-.061.189-.121.227-.18.036-.058.031-.131-.016-.219-.024-.045-.059-.086-.102-.124l.231-.134c.06.057.112.126.156.208Z"/>
-      <path d="M7151.269,5167.203c.116.216.146.422.091.621-.057.197-.188.354-.398.467-.207.111-.412.134-.613.068-.201-.067-.359-.204-.471-.412-.058-.107-.094-.211-.108-.309l.257-.112c.004.087.028.173.075.261.071.131.169.214.294.246.126.032.255.013.387-.059.137-.073.227-.171.271-.292.043-.121.028-.249-.045-.384-.048-.088-.112-.164-.196-.226l.24-.153c.082.072.154.166.218.283Z"/>
-      <path d="M7150.927,5166.612l-1.997,1.075-.16-.299.527-.284c.148-.08.263-.138.343-.175l-.003-.004c-.228-.02-.393-.121-.492-.309-.18-.332-.067-.607.336-.824l.779-.42.161.3-.661.355c-.075.04-.137.077-.183.108-.046.033-.089.071-.127.115-.039.043-.06.092-.062.146s.014.111.047.173c.061.112.15.177.271.192.119.017.264-.021.43-.11l.629-.339.161.299Z"/>
-      <path d="M7150.575,5164.553c.038.072.065.145.079.218l-.242.105c-.011-.058-.029-.11-.057-.161-.035-.065-.085-.107-.15-.125-.065-.019-.162-.017-.288.007l-1.13,1.279-.178-.33.538-.57c.12-.127.247-.254.382-.379l-.003-.004c-.228.049-.403.085-.528.106l-.773.134-.163-.304,1.665-.243c.231-.033.412-.032.541.004.131.035.232.123.308.263Z"/>
-      <path d="M7148.926,5162.817c.108.203.104.399-.014.591l.003.005c.079-.043.155-.079.229-.11l.148.275c-.1.041-.238.109-.414.204l-1.59.856-.16-.295.494-.267c.148-.079.271-.143.369-.188l-.003-.005c-.22-.019-.385-.127-.493-.327-.092-.173-.103-.346-.029-.52.074-.173.213-.315.417-.426.212-.113.413-.152.606-.119.191.036.338.144.436.325ZM7148.728,5163.346c.052-.117.05-.228-.007-.333-.057-.106-.146-.167-.27-.184-.121-.016-.25.014-.386.086-.142.076-.238.168-.29.274-.053.106-.051.214.009.323.057.105.148.17.276.19.127.021.258-.004.391-.076.133-.071.225-.165.276-.281Z"/>
-      <path d="M7146.801,5162.625l-.593.018-.173-.321.662.109.104.194ZM7148.342,5161.809l-1.353.729-.163-.304,1.352-.729.164.304Z"/>
+      <path d="M7148.779,5170.198l-.943.508c-.165.089-.299.167-.402.234l-.156-.291c.074-.048.146-.093.216-.13l-.003-.006c-.227-.017-.392-.12-.494-.312-.179-.331-.067-.604.334-.82l.783-.421.162.301-.661.355c-.062.033-.112.062-.15.085-.038.024-.077.055-.117.09s-.067.069-.083.103c-.015.032-.021.071-.021.115.002.044.016.091.043.142.033.062.081.111.144.146s.13.055.204.057c.098,0,.216-.039.357-.115l.629-.338.16.298Z"/>
+      <path d="M7146.146,5168.985l-.593.019-.173-.322.662.11.104.193ZM7147.721,5168.182c.075.139.098.271.07.396-.029.123-.106.22-.233.288-.142.075-.282.073-.425-.008s-.274-.234-.396-.46c-.036-.067-.067-.132-.095-.194-.219.118-.268.287-.15.507.078.143.191.255.342.337l-.241.147c-.141-.09-.261-.227-.359-.41-.203-.377-.123-.662.239-.857.041-.021.104-.055.189-.099.085-.044.144-.074.176-.092l.143-.076c.129-.069.237-.136.326-.199l.143.267c-.025.019-.061.04-.105.064-.025.014-.066.033-.121.059l.003.005c.219.01.384.118.495.326ZM7147.453,5168.223c-.061-.112-.144-.181-.25-.206-.106-.024-.23.003-.373.079.02.044.04.087.062.13.167.31.33.422.488.337.064-.034.102-.081.113-.142s-.002-.126-.041-.198Z"/>
+      <path d="M7146.932,5166.764l-1.088,1.222-.176-.327.648-.681c.07-.072.162-.164.277-.271l-.003-.005c-.114.027-.241.053-.38.078l-.926.167-.165-.306,1.618-.234.193.356Z"/>
+      <path d="M7144.586,5166.071l-.317.532-.124-.23.219-.359-.425-.023-.12-.223.627.045.141.259ZM7146.044,5165.04c.12.224.151.434.095.631-.059.197-.199.355-.422.476-.211.113-.412.144-.605.091-.194-.052-.345-.178-.451-.374-.102-.19-.122-.367-.061-.531.062-.163.209-.308.441-.434.028-.015.059-.029.093-.043l.505.938c.117-.069.189-.162.216-.28s.004-.243-.066-.374c-.077-.142-.184-.255-.319-.338l.256-.152c.122.092.229.222.319.391ZM7145.422,5165.911l-.354-.658c-.117.063-.189.138-.218.227-.029.088-.017.181.034.276.05.093.123.153.219.184.096.029.201.021.318-.028Z"/>
+      <path d="M7145.432,5163.902c.075.141.123.284.141.429l-.26.116c-.002-.146-.035-.281-.102-.402-.037-.068-.082-.117-.135-.146s-.107-.031-.16-.002c-.049.026-.078.066-.09.12-.01.054-.01.146.005.278.015.149.009.266-.021.346-.028.081-.09.146-.181.194-.125.067-.25.074-.371.021-.122-.054-.224-.156-.305-.308-.07-.13-.111-.254-.125-.372l.252-.102c.006.126.037.241.093.345.034.063.076.107.124.133.049.024.098.023.147-.003.048-.025.075-.062.084-.111.009-.05.007-.133-.009-.249-.021-.154-.016-.277.015-.367s.095-.162.195-.217c.134-.072.264-.08.388-.024.124.057.229.163.314.321Z"/>
+      <path d="M7144.682,5162.547c.085.158.104.292.057.402-.048.11-.157.211-.328.303l-.631.34.152.285-.229.124-.155-.288-.301.162-.254-.238.398-.214-.185-.344.229-.124.186.344.562-.304c.115-.061.189-.121.227-.18s.031-.132-.016-.219c-.023-.045-.058-.086-.101-.124l.231-.134c.059.057.111.125.156.208Z"/>
+      <path d="M7151.266,5167.176c.116.217.146.423.09.622-.055.197-.188.354-.397.466-.208.112-.413.135-.614.068s-.358-.203-.47-.411c-.058-.107-.095-.211-.108-.31l.256-.111c.004.087.029.173.076.26.07.132.169.214.294.247.126.031.255.013.386-.059.138-.074.228-.172.271-.292.043-.121.027-.249-.045-.384-.049-.089-.113-.164-.197-.226l.242-.153c.081.072.153.165.217.282Z"/>
+      <path d="M7150.924,5166.585l-1.998,1.075-.16-.298.528-.285c.147-.079.263-.137.343-.174l-.004-.005c-.227-.019-.391-.121-.492-.308-.179-.333-.066-.607.336-.824l.779-.42.162.299-.661.355c-.075.041-.137.077-.183.109-.047.033-.088.071-.127.115-.039.043-.06.092-.062.146,0,.054.015.11.047.172.061.112.151.178.271.193.12.017.264-.021.431-.11l.629-.339.161.298Z"/>
+      <path d="M7150.572,5164.528c.038.072.064.145.079.218l-.243.104c-.01-.057-.028-.109-.056-.16-.035-.065-.085-.107-.151-.126-.064-.018-.161-.016-.287.007l-1.131,1.28-.178-.33.539-.57c.119-.127.246-.254.381-.379l-.002-.004c-.229.049-.404.084-.528.106l-.773.134-.163-.305,1.664-.242c.232-.034.412-.032.543.003.129.036.23.124.307.264Z"/>
+      <path d="M7148.922,5162.791c.109.202.105.399-.013.59l.003.006c.078-.043.155-.08.23-.11l.147.274c-.101.042-.238.11-.414.205l-1.591.856-.158-.296.493-.267c.147-.079.271-.142.368-.188l-.002-.006c-.221-.018-.385-.126-.493-.327-.093-.173-.103-.346-.029-.519.074-.174.212-.315.417-.426.211-.113.414-.152.605-.119.193.035.338.144.436.325ZM7148.725,5163.321c.051-.117.05-.228-.008-.334-.057-.105-.146-.166-.269-.183-.122-.016-.251.014-.386.086-.142.076-.238.167-.291.274-.053.106-.049.214.01.323.057.105.148.169.275.19s.258-.005.392-.076c.132-.071.225-.165.276-.281Z"/>
+      <path d="M7146.798,5162.599l-.593.019-.174-.321.662.109.104.193ZM7148.338,5161.784l-1.352.728-.164-.303,1.353-.729.163.304Z"/>
     </g>
     <g>
       <g>
@@ -1832,9 +1855,9 @@
       <g>
         <use width="12.25" height="8.5" transform="translate(7213.125 5132.027) rotate(-120.259)" xlink:href="#New_Symbol_3"/>
         <g>
-          <path d="M7217.759,5125.124l-1.319.77c-.268.156-.488.279-.664.369l.004.007c.113.03.247.073.404.13l.177.064-.152.375-.885-.35-.22-.377,2.412-1.406.243.418Z"/>
-          <path d="M7216.688,5123.193c.129.221.22.446.271.676l-.368.188c-.036-.263-.105-.483-.209-.66-.094-.161-.205-.271-.332-.33s-.257-.049-.391.028c-.27.157-.27.467,0,.928.028.048.051.084.068.108l-.318.186c-.011-.025-.03-.061-.058-.106-.127-.219-.257-.368-.39-.45s-.262-.086-.389-.012c-.112.065-.175.161-.185.285-.011.126.025.26.108.402.108.187.259.347.447.48l-.325.222c-.176-.145-.331-.331-.466-.562-.153-.263-.218-.501-.193-.716s.136-.381.334-.496c.156-.092.315-.111.476-.061.162.052.304.161.428.33l.01-.006c-.092-.194-.117-.38-.075-.559.04-.178.145-.315.311-.412.212-.123.431-.137.657-.039s.424.29.59.575Z"/>
-          <path d="M7215.824,5121.808l-.373.217c-.586-.211-1.023-.34-1.312-.389-.29-.049-.521-.024-.69.075-.131.077-.204.176-.221.298-.015.121.017.25.097.387.104.18.266.332.484.457l-.326.251c-.211-.146-.391-.346-.54-.602-.139-.237-.192-.465-.159-.685.032-.221.156-.393.373-.52.154-.09.336-.134.546-.133.208.002.489.051.839.149.252.072.49.159.713.261l.006-.004c-.131-.211-.274-.448-.429-.713l-.265-.453.328-.191.93,1.594Z"/>
+          <path d="M7217.775,5125.116l-1.32.771c-.267.155-.488.279-.664.369l.004.008c.113.029.248.072.404.129l.177.063-.151.376-.885-.35-.22-.377,2.411-1.407.244.418Z"/>
+          <path d="M7216.704,5123.185c.129.221.219.446.27.677l-.368.187c-.036-.264-.105-.483-.209-.661-.094-.161-.205-.271-.331-.33-.127-.058-.257-.049-.392.029-.27.157-.27.466,0,.927.027.048.05.085.067.108l-.317.186c-.012-.024-.031-.06-.058-.105-.128-.219-.258-.369-.39-.45-.133-.082-.263-.086-.39-.012-.112.065-.175.16-.185.285-.011.126.025.26.109.402.108.187.258.347.446.48l-.324.222c-.177-.144-.332-.331-.467-.562-.153-.264-.218-.502-.192-.717.023-.215.135-.38.333-.496.156-.091.315-.11.477-.06.161.052.303.161.427.329l.01-.006c-.091-.193-.116-.379-.075-.558.041-.178.145-.315.311-.412.212-.124.431-.137.658-.039.227.098.423.29.59.575Z"/>
+          <path d="M7215.841,5121.799l-.374.218c-.586-.211-1.023-.341-1.312-.39s-.52-.023-.689.076c-.132.076-.205.176-.221.297-.015.122.017.251.096.388.105.18.267.332.485.457l-.326.251c-.212-.146-.392-.347-.541-.602-.139-.237-.191-.466-.159-.686.033-.22.156-.392.373-.519.154-.09.336-.135.546-.133.209,0,.489.051.84.148.251.072.489.16.712.261l.007-.004c-.132-.21-.274-.447-.43-.713l-.264-.452.328-.191.93,1.593Z"/>
         </g>
       </g>
     </g>
@@ -1856,9 +1879,9 @@
       <g>
         <use width="12.25" height="16" transform="translate(7281.813 5096.087) rotate(-118.989)" xlink:href="#New_Symbol_7"/>
         <g>
-          <path d="M7292.996,5085.307l-.518.286.635,1.145-.34.188-2.142-.126-.296-.535,1.596-.884-.184-.329.33-.183.182.329.518-.287.219.396ZM7292.57,5086.536l-.422-.763-.55.305c-.271.149-.524.285-.764.404l.004.007c.289-.013.535-.014.739-.002l.992.049Z"/>
-          <path d="M7292.015,5083.427c.165.299.175.58.027.843-.146.263-.416.503-.809.72-.846.469-1.432.411-1.756-.175-.153-.277-.163-.546-.027-.808s.413-.508.829-.739c.391-.216.736-.317,1.037-.304.302.013.534.167.698.463ZM7291.688,5083.604c-.159-.286-.553-.256-1.18.092-.305.169-.518.335-.636.499-.118.163-.139.314-.062.453.078.141.216.205.415.193.2-.011.45-.101.751-.267.314-.175.532-.345.65-.51.119-.164.14-.318.061-.461Z"/>
-          <path d="M7290.993,5081.592c.112.204.183.396.209.575l-.36.149c-.014-.188-.064-.363-.155-.526-.12-.217-.292-.342-.516-.373-.223-.032-.476.027-.758.178l.003.007c.121.01.234.053.34.13s.19.174.255.291c.123.222.152.438.089.646-.064.209-.209.375-.433.5-.242.134-.485.17-.729.108s-.437-.223-.579-.481c-.16-.289-.184-.562-.067-.818.115-.256.366-.49.751-.704.432-.239.816-.331,1.156-.276.339.054.604.253.794.595ZM7289.641,5082.081c-.069-.126-.17-.205-.301-.235-.133-.031-.266-.009-.4.066-.146.081-.248.189-.303.325-.055.135-.049.264.019.385.074.133.181.211.32.234s.281-.004.426-.085c.145-.08.24-.181.286-.301.047-.119.031-.25-.047-.39Z"/>
+          <path d="M7293,5085.344l-.518.286.634,1.145-.339.188-2.142-.126-.296-.535,1.596-.884-.184-.329.329-.183.183.329.518-.286.219.396ZM7292.574,5086.572l-.422-.762-.55.304c-.271.15-.525.285-.764.405l.004.007c.288-.014.535-.015.739-.003l.992.049Z"/>
+          <path d="M7292.018,5083.464c.166.299.176.579.028.842s-.416.503-.808.721c-.848.469-1.433.41-1.757-.175-.154-.278-.163-.547-.027-.809.136-.261.412-.508.829-.739.391-.216.735-.316,1.037-.304.301.013.533.167.697.464ZM7291.691,5083.641c-.159-.287-.553-.257-1.18.091-.306.17-.518.336-.637.499-.117.163-.138.314-.061.454.078.14.216.205.414.193.2-.012.451-.102.752-.268.314-.175.531-.344.65-.509s.139-.319.061-.461Z"/>
+          <path d="M7290.997,5081.628c.112.204.183.396.209.575l-.361.149c-.013-.188-.063-.363-.154-.526-.12-.217-.292-.342-.515-.373-.225-.032-.477.028-.76.178l.004.007c.121.01.234.053.34.131.105.077.19.174.255.29.122.222.151.438.089.646-.064.209-.209.376-.433.5-.242.134-.485.171-.729.108-.243-.062-.437-.223-.58-.48-.16-.289-.183-.562-.067-.818.116-.256.367-.491.752-.705.432-.238.816-.331,1.156-.276.34.054.604.253.794.595ZM7289.645,5082.119c-.07-.127-.17-.205-.302-.236s-.265-.009-.399.066c-.147.081-.248.189-.303.326-.055.135-.049.263.019.384.074.134.181.211.319.235.141.023.281-.005.427-.086.145-.08.24-.18.286-.301.046-.119.03-.25-.047-.389Z"/>
         </g>
       </g>
       <g>
@@ -1870,9 +1893,9 @@
       <g>
         <use width="12.25" height="4.75" transform="translate(7249.179 5111.351) rotate(-120.291)" xlink:href="#New_Symbol_4"/>
         <g>
-          <path class="cls-22" d="M7250.607,5106.236l-1.319.77c-.268.156-.489.28-.665.37l.004.008c.114.028.249.072.405.129l.177.063-.151.376-.886-.349-.22-.377,2.411-1.408.244.418Z"/>
-          <path class="cls-22" d="M7249.535,5104.305c.129.221.219.446.271.676l-.368.188c-.037-.263-.106-.483-.21-.661-.094-.161-.205-.271-.331-.33-.127-.059-.258-.049-.392.029-.27.158-.269.467,0,.928.028.048.051.084.068.107l-.318.187c-.011-.024-.03-.06-.057-.105-.128-.22-.259-.369-.392-.451-.132-.081-.262-.085-.389-.011-.112.065-.174.161-.184.285-.011.126.025.26.108.402.109.187.259.347.447.48l-.324.222c-.177-.145-.332-.331-.467-.562-.153-.263-.218-.501-.193-.717.024-.214.135-.38.333-.495.156-.092.315-.112.477-.062.161.052.303.162.427.33l.011-.006c-.092-.193-.117-.379-.076-.558s.145-.315.311-.413c.212-.123.431-.137.658-.039.227.098.423.289.59.575Z"/>
-          <path class="cls-22" d="M7248.349,5102.274c.129.221.22.446.271.677l-.368.187c-.036-.263-.106-.483-.21-.66-.094-.161-.205-.271-.331-.33-.127-.059-.257-.05-.392.028-.27.158-.269.467,0,.928.028.048.051.085.068.108l-.318.186c-.011-.024-.03-.06-.057-.105-.128-.219-.258-.369-.391-.45-.133-.082-.262-.086-.389-.012-.113.065-.175.161-.185.286-.011.125.025.259.108.401.109.187.259.347.447.48l-.324.222c-.176-.144-.332-.331-.467-.562-.152-.263-.218-.501-.193-.716s.135-.38.334-.496c.156-.091.314-.111.477-.061.16.052.303.161.426.329l.011-.006c-.092-.193-.117-.379-.076-.558.041-.178.145-.315.311-.412.212-.124.431-.137.658-.04.227.098.423.29.59.575Z"/>
+          <path class="cls-23" d="M7250.613,5106.296l-1.318.771c-.268.156-.489.28-.665.37l.004.007c.113.03.248.073.405.13l.176.063-.151.376-.885-.35-.22-.377,2.41-1.408.244.418Z"/>
+          <path class="cls-23" d="M7249.541,5104.366c.129.221.22.446.271.677l-.368.188c-.036-.264-.105-.483-.209-.661-.095-.161-.205-.271-.332-.33-.127-.058-.257-.049-.391.029-.27.157-.27.466,0,.927.027.048.05.085.067.108l-.317.186c-.012-.024-.031-.06-.058-.105-.128-.219-.258-.369-.391-.45-.132-.082-.262-.086-.389-.012-.112.065-.175.161-.185.286-.011.125.025.259.109.402.109.186.258.347.446.479l-.323.223c-.177-.145-.333-.332-.467-.562-.154-.263-.219-.5-.194-.716.024-.215.136-.38.334-.496.156-.091.315-.11.476-.06.162.051.304.16.428.329l.01-.006c-.092-.193-.117-.38-.076-.559.041-.178.145-.315.311-.412.212-.124.432-.137.658-.039s.424.289.59.574Z"/>
+          <path class="cls-23" d="M7248.355,5102.334c.129.222.219.447.27.677l-.368.188c-.036-.264-.105-.483-.209-.661-.095-.161-.205-.271-.332-.33-.127-.058-.257-.049-.391.029-.27.157-.27.467,0,.928.028.048.05.084.067.108l-.317.186c-.011-.025-.03-.06-.058-.106-.128-.219-.258-.368-.391-.45-.132-.081-.262-.086-.389-.012-.112.066-.175.161-.185.286-.011.126.026.26.109.402.108.187.258.347.446.479l-.324.223c-.176-.145-.332-.332-.467-.562-.152-.263-.217-.501-.193-.716.025-.215.136-.381.334-.496.156-.092.315-.111.477-.061s.303.161.427.329l.01-.006c-.091-.193-.116-.379-.075-.558s.145-.315.311-.412c.211-.124.431-.138.658-.04.227.098.423.289.59.574Z"/>
         </g>
       </g>
       <g>
@@ -1884,9 +1907,9 @@
       <g>
         <use width="12.25" height="16" transform="translate(7270.268 5126.12) rotate(59.709)" xlink:href="#New_Symbol_7"/>
         <g>
-          <path d="M7259.174,5136.883l1.32-.771c.267-.155.488-.278.664-.369l-.004-.007c-.113-.029-.248-.073-.405-.13l-.177-.063.152-.376.885.35.221.377-2.412,1.408-.244-.418Z"/>
-          <path d="M7260.247,5138.814c-.129-.222-.22-.446-.271-.677l.368-.188c.036.264.106.484.21.661.094.161.204.271.331.33.127.058.257.049.391-.029.27-.157.27-.466,0-.927-.028-.049-.051-.085-.068-.109l.318-.186c.011.025.029.061.057.106.128.219.258.368.391.45s.262.086.389.012c.113-.066.174-.161.185-.286.011-.126-.025-.259-.109-.402-.108-.187-.259-.346-.446-.479l.324-.222c.176.144.332.331.466.562.153.262.218.501.194.715-.024.216-.135.381-.334.496-.156.092-.314.112-.477.062-.16-.052-.303-.161-.426-.33l-.011.006c.091.194.117.38.076.558-.041.179-.145.316-.311.413-.212.123-.431.137-.658.04-.227-.099-.423-.29-.59-.575Z"/>
-          <path d="M7261.704,5141.214l.512-.298-.66-1.131.335-.195,2.145.077.309.528-1.576.92.19.325-.325.19-.189-.326-.512.299-.228-.39ZM7262.103,5139.976l.439.753.543-.316c.267-.156.519-.297.753-.422l-.004-.008c-.287.021-.533.027-.738.021l-.993-.027Z"/>
+          <path d="M7259.194,5136.926l1.318-.771c.268-.156.489-.279.665-.37l-.004-.007c-.113-.029-.248-.073-.405-.13l-.176-.063.151-.376.885.35.22.377-2.41,1.408-.244-.418Z"/>
+          <path d="M7260.267,5138.857c-.13-.221-.22-.446-.271-.677l.368-.187c.036.263.105.483.209.66.095.161.205.271.332.33s.257.05.391-.028c.27-.158.27-.467,0-.928-.028-.048-.05-.085-.067-.108l.318-.186c.01.024.03.06.057.105.128.219.258.369.391.45.132.082.262.086.389.012.112-.065.175-.161.186-.286.01-.125-.027-.259-.11-.401-.108-.187-.258-.347-.446-.48l.324-.222c.176.144.332.331.467.562.153.263.218.5.193.716-.024.215-.136.38-.334.496-.156.091-.315.111-.477.061-.161-.052-.303-.161-.427-.329l-.01.006c.091.193.116.379.075.558-.04.178-.145.315-.311.412-.211.124-.43.137-.657.04-.228-.098-.423-.29-.59-.575Z"/>
+          <path d="M7261.725,5141.257l.51-.299-.659-1.129.335-.196,2.144.078.309.527-1.575.921.19.325-.325.189-.189-.325-.511.298-.228-.39ZM7262.122,5140.02l.439.753.542-.317c.268-.156.519-.296.755-.422l-.005-.007c-.287.021-.534.026-.738.02l-.993-.026Z"/>
         </g>
       </g>
       <g>
@@ -1898,9 +1921,9 @@
       <g>
         <use width="12.25" height="8.5" transform="translate(7247.875 5139.455) rotate(59.709)" xlink:href="#New_Symbol_3"/>
         <g>
-          <path d="M7243.244,5146.358l1.319-.771c.267-.156.488-.279.664-.369l-.004-.008c-.113-.029-.248-.072-.404-.129l-.177-.064.151-.375.885.349.22.377-2.41,1.408-.244-.418Z"/>
-          <path d="M7244.316,5148.289c-.129-.221-.22-.446-.271-.676l.368-.188c.036.264.106.482.21.66.094.162.204.271.331.33s.258.049.392-.029c.269-.157.269-.466,0-.927-.028-.048-.051-.084-.068-.108l.318-.186c.011.024.03.06.057.105.128.219.259.369.391.451.133.081.263.085.39.011.111-.065.174-.161.184-.286.011-.125-.025-.259-.108-.402-.109-.186-.259-.346-.447-.479l.324-.222c.177.145.332.331.467.562.153.263.218.501.193.716s-.136.381-.333.496c-.157.092-.316.111-.477.061-.161-.051-.303-.161-.427-.33l-.011.006c.092.194.117.38.076.559-.041.178-.145.315-.311.412-.212.124-.431.137-.658.039-.227-.097-.424-.289-.59-.574Z"/>
-          <path d="M7245.774,5150.689l.511-.298-.66-1.13.336-.195,2.143.077.309.528-1.574.92.189.325-.325.189-.189-.325-.511.299-.228-.391ZM7246.172,5149.452l.439.753.543-.316c.267-.156.519-.297.754-.422l-.004-.008c-.289.021-.534.027-.739.02l-.993-.026Z"/>
+          <path d="M7243.275,5146.325l1.318-.771c.268-.156.489-.279.665-.369l-.004-.008c-.113-.029-.248-.072-.405-.129l-.176-.064.151-.375.885.349.22.377-2.41,1.408-.244-.418Z"/>
+          <path d="M7244.348,5148.255c-.129-.221-.22-.446-.27-.677l.367-.187c.036.264.105.483.209.661.095.16.205.271.332.329s.257.049.391-.029c.27-.157.27-.466,0-.927-.027-.048-.051-.084-.067-.108l.317-.186c.012.024.031.06.058.105.128.219.258.369.391.451.132.081.262.085.389.012.112-.066.175-.162.185-.287.011-.125-.025-.259-.109-.402-.108-.186-.258-.346-.447-.479l.325-.223c.176.144.331.331.466.562.153.263.219.501.193.716-.023.215-.135.381-.333.496-.156.092-.315.111-.477.061s-.303-.161-.427-.33l-.01.006c.092.194.117.38.076.559-.041.178-.145.315-.311.412-.212.124-.432.137-.658.039-.227-.097-.424-.289-.59-.574Z"/>
+          <path d="M7245.805,5150.656l.512-.298-.66-1.13.335-.195,2.144.077.309.528-1.574.92.189.324-.324.19-.19-.325-.511.299-.229-.391ZM7246.203,5149.418l.439.753.543-.316c.267-.156.518-.297.754-.423l-.005-.007c-.287.02-.534.027-.738.02l-.993-.026Z"/>
         </g>
       </g>
       <g>
@@ -1912,9 +1935,9 @@
       <g>
         <use width="12.25" height="16" transform="translate(7206.19 5177.773) rotate(-120.29)" xlink:href="#New_Symbol_7"/>
         <g>
-          <path d="M7217.282,5167.011l-1.319.771c-.268.156-.488.279-.664.369l.004.008c.113.028.247.072.404.129l.177.063-.151.376-.885-.35-.221-.376,2.411-1.408.244.417Z"/>
-          <path d="M7216.531,5165.727l-.373.218c-.586-.21-1.023-.34-1.313-.389-.289-.049-.519-.023-.688.076-.132.076-.205.176-.221.298s.017.251.096.387c.105.179.267.332.485.457l-.326.251c-.211-.145-.392-.346-.541-.601-.139-.238-.191-.466-.159-.686s.156-.393.373-.52c.154-.09.336-.135.545-.133.209,0,.489.051.84.148.252.072.49.159.713.261l.007-.004c-.132-.211-.275-.448-.431-.713l-.264-.453.328-.191.93,1.593Z"/>
-          <path d="M7214.896,5162.832c.166.283.192.556.08.819-.112.263-.357.506-.737.728-.422.246-.802.345-1.143.296-.34-.048-.607-.238-.803-.572-.104-.18-.177-.358-.216-.537l.358-.154c.024.178.077.34.162.484.123.21.294.33.515.36.22.03.467-.031.741-.186l-.004-.007c-.119-.008-.232-.051-.342-.129-.108-.078-.197-.176-.265-.29-.126-.217-.158-.434-.094-.649.063-.217.206-.389.427-.518.239-.141.482-.18.728-.119.245.06.442.218.592.474ZM7214.6,5163.006c-.076-.132-.186-.209-.327-.231-.142-.021-.282.008-.423.09-.145.085-.242.188-.292.312-.05.123-.033.256.05.398.07.12.176.196.318.227.142.032.278.01.409-.067.146-.085.243-.197.294-.339.05-.141.041-.271-.029-.39Z"/>
+          <path d="M7217.315,5167.037l-1.318.771c-.268.156-.489.279-.665.369l.004.007c.113.029.248.073.405.13l.176.064-.151.375-.885-.35-.22-.377,2.41-1.408.244.418Z"/>
+          <path d="M7216.565,5165.752l-.373.218c-.586-.21-1.024-.34-1.313-.389s-.52-.023-.689.076c-.131.076-.205.176-.221.298-.015.122.018.25.097.386.104.18.267.333.485.458l-.326.251c-.211-.145-.393-.346-.541-.602-.139-.237-.191-.465-.159-.685s.156-.393.373-.52c.154-.09.336-.135.546-.133.208,0,.488.051.839.148.252.072.489.159.712.261l.007-.004c-.132-.211-.274-.448-.43-.713l-.264-.452.327-.192.931,1.593Z"/>
+          <path d="M7214.93,5162.858c.166.283.193.556.081.819-.112.263-.358.506-.738.728-.422.246-.802.345-1.142.296-.34-.048-.608-.238-.803-.572-.105-.18-.178-.359-.217-.537l.359-.154c.023.178.078.34.162.484.123.21.294.33.514.36.221.03.468-.031.742-.186l-.004-.007c-.119-.008-.233-.051-.342-.129-.109-.079-.197-.176-.265-.291-.127-.217-.158-.433-.095-.649.064-.215.206-.389.427-.518.24-.14.483-.179.728-.119.246.061.443.219.592.475ZM7214.633,5163.031c-.076-.131-.185-.208-.326-.23-.142-.021-.283.008-.424.09-.145.084-.242.188-.292.312-.05.123-.033.256.051.399.069.119.176.195.317.226.142.032.278.01.41-.067.145-.085.242-.197.293-.339.051-.141.041-.271-.029-.391Z"/>
         </g>
       </g>
       <g>
@@ -1926,9 +1949,9 @@
       <g>
         <use width="12.25" height="8.5" transform="translate(7224.016 5167.442) rotate(-120.259)" xlink:href="#New_Symbol_3"/>
         <g>
-          <path d="M7228.649,5160.541l-1.319.77c-.268.156-.489.279-.665.37l.005.006c.113.03.248.074.404.13l.176.064-.151.376-.885-.351-.22-.376,2.411-1.407.244.418Z"/>
-          <path d="M7227.899,5159.256l-.373.218c-.585-.211-1.023-.341-1.312-.39s-.52-.024-.689.075c-.132.077-.205.177-.221.299-.015.121.017.25.096.386.105.18.267.333.484.458l-.325.25c-.211-.145-.392-.346-.541-.601-.139-.237-.191-.466-.158-.686.031-.22.156-.393.373-.519.154-.091.336-.135.545-.134.209.002.489.052.84.149.252.072.489.159.712.261l.007-.004c-.132-.21-.275-.448-.43-.713l-.264-.452.328-.191.929,1.593Z"/>
-          <path d="M7226.266,5156.361c.166.283.192.557.08.819-.111.263-.357.505-.738.728-.422.246-.802.344-1.143.296-.34-.049-.606-.24-.802-.574-.104-.18-.177-.358-.216-.536l.359-.154c.023.178.077.34.162.484.122.21.293.33.514.36.22.03.467-.031.741-.185l-.004-.008c-.118-.008-.232-.051-.341-.129-.109-.078-.198-.176-.266-.29-.126-.217-.156-.434-.094-.649.064-.217.206-.389.428-.518.239-.141.482-.18.728-.119s.442.219.591.475ZM7225.969,5156.535c-.076-.132-.186-.209-.326-.231-.142-.022-.283.007-.423.089-.146.085-.243.189-.293.312s-.033.256.05.399c.07.119.176.195.318.227.142.031.278.009.409-.067.146-.085.243-.197.294-.338.051-.142.041-.271-.029-.391Z"/>
+          <path d="M7228.668,5160.534l-1.319.771c-.267.155-.489.279-.665.369l.004.008c.113.029.248.072.405.129l.176.063-.151.376-.885-.35-.22-.377,2.412-1.407.243.418Z"/>
+          <path d="M7227.919,5159.249l-.374.218c-.586-.212-1.023-.341-1.312-.39-.289-.05-.52-.023-.689.075-.132.077-.205.176-.221.298-.015.122.017.25.096.387.105.18.267.332.485.457l-.326.251c-.211-.146-.392-.346-.541-.602-.139-.237-.19-.466-.159-.685.033-.22.157-.393.374-.52.154-.09.335-.134.545-.133.209.002.489.052.84.149.252.072.489.159.712.261l.007-.004c-.132-.211-.274-.448-.429-.713l-.265-.453.328-.191.93,1.594Z"/>
+          <path d="M7226.285,5156.353c.165.284.191.557.08.82-.113.263-.358.505-.738.727-.422.246-.803.345-1.143.296-.34-.048-.607-.239-.803-.573-.104-.18-.177-.358-.216-.537l.359-.153c.023.177.077.339.162.483.122.21.294.33.514.361.22.03.468-.031.742-.186l-.004-.007c-.12-.008-.233-.051-.343-.13-.108-.078-.196-.175-.264-.29-.127-.217-.158-.433-.094-.649.063-.216.206-.389.427-.518.239-.14.482-.179.728-.118s.442.219.592.474ZM7225.988,5156.527c-.077-.131-.186-.209-.327-.23-.142-.022-.282.007-.423.089-.145.085-.242.188-.293.312-.049.123-.033.256.051.398.07.12.176.196.317.228s.278.009.409-.068c.146-.084.243-.197.294-.338.05-.141.041-.271-.028-.391Z"/>
         </g>
       </g>
       <g>
@@ -1938,30 +1961,59 @@
     </g>
     <g>
       <g>
-        <use width="12.25" height="4.75" transform="translate(7293.071 5103.072) rotate(60.752)" xlink:href="#New_Symbol_4"/>
-        <g>
-          <path class="cls-22" d="M7291.703,5108.433l.517-.289-.64-1.142.339-.189,2.142.116.299.534-1.592.891.185.328-.328.184-.185-.328-.516.289-.221-.394ZM7292.123,5107.203l.426.761.549-.307c.27-.151.523-.287.762-.408l-.004-.007c-.289.015-.535.017-.74.005l-.992-.044Z"/>
-          <path class="cls-22" d="M7292.699,5110.213l1.334-.747c.27-.151.494-.271.671-.357l-.004-.007c-.112-.032-.247-.078-.402-.137l-.175-.067.158-.373.878.365.213.381-2.437,1.364-.236-.422Z"/>
-          <path class="cls-22" d="M7293.843,5112.36c-.167-.297-.177-.578-.031-.842s.414-.505.805-.724c.845-.473,1.431-.417,1.757.167.155.276.166.546.031.808s-.41.51-.826.743c-.389.217-.733.32-1.035.309s-.535-.165-.7-.461ZM7294.169,5112.182c.16.286.554.254,1.179-.097.305-.171.517-.338.635-.501.117-.164.137-.316.059-.455-.078-.14-.217-.204-.416-.191-.199.012-.449.104-.749.271-.314.176-.53.346-.648.512-.118.165-.138.318-.059.461Z"/>
-        </g>
+        <line class="cls-8" x1="7283.189" y1="5112.3" x2="7288.8" y2="5100.306"/>
+        <line class="cls-2" x1="7283.189" y1="5112.3" x2="7288.8" y2="5100.306"/>
       </g>
       <g>
-        <line class="cls-8" x1="7291.243" y1="5104.668" x2="7288.8" y2="5100.306"/>
-        <line class="cls-2" x1="7291.243" y1="5104.668" x2="7288.8" y2="5100.306"/>
+        <use width="12.25" height="4.75" transform="translate(7282.995 5109.396) rotate(60.752)" xlink:href="#New_Symbol_4"/>
+        <g>
+          <path class="cls-23" d="M7281.695,5114.752l.517-.289-.64-1.141.339-.19,2.142.117.299.533-1.592.892.185.328-.327.184-.185-.328-.517.289-.221-.395ZM7282.115,5113.523l.426.761.549-.307c.27-.151.523-.288.762-.408l-.004-.008c-.289.015-.535.017-.739.006l-.993-.044Z"/>
+          <path class="cls-23" d="M7282.692,5116.533l1.333-.746c.27-.151.494-.271.671-.357l-.004-.008c-.112-.031-.246-.077-.402-.136l-.175-.068.158-.372.878.365.214.381-2.437,1.364-.236-.423Z"/>
+          <path class="cls-23" d="M7283.836,5118.68c-.167-.298-.178-.578-.032-.842s.414-.505.806-.725c.844-.473,1.43-.416,1.757.167.155.277.165.547.031.809-.135.262-.411.509-.827.742-.389.218-.733.321-1.035.31-.301-.012-.534-.166-.699-.461ZM7284.162,5118.502c.16.285.553.254,1.179-.098.304-.17.516-.337.634-.501.117-.164.137-.315.06-.455-.079-.14-.218-.203-.417-.19-.199.012-.449.103-.749.271-.314.176-.53.347-.648.512s-.138.319-.058.462Z"/>
+        </g>
       </g>
     </g>
     <g>
-      <path d="M7297.964,5101.996l.942-.508c.166-.089.301-.167.402-.234l.156.291c-.073.049-.146.093-.215.131l.002.005c.228.017.393.121.496.312.178.331.066.604-.336.82l-.781.421-.162-.301.66-.355c.062-.033.111-.062.149-.085.038-.024.078-.054.118-.089.039-.036.067-.07.082-.104.016-.032.023-.071.021-.115,0-.044-.015-.092-.042-.143-.033-.061-.081-.109-.144-.146-.062-.035-.131-.054-.204-.056-.097,0-.216.039-.357.114l-.628.339-.161-.299Z"/>
-      <path d="M7299.021,5104.011c-.074-.138-.098-.27-.069-.395.028-.124.106-.221.233-.289.141-.076.282-.073.424.008.144.082.275.234.396.46.036.067.068.132.094.194.219-.117.27-.286.15-.507-.076-.143-.19-.254-.342-.337l.242-.146c.141.09.261.227.359.409.203.377.123.663-.24.858-.04.021-.104.055-.188.098-.086.045-.145.074-.177.092l-.143.077c-.128.069-.236.135-.325.198l-.144-.267c.025-.019.062-.04.105-.063.027-.014.067-.034.121-.059l-.002-.006c-.219-.009-.384-.118-.496-.326ZM7299.289,5103.97c.061.113.145.182.251.206s.23-.002.373-.079c-.02-.044-.04-.087-.063-.129-.166-.311-.329-.423-.487-.337-.063.034-.102.081-.114.14-.012.062.002.127.041.199ZM7300.596,5103.208l.594-.019.174.322-.662-.11-.105-.193Z"/>
-      <path d="M7299.812,5105.429l1.086-1.222.177.327-.649.681c-.069.073-.162.163-.276.271l.003.006c.114-.027.241-.054.38-.078l.925-.168.165.307-1.618.234-.191-.357Z"/>
-      <path d="M7300.699,5107.154c-.121-.225-.152-.435-.094-.632.057-.196.197-.355.421-.476.21-.113.411-.143.605-.09.194.051.345.177.45.374.103.189.123.367.062.531-.062.163-.209.308-.442.433-.027.016-.059.029-.092.043l-.505-.938c-.118.068-.189.161-.216.279-.025.119-.004.243.066.374.076.142.183.255.318.339l-.256.152c-.121-.092-.229-.223-.318-.391ZM7301.32,5106.283l.354.658c.116-.062.188-.138.218-.226s.017-.182-.035-.277c-.05-.093-.122-.153-.219-.184-.095-.029-.201-.021-.318.028ZM7302.158,5106.123l.316-.533.123.23-.219.359.426.023.119.222-.627-.043-.139-.259Z"/>
-      <path d="M7301.312,5108.291c-.076-.141-.123-.284-.143-.428l.261-.117c0,.146.036.281.101.402.037.069.082.118.135.147.055.028.107.029.16,0,.049-.026.079-.066.09-.12.012-.054.01-.146-.004-.277-.016-.15-.009-.267.021-.347.029-.081.089-.146.181-.194.125-.068.249-.074.371-.021.122.055.224.157.306.309.069.13.111.254.125.372l-.252.101c-.006-.125-.038-.24-.094-.344-.035-.064-.076-.108-.125-.133-.049-.025-.098-.024-.146.002-.048.025-.076.063-.084.111-.01.05-.006.133.009.25.021.154.015.276-.015.367-.03.089-.096.162-.195.216-.135.072-.264.08-.387.024-.125-.057-.23-.163-.314-.321Z"/>
-      <path d="M7302.062,5109.646c-.085-.158-.104-.292-.057-.402.048-.109.157-.211.327-.303l.632-.34-.153-.284.23-.124.154.287.301-.162.254.238-.398.215.186.344-.23.124-.185-.344-.563.303c-.113.062-.189.122-.226.181-.037.058-.032.131.015.219.024.045.059.086.102.123l-.231.135c-.06-.057-.112-.126-.156-.209Z"/>
-      <path d="M7295.479,5105.017c-.117-.217-.147-.423-.092-.621.057-.198.188-.354.398-.467.207-.111.412-.135.613-.068.202.066.359.203.471.411.058.107.094.211.108.31l-.257.111c-.004-.087-.028-.173-.074-.26-.071-.132-.17-.214-.295-.246-.126-.033-.254-.014-.387.058-.137.074-.228.172-.27.292-.044.121-.028.249.045.385.047.088.111.162.195.225l-.24.153c-.083-.072-.154-.165-.217-.282Z"/>
-      <path d="M7295.819,5105.608l1.997-1.075.16.299-.527.284c-.148.079-.263.138-.342.174l.002.005c.229.019.392.121.492.308.179.333.066.608-.336.825l-.779.419-.161-.299.66-.355c.075-.041.138-.077.183-.109.047-.033.09-.071.128-.115.039-.043.06-.092.062-.146.002-.053-.014-.11-.047-.172-.061-.112-.15-.178-.271-.193-.12-.017-.265.021-.432.111l-.628.338-.161-.298Z"/>
-      <path d="M7296.172,5107.665c-.039-.072-.066-.144-.08-.218l.242-.104c.011.057.029.109.057.16.035.066.086.107.15.125.066.019.162.017.288-.006l1.131-1.279.178.33-.538.569c-.12.128-.248.254-.383.379l.002.005c.229-.05.404-.085.529-.107l.773-.133.163.304-1.665.242c-.231.034-.412.032-.541-.003-.13-.035-.232-.123-.307-.264Z"/>
-      <path d="M7297.821,5109.402c-.109-.203-.104-.399.013-.59l-.003-.005c-.079.042-.155.079-.229.11l-.148-.275c.1-.041.238-.11.414-.205l1.59-.855.16.295-.494.266c-.148.08-.271.143-.369.189l.003.005c.221.018.384.126.492.327.093.172.103.346.03.52-.074.173-.213.315-.417.425-.212.114-.413.153-.606.119-.191-.035-.337-.144-.435-.325ZM7298.019,5108.873c-.052.116-.05.228.007.333s.146.166.27.183c.121.017.25-.013.387-.086.141-.076.236-.167.289-.274.054-.105.051-.214-.008-.322-.058-.106-.149-.17-.277-.191-.127-.021-.257.005-.391.076-.133.071-.225.166-.276.282Z"/>
-      <path d="M7298.404,5110.41l1.354-.728.162.304-1.352.728-.164-.304ZM7299.945,5109.594l.593-.019.173.321-.662-.109-.104-.193Z"/>
+      <g>
+        <line class="cls-8" x1="7308.662" y1="5086.274" x2="7309.917" y2="5078.836"/>
+        <line class="cls-2" x1="7308.662" y1="5086.274" x2="7309.917" y2="5078.836"/>
+      </g>
+      <use width="15.142" height="15.142" transform="translate(7304.627 5083.945) rotate(-120.495)" xlink:href="#New_Symbol"/>
+    </g>
+    <g>
+      <g>
+        <line class="cls-8" x1="7310.113" y1="5088.47" x2="7320.537" y2="5091.123"/>
+        <line class="cls-2" x1="7310.113" y1="5088.47" x2="7320.537" y2="5091.123"/>
+      </g>
+      <use width="15.142" height="15.142" transform="translate(7327.544 5083.126) rotate(58.574)" xlink:href="#New_Symbol"/>
+    </g>
+    <g>
+      <g>
+        <line class="cls-8" x1="7299.254" y1="5091.52" x2="7296.963" y2="5085.716"/>
+        <line class="cls-2" x1="7299.254" y1="5091.52" x2="7296.963" y2="5085.716"/>
+      </g>
+      <g>
+        <use width="12.25" height="8.5" transform="translate(7296.284 5088.014) rotate(-118.989)" xlink:href="#New_Symbol_3"/>
+        <g>
+          <path d="M7300.936,5080.933l-.518.287.634,1.145-.34.188-2.142-.126-.296-.535,1.596-.885-.183-.329.328-.182.184.329.518-.287.219.395ZM7300.51,5082.163l-.423-.764-.55.305c-.271.149-.525.285-.764.405l.005.007c.288-.013.534-.015.738-.003l.993.05Z"/>
+          <path d="M7299.953,5079.054c.165.299.175.58.027.842-.146.263-.416.504-.808.721-.847.469-1.433.41-1.757-.175-.154-.277-.162-.547-.027-.808.137-.262.412-.508.83-.739.39-.216.734-.317,1.036-.305.302.014.534.168.698.464ZM7299.626,5079.231c-.159-.287-.552-.256-1.179.092-.307.169-.519.335-.637.498s-.139.314-.061.454c.077.141.216.205.414.193.2-.012.45-.101.751-.268.315-.174.532-.344.65-.508.119-.166.14-.319.061-.462Z"/>
+          <path d="M7298.932,5077.219c.113.203.183.395.209.574l-.361.15c-.012-.188-.063-.364-.154-.526-.12-.217-.291-.342-.515-.373-.224-.032-.477.027-.759.178l.004.006c.12.01.233.054.339.131s.19.174.255.291c.123.222.152.437.089.646-.064.209-.208.376-.433.5-.242.135-.484.171-.729.108-.242-.062-.436-.222-.579-.48-.16-.289-.184-.562-.067-.818.115-.256.366-.491.751-.704.432-.239.817-.331,1.156-.277.34.054.604.253.794.596ZM7297.579,5077.708c-.069-.126-.17-.205-.302-.235-.131-.031-.265-.009-.399.065-.147.082-.248.189-.303.326-.055.135-.048.263.019.385.074.133.182.211.32.234.14.023.281-.005.426-.085.146-.08.24-.181.286-.301.047-.12.03-.25-.047-.39Z"/>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g>
+        <line class="cls-8" x1="7292.096" y1="5098.6" x2="7291.078" y2="5106.616"/>
+        <line class="cls-2" x1="7292.096" y1="5098.6" x2="7291.078" y2="5106.616"/>
+      </g>
+      <use width="15.142" height="15.142" transform="translate(7296.543 5101.276) rotate(60.751)" xlink:href="#New_Symbol_30"/>
+    </g>
+    <g>
+      <g>
+        <line class="cls-8" x1="7290.757" y1="5096.243" x2="7302.63" y2="5106.3"/>
+        <line class="cls-2" x1="7290.757" y1="5096.243" x2="7302.63" y2="5106.3"/>
+      </g>
+      <use width="15.142" height="15.142" transform="translate(7302.986 5121.207) rotate(-118.989)" xlink:href="#New_Symbol_31"/>
     </g>
   </g>
   <g id="kolaje">
