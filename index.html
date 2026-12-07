@@ -8,12 +8,26 @@
   <style>
     body, html { margin: 0; padding: 0; height: 100%; }
     #map { width: 100%; height: 100%; }
+
+    /* Dynamická hrúbka čiar pre konkrétnu vrstvu v SVG
+       Nahraď #nazov-vrstvy za skutočné id atribútu <g id="..."> z export.svg */
+    #kolaje * {
+      vector-effect: non-scaling-stroke;
+      stroke-width: var(--hrubka-vrstvy) !important;
+    }
   </style>
 </head>
 <body>
   <div id="map"></div>
 
+  <!-- Voliteľné: Ak otváraš index.html priamo z disku (file://) bez lokálneho servera
+       a prehliadač zablokuje načítanie export.svg, vlož obsah export.svg sem: -->
+  <script id="moje-svg-data" type="image/svg+xml"></script>
+
+  <!-- 1. Hlavná knižnica Leaflet + plugin na otáčanie mapy -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet-rotate@0.2.8/dist/leaflet-rotate-src.js"></script>
+
   <script>
     // 1. Súradnice rohov tvojho Artboardu [Zemepisná šírka, Zemepisná dĺžka]
     const juhozapad = [49.126, 16.49]; // ľavý dolný roh
@@ -33,27 +47,60 @@
       attribution: '&copy; ČÚZK'
     });
 
-    // 3. Inicializácia mapy
+    // 3. Inicializácia mapy s povoleným otáčaním
     const map = L.map('map', {
-      layers: [osm] // predvolená vrstva
+      layers: [osm],
+      rotate: true,
+      touchRotate: true,
+      shiftKeyRotate: true,
+      bearing: 0,
+      rotateControl: {
+        closeOnZeroBearing: false
+      }
     });
-
-    // 4. Pridanie tvojej SVG vrstvy a vycentrovanie mapy
-    const mojeSvg = L.imageOverlay('export.svg', hraniceSvg, {
-      opacity: 1
-    }).addTo(map);
 
     map.fitBounds(hraniceSvg);
 
-    // 5. Prepínač vrstiev v pravom hornom rohu
+    // 4. Prepínač vrstiev v pravom hornom rohu
     const podklady = {
       "OpenStreetMap": osm,
       "Ortofoto ČR (ČÚZK)": ortofoto
     };
-    const prekrytie = {
-      "Moja grafika": mojeSvg
-    };
-    L.control.layers(podklady, prekrytie, { collapsed: false }).addTo(map);
+    const prepinacVrstiev = L.control.layers(podklady, {}, { collapsed: false }).addTo(map);
+
+    // 5. Načítanie export.svg ako interaktívneho SVG elementu (kvôli zmene hrúbky čiar)
+    function pridajSvgDoMapy(svgText) {
+      const svgElement = new DOMParser().parseFromString(svgText, 'image/svg+xml').documentElement;
+      const mojeSvg = L.svgOverlay(svgElement, hraniceSvg, {
+        opacity: 1
+      }).addTo(map);
+
+      prepinacVrstiev.addOverlay(mojeSvg, "Moja grafika");
+    }
+
+    const vlozeneSvg = document.getElementById('moje-svg-data').textContent.trim();
+    if (vlozeneSvg) {
+      pridajSvgDoMapy(vlozeneSvg);
+    } else {
+      fetch('export.svg')
+        .then(odpoved => odpoved.text())
+        .then(svgText => pridajSvgDoMapy(svgText))
+        .catch(chyba => console.error('Nepodarilo sa načítať export.svg:', chyba));
+    }
+
+    // 6. Vzorec na dynamickú zmenu hrúbky čiar podľa zoomu
+    function aktualizujHrubku() {
+      const zoom = map.getZoom();
+
+      // Pri zoome 14 = 1.5 px, pri každom priblížení +0.5 px, minimum 1 px
+      // const hrubka = Math.max(10, 1.5 + (zoom - 14) * 0.5);
+      const hrubka = 3 * Math.pow(2, Math.max(0, zoom - 18));
+
+      map.getContainer().style.setProperty('--hrubka-vrstvy', `${hrubka}px`);
+    }
+
+    map.on('zoom', aktualizujHrubku);
+    aktualizujHrubku();
   </script>
 </body>
 </html>
