@@ -15,6 +15,10 @@
       vector-effect: non-scaling-stroke;
       stroke-width: var(--hrubka-vrstvy) !important;
     }
+    #kolajeBorder * {
+      vector-effect: non-scaling-stroke;
+      stroke-width: var(--hrubka-border) !important;
+    }
   </style>
 </head>
 <body>
@@ -97,6 +101,7 @@
       const hrubka = 3 * Math.pow(2, Math.max(0, zoom - 18));
 
       map.getContainer().style.setProperty('--hrubka-vrstvy', `${hrubka}px`);
+      map.getContainer().style.setProperty('--hrubka-border', `${hrubka * 2}px`);
     }
 
     map.on('zoom', aktualizujHrubku);
